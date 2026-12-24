@@ -115,6 +115,10 @@ class RelayBus:
         collector on the UI side."""
         self._write("T1")
 
+    def display(self, row: int, text: str) -> None:
+        """D-256: one row of the optional 20x4 display on the machine (ASCII only, no reply)."""
+        self._write(f"L{row},{text[:20].encode('ascii', 'replace').decode()}", log=False)
+
     # ---- Safety-critical shutdown
     def all_off(self) -> bool:
         """Called on E-STOP / app close / crash-hook. Never let a motor stay

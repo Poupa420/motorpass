@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24 — Rev F, loaded efficiency test (D-256)
+
+- Compact efficiency test machine designed in `design/rev_f/`.
+- App: torque calibration, loaded test, efficiency with uncertainty, PDF report. Firmware D256: load cell, shaft-turn timing, stop-chain relay.
+- 1198 tests passed (project environment).
+
 ## 2026-12-24 — release layout
 
 - Station design Rev E added in `design/rev_e/` (CAD, drawings, renders, animations, analysis); revisions A to D removed.

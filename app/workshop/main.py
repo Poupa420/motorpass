@@ -491,12 +491,13 @@ class Workshop(QMainWindow):
 
     # ------------------------------------------------------------------ 4 choose test
     def _choose(self) -> Page:
-        p = Page("Choose the test", "Both tests run with the motor UNCOUPLED (nothing on the shaft). "
+        p = Page("Choose the test", "The first two tests run with the motor UNCOUPLED (nothing on the shaft). "
                  "Never set the variac above the mains voltage.")
         self.test_choice = "standard"
         std = big_button("Standard test\nResistance, insulation, no-load run, repeat runs  ·  about 20 min", True)
         var = big_button("Standard test + voltage steps\nAlso 4 variac steps down from mains  ·  about 25 min")
-        for b, k in ((std, "standard"), (var, "variac")):
+        load = big_button("Loaded test: efficiency\nOnly on the machine with the brake. Do the standard test first  ·  about 90 min")
+        for b, k in ((std, "standard"), (var, "variac"), (load, "loaded")):
             b.setMinimumHeight(110)
             b.clicked.connect(lambda _=False, k=k: self._start(k))
             p.v.addWidget(b)
@@ -513,7 +514,9 @@ class Workshop(QMainWindow):
             "The TPQI test program is opening in a new window.\n\n"
             "1. Follow its steps one by one.\n"
             + ("2. At the voltage-step stage, turn the variac DOWN in 4 steps from the mains voltage, "
-               "20 seconds each. Stop at once if the current starts to rise.\n" if kind == "variac" else "")
+               "20 seconds each. Stop at once if the current starts to rise.\n" if kind == "variac" else
+               "2. When the standard steps are done, couple the motor to the brake, close the hood and press "
+               "'Loaded test (efficiency)' at the top of that window.\n" if kind == "loaded" else "")
             + "When it says the test is finished, close that window. This screen continues by itself.")
         self.go("run")
         self.proc = QProcess(self)

@@ -96,6 +96,10 @@ Passing tests show the code does what it was written to do; they do not validate
 
 The MotorPass station was modelled in FreeCAD (engineering geometry) and Blender (industrial design and renders). The current revision is in [`design/rev_e/`](design/rev_e/). Three concepts were compared before one was developed; CalculiX was used for the frame and the inertia base. It is a design: not built, not tested, not certified.
 
+### Rev F: compact machine for loaded efficiency tests
+
+[`design/rev_f/`](design/rev_f/) is a new design direction: a brake motor in a roller cradle, a load cell and a shaft-turn sensor on a 58 kg frame, so that a motor can be loaded and its efficiency measured. [Design book (PDF)](design/rev_f/MotorPass_RevF_design_book.pdf). The app and firmware already contain the loaded test. Not built; no efficiency has been measured yet.
+
 ## 9. MP-B1 and MP-E1
 
 - **MP-B1**: the base electrical, thermal and vibration test station.
@@ -129,7 +133,7 @@ Rules the code enforces: single-phase only; never above measured mains, never a 
 ## 13. Limitations
 
 - No before/after-rewind measurement, so no statement that rewinding improved or degraded any motor.
-- No efficiency figures.
+- No efficiency figures: all tests so far are uncoupled. The loaded test in the app has been checked with simulated signals only.
 - Not validated on hardware: the meter's phase accuracy at low power factor, and the automatic over-current cut-off (checked in software and by replay only).
 - Seven tests on four motors, at most two per rating.
 - The rating of one motor is unresolved.

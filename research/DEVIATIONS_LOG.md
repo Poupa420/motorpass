@@ -7546,3 +7546,24 @@ The owner asked for an industrial-design transformation, with Blender as the mai
 - Weld strength, guard containment, electrical safety and buffer stiffness are not verified.
 
 **Citations / status.** ABB single-phase motor catalogue GB 09-2003 opened (motor dimensions and masses). EN and ISO standards named in `engineering/REQUIREMENTS.md` are SECONDARY, not opened. Prices: `engineering/SOURCES.csv`, read 2026-12-24.
+
+## D-256 (2026-12-24) — Station Rev F: a compact machine that can measure efficiency
+
+**Original plan.** Rev E (D-255): a guarded, vibration-isolated station for running a motor without load. Project limits R12: no dynamometer, no tachometer, no efficiency figure.
+
+**What we do instead.**
+- **New design direction, asked for by the project owner:** a small machine that loads the motor and measures shaft torque and speed. The two R12 limits "no dynamometer" and "no efficiency" are lifted **for this design and only for loaded tests with measured torque and speed**. All tests recorded so far stay uncoupled and without efficiency. The other R12 limits stay: never above mains voltage, never a blocked shaft, never above nameplate current.
+- **Design** (`design/rev_f/`): four architectures and six brake types compared. Chosen: three-phase motor as a brake in a roller cradle, 150 mm arm on a 10 kg load cell, small drive with brake resistor; 819 x 510 x 1290 mm, 58 kg of made parts (Rev E: about 285 kg). CAD, STEP, cutting files, nine drawing sheets, price list, calibration and validation plan.
+- **Firmware D256:** reads the load cell, times each shaft turn (before: counted pulses for 0.2 s, 300 rpm steps), optional character display, relay K3 that drops the whole stop chain after every software stop.
+- **App:** torque calibration with masses, guided loaded test, PDF report. One module owns torque, speed, shaft power and efficiency (`app/loaded_test.py`). Efficiency is empty, with the reason, when torque, speed or input power was not measured, when the calibration or the zero check fails, or for any other test type.
+
+**Why.** Rev E could never answer the shop's question "how good is this motor under load". Two faults of the new design were found while checking it and corrected: a software stop would have left the brake drive turning the shaft, and the chosen drive cannot catch a spinning motor, so the brake must bring the shaft to speed first.
+
+**Cost and residual harm.**
+- Nothing was built, bought or measured. No efficiency value of a real motor exists. The software was tested with simulated signals only.
+- Estimated cost 70,027 TRY without KDV (version A), of which 23,326 is estimated and not quoted; freight and customs are missing.
+- Range claimed: 0.37 to 2.2 kW, foot-mounted. Pump motors without feet or with long shafts need an adaptor that is not designed, because those shafts were never measured.
+- The brake motor data are assumed. Lowest frame modes (34 to 46 Hz) are close to the 2-pole running speed and need a knock test.
+- Single-channel stop chain; no risk assessment; no standard is claimed.
+
+**Citations / status.** IEEE Std 114-2010 §4.1, §5.2.1, §5.2.1.1.1, §8.2.1 read (24 Dec 2026); its Eq 5 was not visible, the offset term is DERIVED. INVT Goodrive20 manual V1.9 read. HX711 frame timing: Avia Semiconductor data sheet, SECONDARY, not opened in this session. Limits in `app/loaded_test.py` for steadiness, zero drift, slip and calibration residual are UNSOURCED and marked so. Prices: `design/rev_f/cost/SOURCES.csv`.

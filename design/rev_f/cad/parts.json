@@ -1,0 +1,293 @@
+{
+ "overall_mm": [
+  819,
+  510,
+  1290
+ ],
+ "made_kg": 58.0,
+ "parts": [
+  {
+   "no": "F01",
+   "name": "Cradle disc, drive end",
+   "qty": 1,
+   "t": 10.0,
+   "kg_each": 3.412,
+   "section": "plate 10 mm",
+   "length": null,
+   "volume": 434623.63566087995
+  },
+  {
+   "no": "F02",
+   "name": "Cradle ring, fan end",
+   "qty": 1,
+   "t": 10.0,
+   "kg_each": 2.559,
+   "section": "plate 10 mm",
+   "length": null,
+   "volume": 326050.19355281664
+  },
+  {
+   "no": "F03",
+   "name": "Cradle plate",
+   "qty": 1,
+   "t": 8,
+   "kg_each": 4.099,
+   "section": "plate 8 mm",
+   "length": null,
+   "volume": 522170.93867305707
+  },
+  {
+   "no": "F04",
+   "name": "Torque arm",
+   "qty": 1,
+   "t": 10,
+   "kg_each": 0.473,
+   "section": "plate 10 mm",
+   "length": null,
+   "volume": 60206.155135061206
+  },
+  {
+   "no": "F05",
+   "name": "Roller plate",
+   "qty": 2,
+   "t": 8,
+   "kg_each": 0.845,
+   "section": "plate 8 mm",
+   "length": null,
+   "volume": 107625.6790797571
+  },
+  {
+   "no": "F06",
+   "name": "Crossbar",
+   "qty": 2,
+   "t": 12,
+   "kg_each": 2.064,
+   "section": "plate 12 mm",
+   "length": null,
+   "volume": 262949.62878275383
+  },
+  {
+   "no": "F07",
+   "name": "Clamp bar",
+   "qty": 2,
+   "t": 10,
+   "kg_each": 0.896,
+   "section": "plate 10 mm",
+   "length": null,
+   "volume": 114099.33644457815
+  },
+  {
+   "no": "F08",
+   "name": "Riser 10 mm",
+   "qty": 6,
+   "t": 10,
+   "kg_each": 0.605,
+   "section": "plate 10 mm",
+   "length": null,
+   "volume": 77025.35420771663
+  },
+  {
+   "no": "F09",
+   "name": "Riser 8 mm and 1 mm shim",
+   "qty": 2,
+   "t": 8,
+   "kg_each": 0.484,
+   "section": "plate 8 mm",
+   "length": null,
+   "volume": 61620.2833661733
+  },
+  {
+   "no": "F10",
+   "name": "Load-cell base",
+   "qty": 1,
+   "t": 8,
+   "kg_each": 0.617,
+   "section": "plate 8 mm",
+   "length": null,
+   "volume": 78569.99126915252
+  },
+  {
+   "no": "F12",
+   "name": "Stop plate",
+   "qty": 1,
+   "t": 8,
+   "kg_each": 0.221,
+   "section": "plate 8 mm",
+   "length": null,
+   "volume": 28163.061990118455
+  },
+  {
+   "no": "F11",
+   "name": "Calibration arm",
+   "qty": 1,
+   "t": 10,
+   "kg_each": 1.396,
+   "section": "plate 10 mm",
+   "length": null,
+   "volume": 177879.42495882683
+  },
+  {
+   "no": "B01",
+   "name": "Bed rail",
+   "qty": 2,
+   "t": 3,
+   "kg_each": 4.296,
+   "section": "RHS 80x40x3",
+   "length": 800.0,
+   "volume": 547199.9999999999
+  },
+  {
+   "no": "B02",
+   "name": "Bed cross member",
+   "qty": 4,
+   "t": 2,
+   "kg_each": 0.496,
+   "section": "SHS 40x40x2",
+   "length": 210.0,
+   "volume": 63224.24783989642
+  },
+  {
+   "no": "S01",
+   "name": "Foot bar",
+   "qty": 2,
+   "t": 3,
+   "kg_each": 2.214,
+   "section": "SHS 50x50x3",
+   "length": 500.0,
+   "volume": 282000.00000000006
+  },
+  {
+   "no": "S02",
+   "name": "Leg",
+   "qty": 4,
+   "t": 2,
+   "kg_each": 1.463,
+   "section": "SHS 40x40x2",
+   "length": 613.0,
+   "volume": 186351.99999999988
+  },
+  {
+   "no": "S03",
+   "name": "Leg tie",
+   "qty": 2,
+   "t": 2,
+   "kg_each": 0.501,
+   "section": "SHS 40x40x2",
+   "length": 210.0,
+   "volume": 63839.99999999997
+  },
+  {
+   "no": "S04",
+   "name": "Shelf rail",
+   "qty": 2,
+   "t": 2,
+   "kg_each": 1.125,
+   "section": "SHS 30x30x2",
+   "length": 640.0,
+   "volume": 143360.0000000001
+  },
+  {
+   "no": "S05",
+   "name": "Rear brace",
+   "qty": 1,
+   "t": 2,
+   "kg_each": 1.357,
+   "section": "SHS 30x30x2",
+   "length": 771.7,
+   "volume": 172856.6070244353
+  },
+  {
+   "no": "S07",
+   "name": "End diagonal",
+   "qty": 2,
+   "t": 2,
+   "kg_each": 0.752,
+   "section": "SHS 30x30x2",
+   "length": 427.5,
+   "volume": 95768.5797326034
+  },
+  {
+   "no": "S06",
+   "name": "Panel post",
+   "qty": 2,
+   "t": 2,
+   "kg_each": 1.041,
+   "section": "SHS 30x30x2",
+   "length": 592.0,
+   "volume": 132608.00000000006
+  },
+  {
+   "no": "A01",
+   "name": "Angle cleat, disc to cradle plate",
+   "qty": 4,
+   "t": 5,
+   "kg_each": 0.147,
+   "section": "L 40x40x5",
+   "length": 50,
+   "volume": 0
+  },
+  {
+   "no": "A02",
+   "name": "Angle cleat, roller plate to rail",
+   "qty": 4,
+   "t": 5,
+   "kg_each": 0.106,
+   "section": "L 40x40x5",
+   "length": 36,
+   "volume": 0
+  },
+  {
+   "no": "H01",
+   "name": "Coupling hood, folded, perforated 40 % open",
+   "qty": 1,
+   "t": 1.5,
+   "kg_each": 0.7,
+   "section": "perforated 1.5 mm",
+   "length": null,
+   "volume": 0
+  },
+  {
+   "no": "H02",
+   "name": "Resistor cage, folded, perforated 40 % open",
+   "qty": 1,
+   "t": 1.5,
+   "kg_each": 2.25,
+   "section": "perforated 1.5 mm",
+   "length": null,
+   "volume": 0
+  }
+ ],
+ "clash": [
+  [
+   "S02 Leg",
+   "S05 Rear brace",
+   21
+  ],
+  [
+   "S02 Leg",
+   "S07 End diagonal",
+   279
+  ],
+  [
+   "S02 Leg",
+   "S07 End diagonal",
+   279
+  ],
+  [
+   "S02 Leg",
+   "S05 Rear brace",
+   21
+  ],
+  [
+   "S02 Leg",
+   "S07 End diagonal",
+   279
+  ],
+  [
+   "S02 Leg",
+   "S07 End diagonal",
+   279
+  ]
+ ],
+ "invalid": []
+}

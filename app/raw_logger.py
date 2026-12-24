@@ -18,7 +18,7 @@ from pathlib import Path
 from typing import Any, TextIO
 
 from .config import KKTC_TZ
-from .validator import AgeSample, BurstSample, SlowSample, VibSample
+from .validator import AgeSample, BurstSample, SlowSample, TorqueSample, VibSample
 
 _SLOW_HEADER = [
     "kktc_time", "millis",
@@ -36,6 +36,7 @@ _BURST_HEADER = ["kktc_time", "millis", "t_ms", "ax", "ay", "az"]
 # D-156: every USB PZEM frame. pc_mono_s = time.monotonic() at reply (the
 # clock serial_io stamps Arduino lines with); I is raw (calibration downstream).
 _PZEM_HEADER = ["kktc_time", "pc_mono_s", "V", "I_pzem", "P", "E_Wh", "HZ", "PF", "alarm", "latency_ms"]
+_TORQUE_HEADER = ["kktc_time", "pc_ms", "t_us", "raw", "n", "raw_min", "raw_max", "turns", "turn_us"]   # D-256
 _VIB_HEADER = [
     "kktc_time", "millis",
     "ax1", "ay1", "az1",
@@ -64,6 +65,8 @@ class RawLogger:
         self._burst_writer: Any = None
         self._pzem_fh: TextIO | None = None       # D-156: opened on the first frame
         self._pzem_writer: Any = None
+        self._torque_fh: TextIO | None = None     # D-256: opened on the first T line
+        self._torque_writer: Any = None
 
         self._open_files()
 
@@ -79,6 +82,9 @@ class RawLogger:
 
     def _burst_path(self, d: date) -> Path:
         return self.base_dir / "raw" / f"{d.strftime('%Y%m%d')}_burst.csv"
+
+    def _torque_path(self, d: date) -> Path:
+        return self.base_dir / "raw" / f"{d.strftime('%Y%m%d')}_torque.csv"
 
     @staticmethod
     def _same_layout(path: Path, header: list[str]) -> Path:
@@ -119,7 +125,7 @@ class RawLogger:
             return
         prev = self._current_date
         # close current (D-127: rejected.log too — _open_files reopens it)
-        for fh in (self._slow_fh, self._vib_fh, self._rej_fh, self._burst_fh, self._pzem_fh):
+        for fh in (self._slow_fh, self._vib_fh, self._rej_fh, self._burst_fh, self._pzem_fh, self._torque_fh):
             try:
                 fh.flush(); fh.close()  # type: ignore[union-attr]
             except Exception:
@@ -127,7 +133,9 @@ class RawLogger:
         # gzip yesterday's files
         self._burst_fh = self._burst_writer = None
         self._pzem_fh = self._pzem_writer = None
-        day = [self._slow_path(prev), self._vib_path(prev), self._burst_path(prev), self._pzem_path(prev)]
+        self._torque_fh = self._torque_writer = None
+        day = [self._slow_path(prev), self._vib_path(prev), self._burst_path(prev), self._pzem_path(prev),
+               self._torque_path(prev)]
         sib = [q for b in day for q in b.parent.glob(f"{b.stem}.[0-9]*{b.suffix}")]   # D-162 siblings
         for path in day + sib:
             if path.exists() and path.stat().st_size > 0:
@@ -221,6 +229,21 @@ class RawLogger:
                                     f.HZ, f.PF, f.alarm, round(f.latency_ms, 1)])
         self._pzem_fh.flush()  # type: ignore[union-attr]
 
+    def write_torque(self, t: TorqueSample, pc_ms: int) -> None:
+        """D-256: one load-cell / shaft-turn row, exactly as sent."""
+        if self._slow_fh is None or self._slow_fh.closed:      # closed logger
+            return
+        self._rotate_if_new_day()
+        if self._torque_writer is None:
+            p = self._same_layout(self._torque_path(self._current_date), _TORQUE_HEADER)
+            new = not p.exists()
+            self._torque_fh = p.open("a", encoding="utf-8", newline="")
+            self._torque_writer = csv.writer(self._torque_fh)
+            if new:
+                self._torque_writer.writerow(_TORQUE_HEADER)
+        self._torque_writer.writerow([self._now(), pc_ms, t.t_us, t.raw, t.n, t.raw_min, t.raw_max, t.turns, t.turn_us])
+        self._torque_fh.flush()  # type: ignore[union-attr]
+
     def write_rejected(self, line: str, reason: str = "invalid") -> None:
         if self._rej_fh is None or self._rej_fh.closed:
             return
@@ -228,13 +251,14 @@ class RawLogger:
         self._rej_fh.flush()
 
     def close(self) -> None:
-        for fh in (self._slow_fh, self._vib_fh, self._rej_fh, self._burst_fh, self._pzem_fh):
+        for fh in (self._slow_fh, self._vib_fh, self._rej_fh, self._burst_fh, self._pzem_fh, self._torque_fh):
             try:
                 fh.flush(); fh.close()  # type: ignore[union-attr]
             except Exception:
                 pass
         self._burst_fh = self._burst_writer = None
         self._pzem_fh = self._pzem_writer = None
+        self._torque_fh = self._torque_writer = None
         # Null out the writers so a late Qt-timer callback bails via the
         # guard clauses in write_slow / write_vib / write_rejected.
         self._slow_writer = None

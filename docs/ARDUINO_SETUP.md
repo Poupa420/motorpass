@@ -63,6 +63,7 @@ shouldn't be (leftover from the two-MPU setup).
 |---|---|---|
 | `Serial Monitor shows garbage` | Baud is 115200 instead of 250000. | Change baud dropdown to 250000. |
 | PZEM reads `nan` | RX/TX crossed, or PZEM AC side not on mains. | Crosses: Arduino `D18 (TX1) → PZEM RX`, `D19 (RX1) → PZEM TX`. |
+| Load cell shows `nan` (Rev F machine) | HX711 not powered, or DT / SCK swapped. | DT to pin 4, SCK to pin 5, RATE pin high. Stop-chain relay K3 is on pin 6. |
 | RPM stays 0 | Shaft magnet too far / weak, or A3144 wired reversed. | Move magnet within ~5 mm of the Hall; pinout is `VCC / OUT / GND`. |
 | One thermocouple reads 0 or `nan` | Broken junction or wrong SPI CS pin. | Swap the CS pin numbers in the firmware; test each MAX6675 in isolation. |
 | I²C shows only 0x40 (no MPU) | MPU VCC/GND swapped, or SDA/SCL swapped. | Check the pin order printed on the MPU module. |

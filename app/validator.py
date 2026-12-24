@@ -37,6 +37,7 @@ from .config import (
     TAG_AGE,
     TAG_BURST,
     TAG_SLOW,
+    TAG_TORQUE,
     TAG_VIB,
 )
 
@@ -124,6 +125,20 @@ class AgeSample:
         return all(0 <= a <= threshold_ms for a in vals)
 
 
+@dataclass
+class TorqueSample:
+    """D-256 (tag 'T'), 5 Hz: load-cell counts and shaft turns of the Rev F machine. raw = nan when no
+    load-cell value arrived (R3). Turns and their time stamps are counters: app.loaded_test makes speed of them."""
+    t_us: int
+    raw: float
+    n: int
+    raw_min: float
+    raw_max: float
+    turns: int
+    turn_us: int
+    raw_line: str = ""
+
+
 def _in(x: float, lo_hi: tuple[float, float]) -> bool:
     return lo_hi[0] <= x <= lo_hi[1]
 
@@ -136,7 +151,7 @@ def _in_or_nan(x: float, lo_hi: tuple[float, float]) -> bool:
     return lo_hi[0] <= x <= lo_hi[1]
 
 
-def parse_line(line: str) -> Optional[SlowSample | VibSample | BurstSample | AgeSample]:
+def parse_line(line: str) -> Optional[SlowSample | VibSample | BurstSample | AgeSample | TorqueSample]:
     """Return typed sample or None (bad line, silently rejected)."""
     line = line.strip()
     if not line or "," not in line:
@@ -211,6 +226,17 @@ def parse_line(line: str) -> Optional[SlowSample | VibSample | BurstSample | Age
                 if a != -1 and not (0 <= a <= 600_000):
                     return None
             return AgeSample(v_age, i_age, p_age, pf_age, hz_age, raw_line=line)
+
+        if tag == TAG_TORQUE:
+            if len(parts) != 7:
+                return None
+            t_us, n, turns, turn_us = (int(parts[k]) for k in (0, 2, 5, 6))
+            raw, lo, hi = (float(parts[k]) for k in (1, 3, 4))
+            if min(t_us, n, turns, turn_us) < 0 or max(t_us, turns, turn_us) >= 2**32:
+                return None
+            if (n == 0) != math.isnan(raw) or (n and not (-2**23 <= lo and lo - 1 <= raw <= hi + 1 and hi < 2**23)):
+                return None          # 24-bit converter; the mean lies between min and max (1 count of float rounding)
+            return TorqueSample(t_us, raw, n, lo, hi, turns, turn_us, raw_line=line)
 
         if tag == TAG_BURST:
             # B,<t_ms>,<ax>,<ay>,<az>

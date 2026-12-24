@@ -51,6 +51,10 @@
 // The pin (D3 / INT1) is left unconfigured; a future revision may reuse
 // it for another purpose. #define kept commented for the record.
 // #define PIN_FLOW             3             // (was INT1 for YF-S201)
+#define PIN_HX_DT            4             // D-256: HX711 load-cell amplifier, data
+#define PIN_HX_SCK           5             // D-256: HX711 clock
+#define PIN_CHAIN_OK         6             // D-256: relay K3, contact in the 24 V stop chain. LOW = everything drops
+#define LCD_ADDR             0x27          // D-256: optional 20x4 LCD behind a PCF8574
 #define PIN_TC1_CS           7
 #define PIN_TC2_CS           8
 #define PIN_TC3_CS           9
@@ -110,7 +114,66 @@ unsigned long g_burst_start_ms    = 0;
 static bool g_force_mpu_fail = false;   // D-181: "D5" test command — exercise the recovery path
 unsigned long g_last_burst_vib_ms = 0;
 
-void ISR_hall() { g_hall_pulses++; }
+// D-256: the time of the last turn. The PC computes speed from two (count, time) pairs, so
+// nothing is averaged or rounded here. Edges closer than 10 ms (6000 rpm) are contact noise.
+volatile unsigned long g_hall_us = 0;
+void ISR_hall() {
+    unsigned long t = micros();
+    if (g_hall_pulses && t - g_hall_us < 10000UL) return;
+    g_hall_us = t; g_hall_pulses++;
+}
+
+// D-256: HX711 load cell. Frame per the Avia HX711 data sheet: DT low = ready, 24 bits MSB first,
+// 25th clock = channel A gain 128 for the next conversion. SCK high must stay under 60 us.
+static long g_hx_sum = 0, g_hx_min = 0, g_hx_max = 0;
+static uint16_t g_hx_n = 0;
+static void hx_service() {
+    if (digitalRead(PIN_HX_DT) == HIGH) return;          // not ready, or not fitted (pull-up)
+    long v = 0;
+    for (uint8_t i = 0; i < 25; i++) {
+        noInterrupts();
+        digitalWrite(PIN_HX_SCK, HIGH); delayMicroseconds(1);
+        digitalWrite(PIN_HX_SCK, LOW);
+        interrupts();
+        delayMicroseconds(1);
+        if (i < 24) v = (v << 1) | digitalRead(PIN_HX_DT);
+    }
+    if (v & 0x800000L) v |= 0xFF000000L;                 // sign of the 24-bit word
+    if (v == 0x7FFFFFL || v == -0x800000L) return;       // saturated: not a measurement
+    if (!g_hx_n || v < g_hx_min) g_hx_min = v;
+    if (!g_hx_n || v > g_hx_max) g_hx_max = v;
+    g_hx_sum += v; g_hx_n++;                             // 2 s at 80 per second x 2^23 still fits 32 bits
+}
+
+// D-256: optional 20x4 display. The PC sends "L<row>,<text>"; one character goes out per loop pass
+// (0.7 ms) so the vibration stream keeps its 10 ms grid.
+static bool g_lcd = false;
+static char g_lcd_txt[4][21];
+static uint8_t g_lcd_dirty = 0, g_lcd_row = 0, g_lcd_col = 0;
+static void lcd_byte(uint8_t b, uint8_t rs) {
+    Wire.beginTransmission(LCD_ADDR);
+    for (uint8_t k = 0; k < 2; k++) {
+        uint8_t n = ((k ? b << 4 : b) & 0xF0) | 0x08 | rs;   // 0x08 = back light
+        Wire.write(n | 0x04); Wire.write(n);                 // EN high, EN low
+    }
+    Wire.endTransmission();
+}
+static void lcd_begin() {
+    Wire.beginTransmission(LCD_ADDR);
+    g_lcd = Wire.endTransmission() == 0;
+    if (!g_lcd) return;
+    delay(50);
+    const uint8_t init[] = {0x33, 0x32, 0x28, 0x0C, 0x06, 0x01};
+    for (uint8_t i = 0; i < sizeof(init); i++) { lcd_byte(init[i], 0); delay(5); }
+}
+static void lcd_service() {
+    if (!g_lcd || !g_lcd_dirty) return;
+    while (!(g_lcd_dirty & (1 << g_lcd_row))) { g_lcd_row = (g_lcd_row + 1) & 3; g_lcd_col = 0; }
+    static const uint8_t addr[4] = {0x80, 0xC0, 0x94, 0xD4};
+    if (g_lcd_col == 0) { lcd_byte(addr[g_lcd_row], 0); g_lcd_col = 1; return; }
+    lcd_byte(g_lcd_txt[g_lcd_row][g_lcd_col - 1], 0x01);
+    if (++g_lcd_col > 20) { g_lcd_dirty &= ~(1 << g_lcd_row); g_lcd_col = 0; }
+}
 // D-95: ISR_flow retired.
 
 // ────────── raw MODBUS PZEM read (library returns NaN reliably; raw works) ──────────
@@ -254,8 +317,8 @@ void setup() {
     // D-100 flash-verification: firmware build identifier so the app +
     // hardware_smoke_test.py can detect a stale flash. Bump FIRMWARE_BUILD
     // on every wire-format or hardware-configuration-affecting change.
-    Serial.println(F("FIRMWARE_BUILD 2026-10-24 D181"));
-    Serial.println(F("FIRMWARE_CAPS DLPF_CONTINUOUS=44Hz DLPF_BURST=94Hz FLOW=off AGES=on HEARTBEAT=5000ms TAMB=removed"));
+    Serial.println(F("FIRMWARE_BUILD 2026-12-24 D256"));
+    Serial.println(F("FIRMWARE_CAPS DLPF_CONTINUOUS=44Hz DLPF_BURST=94Hz FLOW=off AGES=on HEARTBEAT=5000ms TAMB=removed TORQUE=HX711 HALL=period"));
 
 
     // -------------------------------------------------
@@ -356,6 +419,10 @@ void setup() {
     // MAX6675 modules — no begin() needed
 
     pinMode(PIN_HALL, INPUT_PULLUP);
+    pinMode(PIN_CHAIN_OK, OUTPUT); digitalWrite(PIN_CHAIN_OK, LOW);
+    pinMode(PIN_HX_DT, INPUT_PULLUP);                    // D-256: no board = never ready
+    pinMode(PIN_HX_SCK, OUTPUT); digitalWrite(PIN_HX_SCK, LOW);
+    lcd_begin();
     // D-169: pull-up on the shared MAX6675 SO line. A chip that is not
     // really selected (CS wire open) leaves SO floating; a floating 0x0000
     // passed the D-163 frame check as a "valid" 0.00 degC. With the pull-up
@@ -384,12 +451,32 @@ void setup() {
 //   R1  → close the INA226 test relay (connect winding to test circuit)
 //   R0  → open the INA226 test relay (isolate)
 // Each command ends with '\n'. Firmware echoes ACK/NAK for the app to log.
+// D-256: K3 is closed only while the PC is alive. Each time the motor is switched off (by the PC, a safety
+// trip or the watchdog) it opens for 2 s: the brake drive must not keep turning the shaft on its own.
+static void chain_service() {
+    static bool was_on = false;
+    static unsigned long cut_ms = 0;
+    bool on = digitalRead(PIN_SSR_MOTOR) == HIGH;
+    unsigned long now = millis();
+    if (was_on && !on) cut_ms = now | 1;
+    was_on = on;
+    if (cut_ms && now - cut_ms > 2000UL) cut_ms = 0;
+    bool host = g_last_host_ms && now - g_last_host_ms <= HOST_TIMEOUT_MS;
+    digitalWrite(PIN_CHAIN_OK, host && !cut_ms ? HIGH : LOW);
+}
+
 static void handleCommand(const char *cmd) {
     if (!cmd[0]) return;
     if      (!strcmp(cmd, "M1")) { digitalWrite(PIN_SSR_MOTOR, HIGH); Serial.println(F("# ACK M1")); }
     else if (!strcmp(cmd, "M0")) { digitalWrite(PIN_SSR_MOTOR, LOW);  Serial.println(F("# ACK M0")); }
     else if (!strcmp(cmd, "R1")) { digitalWrite(PIN_RELAY_TEST, LOW); Serial.println(F("# ACK R1")); }
     else if (!strcmp(cmd, "R0")) { digitalWrite(PIN_RELAY_TEST, HIGH);Serial.println(F("# ACK R0")); }
+    else if (cmd[0] == 'L' && cmd[1] >= '0' && cmd[1] <= '3' && cmd[2] == ',') {   // D-256 display text
+        uint8_t r = cmd[1] - '0', i = 0;
+        for (; i < 20 && cmd[3 + i]; i++) g_lcd_txt[r][i] = cmd[3 + i];
+        for (; i < 20; i++) g_lcd_txt[r][i] = ' ';
+        g_lcd_dirty |= 1 << r;                         // no reply: sent often
+    }
     else if (!strcmp(cmd, "H"))  { /* D-147 heartbeat: refresh only, no reply */ }
     else if (cmd[0] == 'D' && cmd[1] == '3') {   // D-169: "D3 <pin>" raw TC read on any CS pin
         int pin = atoi(cmd + 2);                   // for moving a CS wire to isolate pin vs wire
@@ -443,7 +530,7 @@ static void handleCommand(const char *cmd) {
 }
 
 static void pollCommands() {
-    static char buf[16];
+    static char buf[28];                       // D-256: "L0," + 20 characters
     static uint8_t idx = 0;
     while (Serial.available()) {
         char c = (char)Serial.read();
@@ -598,6 +685,9 @@ void loop() {
     t_pass = t_us;
     pollCommands();
     pzem_service();                                   // D-147: never blocks
+    hx_service();
+    lcd_service();
+    chain_service();
     unsigned long now = millis();
     if (digitalRead(PIN_SSR_MOTOR) == HIGH && now - g_last_host_ms > HOST_TIMEOUT_MS) {
         digitalWrite(PIN_SSR_MOTOR, LOW);
@@ -757,6 +847,16 @@ void loop() {
         Serial.print(','); Serial.print(flow_total);
         Serial.print(','); Serial.print(v_ina, 4);       // INA226 V (0 if not wired)
         Serial.print(','); Serial.println(i_ina, 4);     // INA226 I (0 if not wired)
+
+        // D-256 torque and speed line: T,<micros>,<mean raw>,<n>,<min>,<max>,<turns>,<micros of last turn>
+        noInterrupts(); unsigned long h_n = g_hall_pulses, h_us = g_hall_us; interrupts();
+        Serial.print(F("T,")); Serial.print(micros()); Serial.print(',');
+        if (g_hx_n) {
+            Serial.print((float)g_hx_sum / g_hx_n, 0); Serial.print(','); Serial.print(g_hx_n); Serial.print(',');
+            Serial.print(g_hx_min); Serial.print(','); Serial.print(g_hx_max);
+        } else Serial.print(F("nan,0,nan,nan"));             // R3: no load cell is not zero torque
+        Serial.print(','); Serial.print(h_n); Serial.print(','); Serial.println(h_us);
+        g_hx_sum = 0; g_hx_n = 0;
 
         // D-112 per-field age line — emitted parallel to every S line so
         // the PC can compute genuine per-field synchronisation. Tag 'A'

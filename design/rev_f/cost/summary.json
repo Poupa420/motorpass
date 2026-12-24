@@ -1,0 +1,33 @@
+{
+ "A": {
+  "groups": {
+   "Steel": 3313,
+   "Workshop": 6700,
+   "Brake": 19818,
+   "Measurement": 2928,
+   "Electrical": 36853,
+   "Display": 413
+  },
+  "published": 46701,
+  "estimate": 23326,
+  "total": 70027,
+  "with_20pct_KDV": 84032,
+  "without_new_brake_motor": 60298
+ },
+ "B": {
+  "groups": {
+   "Steel": 3313,
+   "Workshop": 6700,
+   "Brake": 19818,
+   "Measurement": 9689,
+   "Electrical": 36853,
+   "Display": 8414
+  },
+  "published": 59962,
+  "estimate": 24826,
+  "total": 84788,
+  "with_20pct_KDV": 101746,
+  "without_new_brake_motor": 75059
+ },
+ "steel_kg": 58.0
+}

@@ -1,0 +1,23 @@
+key,item,price_TRY,vat,supplier,url,date_read,evidence
+drive,"INVT GD20-2R2G-S2-EU, 2.2 kW, 1-phase 220 V in, built-in brake chopper",5969.53,incl. KDV,elektrik-market.com,https://www.elektrik-market.com,2026-12-24,"search listing; a second shop showed 6,324.00 but was out of stock"
+resistor,"Brake resistor 40 ohm 1000 W, aluminium, IP65",1091.28,incl. KDV,meonotomasyon.com,https://meonotomasyon.com/urun/50-ohm-1000-watt-frenleme-direnci,2026-12-24,page opened (same price for 30 to 100 ohm)
+brake,"Motor 3 kW 2-pole 230/400 V, frame 100L, used as the brake",11674.8,incl. KDV,empodepo,https://www.empodepo.com,2026-12-24,search listing; the shop can use a rewound motor it owns instead
+coupling,"Jaw coupling size 28, machined, bores 14/19/24/28",626.4,excl. KDV,hidrolikdunyasi.com,https://hidrolikdunyasi.com/urun/dk-28-islenmis-takim-kaplin-1p1-24mm,2026-12-24,page opened; torque rating not given: ask
+cell,Load cell 10 kg with HX711 amplifier,221.86,incl. KDV,meonotomasyon.com,https://meonotomasyon.com,2026-12-24,search listing
+hall,Hall sensor module KY-003 plus magnet,39.94,incl. KDV,Trendyol,https://www.trendyol.com,2026-12-24,search listing
+bearing,Bearing 6201-2Z,67.2,incl. KDV,rulmanfiyati.com,https://rulmanfiyati.com/i/skf-6201-2z-rulman-fiyatlari,2026-12-24,search listing
+contactor,"Contactor 18 A AC-3, 24 V DC coil (LC1D18BD)",2397.96,incl. KDV,mutel.com.tr,https://www.mutel.com.tr,2026-12-24,search listing
+mpcb,"Motor protection breaker, adjustable",857.66,incl. KDV,Trendyol (Helios 9 to 14 A),https://www.trendyol.com,2026-12-24,search listing; other ranges assumed to cost the same
+rcbo,RCBO 1P+N C20 30 mA (Siemens 5SU1353-1KK20 is type AC; ask for type A),2595.0,incl. KDV,hepsiburada,https://www.hepsiburada.com/siemens-5su1353-1kk20-20a-30ma-tip-ac-2p-kacak-akim-korumali-otomatik-sigorta-pm-HBC0000HB3M0J,2026-12-24,search listing
+isolator,"Main isolator 32 A, red/yellow, lockable (3LD2203-0TK53)",1340.15,excl. KDV,e-alkan.com,https://www.e-alkan.com,2026-12-24,search listing
+estop,"Emergency stop 22 mm, latching, 1 NC",230.0,incl. KDV,Trendyol,https://www.trendyol.com,2026-12-24,search listing
+interlock,"Guard switch EMAS L51K25LUM321, 1 NO + 2 NC",805.46,incl. KDV,atakmarket.com,https://www.atakmarket.com,2026-12-24,search listing
+psu,24 V DC supply 60 W (Mean Well MDR-60-24),1479.64,incl. KDV,Trendyol,https://www.trendyol.com,2026-12-24,search listing
+cab,Steel enclosure 600x400x200,6850.0,excl. KDV,see Rev E SOURCES.csv,,2026-12-24,"Rev E list, read 24 Dec 2026"
+panel,Operator panel box 300x200x80 (price of the larger 300x400x200 box used),2760.0,excl. KDV,see Rev E SOURCES.csv,,2026-12-24,"Rev E list, read 24 Dec 2026"
+cee,CEE plug 32 A 2P+E,605.36,incl. KDV,hepsiburada (Bemis),https://www.hepsiburada.com/bemis-35-092-duz-fis-3-32a-220v-cee-norm-yuksek-iletkenlik-ozelligi-ile-mavi-renkli-pm-HB00000C6S9O,2026-12-24,search listing
+lcd,LCD 20x4 I2C,496.03,incl. KDV,Trendyol,https://www.trendyol.com,2026-12-24,search listing
+mass5,"Test mass 5 kg, M1, cast iron",1710.0,excl. KDV,kimyanex.com.tr,https://www.kimyanex.com.tr,2026-12-24,"search listing; VAT basis not stated, taken as excl."
+hdmi,7 inch HDMI touch display,2987.57,incl. KDV,tlsrobotik,https://www.tlsrobotik.com,2026-12-24,search listing
+pi,"Raspberry Pi 4, 4 GB",7108.56,incl. KDV,trotik,https://www.trotik.com.tr,2026-12-24,search listing
+analyser,Panel power analyser Entes MPR-24,6312.96,incl. KDV,Trendyol,https://www.trendyol.com,2026-12-24,search listing; accuracy class to be read from its data sheet before buying

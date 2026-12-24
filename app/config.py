@@ -29,6 +29,7 @@ TAG_BURST = "B"   # D-73 Option A: 250 Hz burst lines (t_ms, ax, ay, az)
 BURST_DURATION_MS = 2000   # SOURCED — firmware tpqi_rig.ino BURST_DURATION_MS (D-84)
 BURST_FS_HZ = 250.0        # SOURCED — firmware BURST_VIB_INTERVAL_MS = 4 ms
 BURST_MIN_COMPLETE_FRAC = 0.9  # UNSOURCED (D-174): an FFT needs ≥ 90 % of the 500 burst samples, else refused as incomplete
+TAG_TORQUE = "T"  # D-256: load cell + shaft turns (Rev F machine): t_us, raw, n, min, max, turns, turn_us
 TAG_AGE = "A"     # D-112: per-field PZEM ages (V/I/P/PF/HZ) alongside every S line
 PZEM_FRESH_AGE_MS = 3000   # SOURCED — D-114 Lock 3 age budget (3.0 s); older = stale register
 

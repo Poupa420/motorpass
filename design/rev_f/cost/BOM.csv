@@ -1,0 +1,47 @@
+config,group,item,qty,unit,unit_price_TRY,line_TRY,status,source
+A+B,Steel,"RHS 80x40x3 S235, net 1.60 m + 15 % waste",1.84,m,281.55,518.05,PUBLISHED,"Rev E SOURCES.csv, Istanbul list price"
+A+B,Steel,"SHS 40x40x2 S235, net 3.71 m + 15 % waste",4.27,m,127.0,542.29,PUBLISHED,"Rev E SOURCES.csv, Istanbul list price"
+A+B,Steel,"SHS 50x50x3 S235, net 1.00 m + 15 % waste",1.15,m,230.65,265.25,PUBLISHED,"Rev E SOURCES.csv, Istanbul list price"
+A+B,Steel,"SHS 30x30x2 S235, net 4.09 m + 15 % waste",4.7,m,96.85,455.19,PUBLISHED,"Rev E SOURCES.csv, Istanbul list price"
+A+B,Steel,"Plate, angle and perforated sheet, net 28.9 kg + 30 % waste",37.6,kg,40.77,1532.95,PUBLISHED,Rev E SOURCES.csv; perforated sheet and 12 mm plate cost more
+A+B,Workshop,Laser or plasma cutting of 12 plate drawings (22 pieces),1,job,3000,3000,ESTIMATE,quote needed
+A+B,Workshop,Lathe: skim two discs together,1,job,1000,1000,ESTIMATE,quote needed
+A+B,Workshop,"Bolts, washers, 4 levelling feet, 2 rod ends, hinge",1,set,2000,2000,ESTIMATE,quote needed
+A+B,Workshop,"Primer and paint, 2 kg",1,set,700,700,ESTIMATE,quote needed
+A+B,Brake,"Motor 3 kW 2-pole 230/400 V, frame 100L, used as the brake",1,pc,9729.0,9729.0,PUBLISHED,empodepo; search listing; the shop can use a rewound motor it owns instead
+A+B,Brake,"INVT GD20-2R2G-S2-EU, 2.2 kW, 1-phase 220 V in, built-in brake chopper",1,pc,4974.61,4974.61,PUBLISHED,"elektrik-market.com; search listing; a second shop showed 6,324.00 but was out of stock"
+A+B,Brake,"Brake resistor 40 ohm 1000 W, aluminium, IP65",4,pc,909.4,3637.6,PUBLISHED,meonotomasyon.com; page opened (same price for 30 to 100 ohm)
+A+B,Brake,"Jaw coupling size 28, machined, bores 14/19/24/28",1,pc,626.4,626.4,PUBLISHED,hidrolikdunyasi.com; page opened; torque rating not given: ask
+A+B,Brake,Bearing 6201-2Z,4,pc,56.0,224.0,PUBLISHED,rulmanfiyati.com; search listing
+A+B,Brake,"Extra coupling halves, 14, 19 and 24 mm bore",2,pc,313.2,626.4,ESTIMATE,half of the published set price; quote needed
+A+B,Measurement,Load cell 10 kg with HX711 amplifier,1,pc,184.88,184.88,PUBLISHED,meonotomasyon.com; search listing
+A+B,Measurement,Hall sensor module KY-003 plus magnet,1,pc,33.28,33.28,PUBLISHED,Trendyol; search listing
+A+B,Measurement,"Test mass 5 kg, M1, cast iron",1,pc,1710.0,1710.0,PUBLISHED,"kimyanex.com.tr; search listing; VAT basis not stated, taken as excl."
+A+B,Measurement,"Test mass 2 kg, M1",1,pc,1000,1000,ESTIMATE,quote needed
+A+B,Measurement,Arduino Mega 2560,1,pc,0,0,OWNED,from the existing rig
+A+B,Measurement,PZEM-004T v3 power meter,1,pc,0,0,OWNED,from the existing rig
+A+B,Measurement,3 x MAX6675 + thermocouple,1,pc,0,0,OWNED,from the existing rig
+A+B,Measurement,MPU6050 accelerometer,1,pc,0,0,OWNED,from the existing rig
+A+B,Measurement,Solid-state relay,1,pc,0,0,OWNED,from the existing rig
+A+B,Measurement,"Megger, multimeter, clamp meter",1,pc,0,0,OWNED,from the existing rig
+A+B,Measurement,Laptop,1,pc,0,0,OWNED,from the existing rig
+A+B,Electrical,Steel enclosure 600x400x200,1,pc,6850.0,6850.0,PUBLISHED,"see Rev E SOURCES.csv; Rev E list, read 24 Dec 2026"
+A+B,Electrical,Operator panel box 300x200x80 (price of the larger 300x400x200 box used),1,pc,2760.0,2760.0,PUBLISHED,"see Rev E SOURCES.csv; Rev E list, read 24 Dec 2026"
+A+B,Electrical,"Main isolator 32 A, red/yellow, lockable (3LD2203-0TK53)",1,pc,1340.15,1340.15,PUBLISHED,e-alkan.com; search listing
+A+B,Electrical,RCBO 1P+N C20 30 mA (Siemens 5SU1353-1KK20 is type AC; ask for type A),1,pc,2162.5,2162.5,PUBLISHED,hepsiburada; search listing
+A+B,Electrical,"Motor protection breaker, adjustable",3,pc,714.72,2144.15,PUBLISHED,Trendyol (Helios 9 to 14 A); search listing; other ranges assumed to cost the same
+A+B,Electrical,"Contactor 18 A AC-3, 24 V DC coil (LC1D18BD)",2,pc,1998.3,3996.6,PUBLISHED,mutel.com.tr; search listing
+A+B,Electrical,"Emergency stop 22 mm, latching, 1 NC",1,pc,191.67,191.67,PUBLISHED,Trendyol; search listing
+A+B,Electrical,"Guard switch EMAS L51K25LUM321, 1 NO + 2 NC",1,pc,671.22,671.22,PUBLISHED,atakmarket.com; search listing
+A+B,Electrical,24 V DC supply 60 W (Mean Well MDR-60-24),1,pc,1233.03,1233.03,PUBLISHED,Trendyol; search listing
+A+B,Electrical,CEE plug 32 A 2P+E,1,pc,504.47,504.47,PUBLISHED,hepsiburada (Bemis); search listing
+A+B,Electrical,"RCD for the drive branch, 40 A, 100 to 300 mA, type F or B",1,pc,2500,2500,ESTIMATE,"quote needed; a 40 A 30 mA type A unit is published at 2,063.77 TRY"
+A+B,Electrical,"Cable, terminals, duct, DIN rail, glands, thermostat, buttons, 10 k knob, fuses, labels, 3 sockets",1,set,5000,5000,ESTIMATE,quote needed
+A+B,Electrical,"Relay module K3 (24 V contact), brake switch REV-0-FWD, 3 signal contacts for Q1 to Q3",1,set,1500,1500,ESTIMATE,quote needed
+A+B,Electrical,"Qualified electrician: wiring, earth test, inspection",1,job,6000,6000,ESTIMATE,quote needed
+A,Display,LCD 20x4 I2C,1,pc,413.36,413.36,PUBLISHED,Trendyol; search listing
+B,Display,7 inch HDMI touch display,1,pc,2489.64,2489.64,PUBLISHED,tlsrobotik; search listing
+B,Display,"Raspberry Pi 4, 4 GB",1,pc,5923.8,5923.8,PUBLISHED,trotik; search listing
+B,Measurement,Panel power analyser Entes MPR-24,1,pc,5260.8,5260.8,PUBLISHED,Trendyol; search listing; accuracy class to be read from its data sheet before buying
+B,Measurement,"RS-485 adapter, USB hub, sensor plugs, magnetic mounts for the vibration and temperature sensors",1,set,1500,1500,ESTIMATE,quote needed
+B,Measurement,Low-resistance (4-wire) ohmmeter,1,pc,,,NO PRICE,"price unavailable; until bought, the shop multimeter is used"

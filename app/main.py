@@ -49,7 +49,7 @@ from .ui.nameplate import NameplateScreen
 from .ui.review import ReviewScreen
 from .ui.test_screen import TestScreen
 from .ui.welcome import WelcomeScreen
-from .validator import AgeSample, BurstSample, SlowSample, VibSample, parse_line
+from .validator import AgeSample, BurstSample, SlowSample, TorqueSample, VibSample, parse_line
 from .vibration_metrics import live_window_rms_mm_s
 
 _log = logging.getLogger("tpqi.main")
@@ -137,7 +137,8 @@ class MainWindow(QMainWindow):
             btn.setMenu(m); tb.addWidget(btn)
         _menu_button("Calibration ▾", [
             ("CT calibration (kettle + clamp meter)", self._open_calibration),
-            ("Meter phase check (run capacitor)", self._open_phase_check)])
+            ("Meter phase check (run capacitor)", self._open_phase_check),
+            ("Torque calibration (masses, Rev F machine)", self._open_torque_cal)])
         _menu_button("Shop day ▾", [
             ("What is this motor? (retest / after rewind / twin / seeded)", self._open_link_motor),
             ("Set rewind reference → TPQI v2 verdict", self._open_reference),
@@ -154,6 +155,8 @@ class MainWindow(QMainWindow):
         # D-104 (Prompt 2 item 2): six shelfware modules wired.
         act_noload = tb.addAction("No-load sweep")
         act_noload.triggered.connect(self._open_noload_sweep)  # type: ignore[union-attr]
+        act_loaded = tb.addAction("Loaded test (efficiency)")
+        act_loaded.triggered.connect(self._open_loaded_test)  # type: ignore[union-attr]
         act_xval = tb.addAction("Cross-validation")
         act_xval.triggered.connect(self._open_cross_validation)  # type: ignore[union-attr]
         act_eqsum = tb.addAction("Equation summary")
@@ -169,6 +172,11 @@ class MainWindow(QMainWindow):
         # D-116: always-visible calibration state — red = electrical outputs refused.
         self._cal_banner = QLabel(); tb.addWidget(self._cal_banner)
         self._refresh_cal_banner()
+
+        # D-256: last 10 minutes of load-cell rows and calibrated power rows, (pc seconds, value)
+        from collections import deque
+        self._torque_buf: deque = deque(maxlen=3000)
+        self._power_buf: deque = deque(maxlen=3000)
 
         # Serial pump — one 20 ms tick pulls every available line
         self._pump = QTimer(self); self._pump.setInterval(20)
@@ -1031,6 +1039,49 @@ class MainWindow(QMainWindow):
             return None, None, None
         return slow.V, correct_current(slow.I_pzem, self.calibration), correct_power(slow.P, self.calibration)
 
+    # ─── D-256 Rev F machine: torque calibration and loaded test ───
+    def _pc_s(self) -> float:
+        import time
+        return time.monotonic() - getattr(self.backend, "_t0", 0.0)
+
+    def _note_power(self, s: SlowSample, millis: int, age: AgeSample | None) -> None:
+        from .config import PZEM_FRESH_AGE_MS
+        from .corrections import correct_power
+        if self.calibration.refusal_reason() or age is None or not age.all_fresh(PZEM_FRESH_AGE_MS):
+            return
+        self._power_buf.append((millis / 1000.0, dict(V=s.V, I=correct_current(s.I_pzem, self.calibration),
+                                                      P=correct_power(s.P, self.calibration), PF=s.PF, HZ=s.HZ)))
+
+    def _open_torque_cal(self) -> None:
+        from .ui.loaded_test_dialog import TorqueCalDialog
+        if self.relays.motor_on:
+            QMessageBox.warning(self, "Motor is running", "Torque calibration needs the motor off and the main isolator off.")
+            return
+        TorqueCalDialog(Path(self.base_dir), self._torque_buf, self._pc_s, self).exec()
+
+    def _open_loaded_test(self) -> None:
+        from .ui.loaded_test_dialog import LoadedTestDialog
+        if self.s_test is None:
+            QMessageBox.information(self, "Open a motor first", "Open the motor and do its standard test first (resistance, insulation, no-load run).")
+            return
+        if self.s_test.engine.energised:
+            QMessageBox.warning(self, "Motor is running", "Finish or stop the current test step first.")
+            return
+        why = self.s_test.interlock_reason()
+        if why or not self._torque_buf:
+            QMessageBox.warning(self, "Loaded test not possible",
+                why or "No load-cell line has arrived. This test needs the Rev F machine and firmware D256.")
+            return
+        ts = self.s_test
+        dlg = LoadedTestDialog(Path(self.base_dir), ts.mf.base, float(ts.nameplate.i_rated_a), self._torque_buf, self._power_buf, self._pc_s,   # type: ignore[arg-type]
+                               self.relays.motor_energise, self.relays.motor_deenergise, lambda: ts.safety.latched, self.relays.display, self)
+        try:
+            dlg.exec()
+        finally:
+            self.relays.motor_deenergise()
+        if dlg.saved:
+            ts.mf.log(f"loaded test saved: {dlg.saved.name}")
+
     def _open_phase_check(self) -> None:
         from .ui.field_dialogs import PhaseCheckDialog
         if self.s_test is not None:
@@ -1126,6 +1177,7 @@ class MainWindow(QMainWindow):
         self.raw.write_slow(s2, millis, age)
         self._stream_counts["S"] += 1
         self._last_slow, self._last_age = s2, age
+        self._note_power(s2, millis, age)
         self._last_slow_t = datetime.now(KKTC_TZ).isoformat(timespec="milliseconds")
         self._last_slow_millis = millis
         self._motor_ever_on = self._motor_ever_on or bool(self.relays.motor_on)
@@ -1174,7 +1226,7 @@ class MainWindow(QMainWindow):
                 # Log them rather than polluting rejected.log.
                 # D-135: A (ages) and B (burst) are data tags too — a corrupt one
                 # belongs in rejected.log, not the firmware banner log.
-                if stripped and stripped[0] not in "SVAB0123456789":
+                if stripped and stripped[0] not in "SVABT0123456789":
                     lvl = (logging.WARNING
                            if ("ERROR" in stripped or "NOT FOUND" in stripped)
                            else logging.INFO)
@@ -1225,6 +1277,7 @@ class MainWindow(QMainWindow):
                 if pending is not None:
                     s_prev, m_prev = pending
                     self.raw.write_slow(s_prev, m_prev, sample)
+                    self._note_power(s_prev, m_prev, sample)
                     self._stream_counts["S"] += 1
                     self._pending_slow = None
                     if self.s_test:
@@ -1237,6 +1290,9 @@ class MainWindow(QMainWindow):
                 if hasattr(self, "liveness_bar"):
                     self.liveness_bar.set_last_age(sample)
                 # A with no pending S → drop silently (firmware race)
+            elif isinstance(sample, TorqueSample):         # D-256
+                self.raw.write_torque(sample, millis)
+                self._torque_buf.append((millis / 1000.0, sample))
             elif isinstance(sample, BurstSample):
                 self.raw.write_burst(sample, millis)   # D-133: was silently dropped
             elif isinstance(sample, VibSample):
