@@ -1,0 +1,16 @@
+{
+  "r_1min_mohm": 363.0,
+  "r_10min_mohm": null,
+  "pi": null,
+  "band": "INTACT",
+  "test_voltage_v": 1000,
+  "verdict": "Winding INTACT — insulation 363 MΩ at 1 min and 556 MΩ at 3 min (IEEE 43 min 5 MΩ). No short to frame.",
+  "dated": "2026-10-24T19:20:44+03:00",
+  "ieee43_in_scope": false,
+  "scope_note": "Motor below the IEEE 43 §1 scope (750 W); the 5 MΩ minimum is applied as a workshop reference.",
+  "interpretability_note": "",
+  "r_3min_mohm": 556.0,
+  "r_1min_over_range": false,
+  "r_3min_over_range": false,
+  "method": "ir_1min_3min"
+}

@@ -1,0 +1,27 @@
+{
+  "v_v": 229.3,
+  "i_a": 8.883,
+  "pf": 0.21,
+  "input_power_w": 423.2,
+  "apparent_va": 2036.9,
+  "reactive_var": 1992.5,
+  "r_cold_ohm": 2.2,
+  "r_hot_ohm": 2.4161,
+  "t_hot_c": 45.0,
+  "copper_loss_w": 190.7,
+  "constant_loss_w": 411.0,
+  "total_loss_w": 601.7,
+  "waste_w": null,
+  "estimated_output_w": null,
+  "efficiency": null,
+  "efficiency_band": "INCONSISTENT",
+  "assumed_hours_per_year": 900,
+  "wasted_kwh_per_year": null,
+  "method_note": "Loss segregation (EQ-12, IEEE Std 114-2010 §7): copper loss I²R_hot with R_hot from the copper 234.5 temperature formula (EQ-09) at the measured housing temp, constant loss from a separate no-load run at rated voltage. Total loss = sum. This shop uses this method because D-01 rules out a dynamometer.",
+  "verdicts": [
+    "Input 423 W @ 229 V × 8.88 A × PF 0.21 → apparent 2037 VA (reactive 1992 VAR).",
+    "Copper loss (I²R_hot) = 191 W using R_hot=2.416 Ω (2.200 Ω cold → corrected for 45 °C winding).",
+    "Constant loss (from separate no-load run) = 411 W.",
+    "Segregated losses 191 W + 411 W = 602 W exceed the measured input 423 W — the inputs are inconsistent (stale or mixed-calibration readings, or a no-load run under different conditions). Efficiency and annual waste are NOT computable."
+  ]
+}

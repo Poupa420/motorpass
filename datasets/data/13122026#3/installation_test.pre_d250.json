@@ -1,0 +1,24 @@
+{
+  "anchored": {
+    "condition": "anchored",
+    "vib_rms_mm_s": 1.9013480974636363,
+    "mic_level_adc": 21627.1852372702,
+    "duration_s": 33.13914016099989,
+    "n_samples": 2974,
+    "housing_c_end": 29.5
+  },
+  "unanchored": {
+    "condition": "unanchored",
+    "vib_rms_mm_s": 2.4839826290459914,
+    "mic_level_adc": 23173.946499684796,
+    "duration_s": 33.32764111100005,
+    "n_samples": 2997,
+    "housing_c_end": 29.75
+  },
+  "vib_ratio": 1.306,
+  "sound_ratio": 1.072,
+  "max_ratio": 1.306,
+  "verdict": "SENSITIVE",
+  "plain_note": "Vibration / sound noticeably worse when loose. Motor is sensitive to installation quality — flag for the customer to fit rigidly.",
+  "dated": "2026-12-13T18:20:40+03:00"
+}

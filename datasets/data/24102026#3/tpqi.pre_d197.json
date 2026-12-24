@@ -1,0 +1,37 @@
+{
+  "s_ra": 0.0,
+  "s_ic": 100.0,
+  "s_pf": 0.0,
+  "tpqi": 30.0,
+  "band": "LOW",
+  "veto_triggered": false,
+  "inputs": {
+    "R_meas_ohm": 5.1,
+    "R_nominal_ohm": 2.85,
+    "R_ratio": 1.789,
+    "I_NL_A": 1.915685831397433,
+    "I_FL_A": 4.6,
+    "I_ratio": 0.416,
+    "PF_steady_state": 0.52
+  },
+  "advisories": [
+    {
+      "level": "red",
+      "sub_score": "S_Ra",
+      "value": 0.0,
+      "threshold": 20.0,
+      "failure_modes": "wire cross-section mismatch, turn-count error, copper temperature correction error",
+      "recommended_check": "re-measure R_meas with multimeter at winding leads; verify wire diameter with caliper (D-36: verified by shop chief); cross-check r_nominal against SP_R_NOMINAL_LOOKUP class",
+      "citation": "Fitzgerald 'Electric Machinery' 7th ed ch 6 §6.1"
+    },
+    {
+      "level": "red",
+      "sub_score": "S_PF",
+      "value": 0.0,
+      "threshold": 20.0,
+      "failure_modes": "start capacitor degraded, start-winding turns shorted, starting circuit topology mismatch",
+      "recommended_check": "measure start-cap µF (if present); megger start-winding vs ground (IEEE 43-2013); check for centrifugal switch failing to close on start",
+      "citation": "Veinott ch 12; IEEE Std 43-2013 §7"
+    }
+  ]
+}

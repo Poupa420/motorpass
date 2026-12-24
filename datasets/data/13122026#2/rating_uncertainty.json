@@ -1,0 +1,19 @@
+{
+  "written": "2026-12-19",
+  "motor": "13122026#2",
+  "candidates_kw": [
+    1.1,
+    1.5
+  ],
+  "status": "UNRESOLVED \u2014 two conflicting operator entries for the same motor; neither is proven by a nameplate photo yet",
+  "evidence": [
+    "24102026#2/nameplate.json + session_log 2026-10-24T18:01:34: 'Nameplate saved \u2014 UNKNOWN 1.5 kW' (operator AE); speed 1400 rpm; run-cap nameplate 50 uF",
+    "24102026#2/inspection.json: nameplate_run_cap_uf 40.0 (contradicts the 50 uF in the same day's nameplate.json)",
+    "13122026#2/nameplate.json + session_log 2026-12-13T17:01:39: 'Nameplate saved \u2014 UNKNOWN 1.1 kW'; speed blank; run-cap nameplate 45 uF",
+    "manufacturer recorded as UNKNOWN on both days; i_rated 10 A on both days",
+    "13122026#2/retest_of.json: same physical motor as 24102026#2"
+  ],
+  "not_assumed": "A missing or illegible nameplate is NOT assumed. Resolve from the existing nameplate photo (Google Photos) \u2014 no new measurement.",
+  "how_to_resolve": "set the true kW in 13122026#2/nameplate.json via the app (old copy kept), then delete or rename this file and re-run python -m scripts.energy_report",
+  "source": "D-252"
+}

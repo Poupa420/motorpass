@@ -1,0 +1,24 @@
+{
+  "anchored": {
+    "condition": "anchored",
+    "vib_rms_mm_s": 4.764055295254278,
+    "mic_level_adc": 31260.793671239557,
+    "duration_s": 33.23780501799956,
+    "n_samples": 2989,
+    "housing_c_end": 32.0
+  },
+  "unanchored": {
+    "condition": "unanchored",
+    "vib_rms_mm_s": null,
+    "mic_level_adc": 54325.03314924336,
+    "duration_s": 33.262846731000536,
+    "n_samples": 1437,
+    "housing_c_end": 32.0
+  },
+  "vib_ratio": null,
+  "sound_ratio": 1.738,
+  "max_ratio": 1.738,
+  "verdict": "SENSITIVE",
+  "plain_note": "Vibration / sound noticeably worse when loose. Motor is sensitive to installation quality — flag for the customer to fit rigidly. Vibration was not measured in both phases (MPU failed or frozen) — verdict from sound only.",
+  "dated": "2026-12-13T16:27:45+03:00"
+}

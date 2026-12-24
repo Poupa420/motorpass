@@ -1,0 +1,11 @@
+{
+  "hours_per_year": 1050,
+  "hours_source": "D-14 duty-cycle assumption (3 h/day × 350 d) — UNSOURCED; replace with the customer's answer",
+  "tariff_tl_per_kwh": 12.092,
+  "tariff_source": "KIB-TEK 02 konut tarifesi, 251–500 kWh band (the marginal band of a household above 250 kWh/month), 'Tarife Ücretleri 1 Haziran 2026'dan itibaren', https://www.kibtek.com/wp-content/uploads/Tarifeler/28072026.pdf — opened 2026-11-18",
+  "tl_per_usd": null,
+  "fx_source": "",
+  "fx_date": "",
+  "shop_rewinds_per_year": null,
+  "rewinds_source": ""
+}

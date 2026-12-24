@@ -1,0 +1,85 @@
+{
+  "motor": "24102026#1",
+  "method": "EQ-47 vibration-envelope coast-down (D-214) \u2014 RANK-ONLY, inertia unknown",
+  "events": [
+    {
+      "step": "no-load stopped manually",
+      "t_off": "2026-10-24T15:26:33.734+03:00",
+      "coast_s": null,
+      "floor_g": 0.0022567978416764365,
+      "running_rms_g": 0.0024579224473494908,
+      "refused_reason": "running vibration not clearly above the floor"
+    },
+    {
+      "step": "no-load stopped manually",
+      "t_off": "2026-10-24T15:27:36.336+03:00",
+      "coast_s": null,
+      "floor_g": null,
+      "running_rms_g": null,
+      "refused_reason": "no motor-off noise floor"
+    },
+    {
+      "step": "operational stopped",
+      "t_off": "2026-10-24T15:26:33.734+03:00",
+      "coast_s": null,
+      "floor_g": 0.0022567978416764365,
+      "running_rms_g": 0.0024579224473494908,
+      "refused_reason": "running vibration not clearly above the floor"
+    },
+    {
+      "step": "operational stopped",
+      "t_off": "2026-10-24T15:27:36.336+03:00",
+      "coast_s": null,
+      "floor_g": null,
+      "running_rms_g": null,
+      "refused_reason": "no motor-off noise floor"
+    },
+    {
+      "step": "no-load completed",
+      "t_off": "2026-10-24T17:01:45.647+03:00",
+      "coast_s": 19.0,
+      "floor_g": 0.0022169751391018307,
+      "running_rms_g": 0.31973008435791855,
+      "refused_reason": null
+    },
+    {
+      "step": "operational stopped",
+      "t_off": "2026-10-24T17:04:24.068+03:00",
+      "coast_s": null,
+      "floor_g": 0.004378525606241278,
+      "running_rms_g": null,
+      "refused_reason": "running vibration not clearly above the floor"
+    },
+    {
+      "step": "operational stopped",
+      "refused_reason": "no switch-off found before the step stamp"
+    },
+    {
+      "step": "cycling completed",
+      "t_off": "2026-10-24T17:22:36.572+03:00",
+      "coast_s": 2.5,
+      "floor_g": 0.0023412071136045404,
+      "running_rms_g": 0.13977607940606984,
+      "refused_reason": null
+    },
+    {
+      "step": "cycling completed",
+      "t_off": "2026-10-24T17:23:36.731+03:00",
+      "coast_s": 2.5,
+      "floor_g": 0.002371242441613403,
+      "running_rms_g": 0.15054862202596841,
+      "refused_reason": null
+    },
+    {
+      "step": "cycling completed",
+      "t_off": "2026-10-24T17:24:38.052+03:00",
+      "coast_s": 2.0,
+      "floor_g": 0.0022835991952263567,
+      "running_rms_g": 0.08892309990347136,
+      "refused_reason": null
+    }
+  ],
+  "n_valid": 4,
+  "coast_s_median": 2.5,
+  "status": "OK"
+}

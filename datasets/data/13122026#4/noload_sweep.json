@@ -1,0 +1,165 @@
+{
+  "motor_id": "13122026#4",
+  "dated": "2026-12-13T20:01:20+03:00",
+  "method": "IEEE 114-2010 \u00a77.3.3 variable-voltage no-load test, stator-I\u00b2R only (D-210)",
+  "v_ceiling_v": 236.0,
+  "ceiling_source": "measured mains (WARNING: above nameplate 230 V \u2014 not cut, D-248): wall 236.0 V (no-load run median 223.4 V, info only)",
+  "points": [
+    {
+      "v": 229.9,
+      "i": 3.6266124924752177,
+      "p": 394.02234955013256,
+      "t_housing_c": 32.25
+    },
+    {
+      "v": 224.9,
+      "i": 3.1474751939875363,
+      "p": 383.3435967022037,
+      "t_housing_c": 31.75
+    },
+    {
+      "v": 219.0,
+      "i": 2.7023208603056985,
+      "p": 373.65507594133254,
+      "t_housing_c": 31.75
+    },
+    {
+      "v": 209.2,
+      "i": 2.1778354332857166,
+      "p": 328.948347738149,
+      "t_housing_c": 32.0
+    },
+    {
+      "v": 199.3,
+      "i": 1.9000078170419206,
+      "p": 290.65562282613445,
+      "t_housing_c": 32.5
+    },
+    {
+      "v": 189.7,
+      "i": 1.9452996823874564,
+      "p": 295.10604089921753,
+      "t_housing_c": 33.25
+    },
+    {
+      "v": 181.0,
+      "i": 1.8724388555272464,
+      "p": 254.3096041761765,
+      "t_housing_c": 33.5
+    },
+    {
+      "v": 170.5,
+      "i": 1.9812518587300616,
+      "p": 241.70665034089694,
+      "t_housing_c": 34.0
+    },
+    {
+      "v": 155.8,
+      "i": 2.1049183432387424,
+      "p": 222.11580870944903,
+      "t_housing_c": 34.25
+    },
+    {
+      "v": 149.3,
+      "i": 2.1515042618798645,
+      "p": 213.14745673916528,
+      "t_housing_c": 34.5
+    },
+    {
+      "v": 137.2,
+      "i": 2.1998906024974563,
+      "p": 198.13643851035908,
+      "t_housing_c": 34.0
+    },
+    {
+      "v": 129.8,
+      "i": 2.3188309793179065,
+      "p": 211.15573992769697,
+      "t_housing_c": 34.25
+    },
+    {
+      "v": 118.0,
+      "i": 2.1809861717445367,
+      "p": 168.09189677804088,
+      "t_housing_c": 34.0
+    },
+    {
+      "v": 108.45,
+      "i": 2.1633757942872043,
+      "p": 157.75634936937638,
+      "t_housing_c": 34.25
+    },
+    {
+      "v": 100.3,
+      "i": 2.137663517935763,
+      "p": 147.6233494330646,
+      "t_housing_c": 33.75
+    },
+    {
+      "v": 89.4,
+      "i": 2.2001156552445145,
+      "p": 154.71251096540934,
+      "t_housing_c": 33.5
+    },
+    {
+      "v": 70.8,
+      "i": 2.0291880938535356,
+      "p": 122.68750505897576,
+      "t_housing_c": 33.5
+    }
+  ],
+  "rejected_unsteady": [],
+  "end_reason": "last step done",
+  "r_cold_ohm": 2.2,
+  "r_cold_temp_c": 16.25,
+  "insulation_class": "F",
+  "hot_r_ohm": 2.6,
+  "hot_r_seconds_after_off": 23.0,
+  "current_power_source": "PZEM, CT-calibrated via app.corrections, fresh frames only (D-150)",
+  "separation": {
+    "label": "no-load rotational loss = core + friction & windage + backward-field rotor I\u00b2R (single-phase; only stator I\u00b2R subtracted \u2014 no locked-rotor test, R12)",
+    "v_top_v": 229.9,
+    "i_top_a": 3.6266124924752177,
+    "p_in_top_w": 394.02,
+    "r_best_ohm": 2.3404,
+    "rotational_best_w": 363.24,
+    "r_upper_ohm": 2.6,
+    "r_upper_source": "hot R measured right after the run (multimeter)",
+    "rotational_strict_w": 359.83,
+    "u_meter_w": 1.15,
+    "headline_lower_bound_w": 357.52,
+    "fit": {
+      "n_points": 9,
+      "v_min_v": 70.8,
+      "v_max_v": 155.8,
+      "slope_w_per_v2": 0.00508971236603737,
+      "slope_ci95": [
+        0.003815115517661999,
+        0.006364309214412741
+      ],
+      "intercept_w": 92.13696917305454,
+      "intercept_ci95": [
+        71.99866568231597,
+        112.2752726637931
+      ],
+      "r_squared": 0.9272038846268015,
+      "residual_std_w": 9.94358747562393,
+      "refused": false,
+      "refused_reason": "",
+      "source": "IEEE Std 114-2010 \u00a77.3.3 \u2014 no-load saturation method (archive.org gov.law.ieee.114.2010 djvu text, OPENED 2026-11-18, D-210)."
+    },
+    "p_fw_w": 92.14,
+    "p_fw_ci95": [
+      71.99866568231597,
+      112.2752726637931
+    ],
+    "p_fw_status": "RESOLVED",
+    "p_fw_min_power_w": 113.01,
+    "p_core_bf_w": 271.1,
+    "notes": [
+      "Hot R read after switch-off: the winding cools meanwhile, so R is read slightly low (bound direction caveat, D-210).",
+      "V_top 229.9 V < V_rated 230 V \u2014 losses at V_top are lower than at V_rated, so the bound stays a lower bound."
+    ]
+  },
+  "intercept_w": 92.14
+}

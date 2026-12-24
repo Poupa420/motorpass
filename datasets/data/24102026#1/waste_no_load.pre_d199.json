@@ -1,0 +1,32 @@
+{
+  "v_v": 229.3,
+  "i_a": 8.855,
+  "pf": 0.2,
+  "measured_no_load_input_w": 410.0,
+  "apparent_va": 2030.4,
+  "reactive_var": 1988.5,
+  "r_cold_ohm": 2.2,
+  "r_hot_ohm": 2.6754,
+  "hot_winding_c": 75.0,
+  "load_factor": 0.75,
+  "i_rated_a": 10.0,
+  "p_rated_kw": 1.5,
+  "constant_loss_w": 410.0,
+  "projected_load_current_a": 7.5,
+  "projected_shaft_output_w": 1125.0,
+  "projected_copper_loss_w": 150.5,
+  "projected_waste_w": 560.5,
+  "projected_input_w": 1685.5,
+  "projected_efficiency": 0.6675,
+  "efficiency_band": "DEGRADED",
+  "assumed_hours_per_year": 900,
+  "projected_wasted_kwh_per_year": 504.5,
+  "method_note": "Loaded waste projected from no-load measurement + nameplate + cited-source assumptions. Constant loss (iron + friction + windage) taken directly from measured no-load input P (per EASA/AEMT 2003 Rewind Study, which follows IEEE 112 Method B and derives 'friction, windage and core losses' from the no-load test with stator I²R subtracted). Projected copper loss at load = (load_factor × I_rated)² × R_hot, where R_hot is the cold winding R corrected via the copper temperature coefficient at TYPICAL_HOT_WINDING_C. Load factor 0.75 is DOE/BPA CH-17 (1992) verbatim: 'Optimum efficiency is at 75 % of rated load'. R_hot temperature 75 °C is conservative below the IEC 60034-1 Table 7 Class F design rise (105 K above 40 °C ambient → 145 °C at rated load), per Nidec/Leroy-Somer TN11. See config.py for the verbatim citations and PDF URLs.",
+  "verdicts": [
+    "MEASURED no-load input 410 W (V=229, I=8.85 A, PF=0.20) → all of it is loss because the shaft is uncoupled. This IS the constant loss (iron + friction + windage) — no assumptions.",
+    "PROJECTION to loaded operation at 75 % of nameplate: shaft output = 1125 W, expected current = 7.50 A, R_hot (at 75 °C) = 2.675 Ω → copper loss ≈ 150 W.",
+    "Projected TOTAL waste at 75 % load: constant 410 W + copper 150 W = 561 W. Projected input 1686 W → efficiency ≈ 67 % (DEGRADED).",
+    "At 900 h/yr of typical use, projected energy waste = 504 kWh/yr.",
+    "DEGRADED — usable but the projected loss is above healthy. Flag for the customer."
+  ]
+}

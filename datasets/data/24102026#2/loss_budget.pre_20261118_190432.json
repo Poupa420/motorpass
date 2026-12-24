@@ -1,0 +1,65 @@
+{
+  "generated": "2026-11-18T19:04:14+03:00",
+  "budget": {
+    "motor": "24102026#2",
+    "p_rated_kw": 1.5,
+    "source": "direct-mains no-load runs (no sweep yet): lower of 2 run(s) = noload_loss.json",
+    "label": "no-load rotational loss = core + friction & windage + backward-field rotor I²R (single-phase; only stator I²R subtracted — no locked-rotor test, R12)",
+    "anchor_p_in_w": 630.0,
+    "rotational_best_w": 467.63,
+    "rotational_strict_w": 369.9,
+    "p_fw_w": null,
+    "p_fw_status": "REFUSED: no variac sweep — split needs ≥ 4 voltages",
+    "p_core_bf_w": null,
+    "p_cu1_estimate_w": 270.9,
+    "p_cu1_t_spec_c": 75.0,
+    "p_cu1_in_bound": true,
+    "p_cu1_note": "IEEE 112-2004 Table 1 specified temperature 75 °C (class unknown → A), applied to single-phase by analogy; topology cap_start: running line current = main-winding current → added",
+    "lower_bound_w": 640.8,
+    "lower_bound_w_per_kw": 427.2,
+    "rotor_copper_w": null,
+    "rotor_copper_reason": "not measurable on this bench (no load, no dynamometer, no locked-rotor test — R12)",
+    "stray_load_w": null,
+    "stray_load_reason": "not measurable on this bench (no load, no dynamometer, no locked-rotor test — R12)",
+    "notes": [
+      "V_top 223.5 V < V_rated 230 V — losses at V_top are lower than at V_rated, so the bound stays a lower bound."
+    ]
+  },
+  "energy": {
+    "loss_w": 640.8,
+    "hours_per_year": 1050,
+    "hours_source": "D-14 duty-cycle assumption (3 h/day × 350 d) — UNSOURCED; replace with the customer's answer",
+    "tariff_tl_per_kwh": 12.092,
+    "tariff_source": "KIB-TEK 02 konut tarifesi, 251–500 kWh band (the marginal band of a household above 250 kWh/month), 'Tarife Ücretleri 1 Haziran 2026'dan itibaren', https://www.kibtek.com/wp-content/uploads/Tarifeler/28072026.pdf — opened 2026-11-18",
+    "tl_per_usd": null,
+    "fx_source": "",
+    "kwh_per_year": 672.8,
+    "tl_per_year": 8136.0,
+    "usd_per_year": null,
+    "status": "LOWER BOUND (losses not measurable on this bench are left out)"
+  },
+  "ranking": {
+    "class_kw": 1.5,
+    "rank": 2,
+    "class_n": 2,
+    "penalty_w": 481.2,
+    "note": "excess over the class-best motor (rewind penalty)"
+  },
+  "rewind_penalty_energy": {
+    "loss_w": 481.2,
+    "hours_per_year": 1050,
+    "hours_source": "D-14 duty-cycle assumption (3 h/day × 350 d) — UNSOURCED; replace with the customer's answer",
+    "tariff_tl_per_kwh": 12.092,
+    "tariff_source": "KIB-TEK 02 konut tarifesi, 251–500 kWh band (the marginal band of a household above 250 kWh/month), 'Tarife Ücretleri 1 Haziran 2026'dan itibaren', https://www.kibtek.com/wp-content/uploads/Tarifeler/28072026.pdf — opened 2026-11-18",
+    "tl_per_usd": null,
+    "fx_source": "",
+    "kwh_per_year": 505.3,
+    "tl_per_year": 6109.6,
+    "usd_per_year": null,
+    "status": "LOWER BOUND (losses not measurable on this bench are left out)"
+  },
+  "shop_scale": {
+    "status": "INSUFFICIENT DATA — needs a class peer and the shop's yearly rewind count"
+  },
+  "statement": "LOWER BOUND on wasted energy — not an efficiency (R12)."
+}

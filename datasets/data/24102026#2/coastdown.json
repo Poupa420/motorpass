@@ -1,0 +1,62 @@
+{
+  "motor": "24102026#2",
+  "method": "EQ-47 vibration-envelope coast-down (D-214) \u2014 RANK-ONLY, inertia unknown",
+  "events": [
+    {
+      "step": "no-load completed",
+      "t_off": "2026-10-24T18:10:35.594+03:00",
+      "coast_s": 0.5,
+      "floor_g": 0.0022885189583917104,
+      "running_rms_g": 0.426454812405176,
+      "refused_reason": null
+    },
+    {
+      "step": "no-load completed",
+      "t_off": "2026-10-24T18:13:04.974+03:00",
+      "coast_s": 0.5,
+      "floor_g": 0.0022285738414748774,
+      "running_rms_g": 0.44558065194215324,
+      "refused_reason": null
+    },
+    {
+      "step": "operational stopped",
+      "t_off": "2026-10-24T18:17:13.544+03:00",
+      "coast_s": 0.5,
+      "floor_g": 0.004020885631771564,
+      "running_rms_g": 0.24979247783193942,
+      "refused_reason": null
+    },
+    {
+      "step": "cycling completed",
+      "t_off": "2026-10-24T18:17:13.544+03:00",
+      "refused_reason": "same switch-off as 'operational stopped' \u2014 counted once (D-252)"
+    },
+    {
+      "step": "cycling completed",
+      "t_off": "2026-10-24T18:18:26.408+03:00",
+      "coast_s": 1.5,
+      "floor_g": 0.0023402534547298185,
+      "running_rms_g": 0.3396340671010538,
+      "refused_reason": null
+    },
+    {
+      "step": "cycling completed",
+      "t_off": "2026-10-24T18:19:26.748+03:00",
+      "coast_s": 1.5,
+      "floor_g": 0.0022009301722030585,
+      "running_rms_g": 0.1492685343506622,
+      "refused_reason": null
+    },
+    {
+      "step": "cycling completed",
+      "t_off": "2026-10-24T18:20:26.867+03:00",
+      "coast_s": 2.0,
+      "floor_g": 0.002246703198668363,
+      "running_rms_g": 0.36584565882126385,
+      "refused_reason": null
+    }
+  ],
+  "n_valid": 6,
+  "coast_s_median": 1.0,
+  "status": "OK"
+}

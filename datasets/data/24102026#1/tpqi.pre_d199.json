@@ -1,0 +1,54 @@
+{
+  "s_ra": 100.0,
+  "s_ic": 0.0,
+  "s_pf": 100.0,
+  "tpqi": 70.0,
+  "band": "MED",
+  "veto_triggered": false,
+  "inputs": {
+    "R_meas_ohm": 2.2,
+    "R_nominal_ohm": 2.2,
+    "R_ratio": 1.0,
+    "I_NL_A": 8.930351654685424,
+    "I_FL_A": 10.0,
+    "I_ratio": 0.893,
+    "PF_steady_state": 0.2,
+    "R_nominal_independent": false,
+    "S_Ra_note": "R_nominal is the same reading as R_meas — S_Ra = 100 by construction, not a comparison against an independent reference"
+  },
+  "advisories": [
+    {
+      "level": "red",
+      "sub_score": "S_Ic",
+      "value": 0.0,
+      "threshold": 20.0,
+      "failure_modes": "iron/core losses, air-gap non-uniformity, stuck centrifugal switch (start cap remains connected), run capacitor failure or drift",
+      "recommended_check": "measure run-cap µF with LCR meter (spec ±10 % of nameplate); visual air-gap check with feeler gauge; listen for centrifugal switch click on de-energisation",
+      "citation": "Fitzgerald ch 6 §6.3; Veinott 'Fractional & Subfractional HP Motors' ch 11-12"
+    }
+  ],
+  "uncertainty": {
+    "monte_carlo": {
+      "n_samples": 20000,
+      "seed": 42,
+      "tpqi_mean": 69.99,
+      "tpqi_ci95_low": 70.0,
+      "tpqi_ci95_high": 70.0,
+      "u_tpqi_1sigma": 0.14,
+      "band_confidence": "MED (definitively; 95% CI within one band)"
+    },
+    "gum": {
+      "u_tpqi": 0.0
+    },
+    "disagreement_flag": true,
+    "r_correlation": "same_reading"
+  },
+  "calibration_at_compute": {
+    "a": 1.0195241252780376,
+    "b": 0.0,
+    "n_loops": 9,
+    "dated": "2026-10-24T14:54:28+03:00"
+  },
+  "auto_refresh_reason": "resume",
+  "auto_refresh_at": "2026-11-07T17:44:07+03:00"
+}

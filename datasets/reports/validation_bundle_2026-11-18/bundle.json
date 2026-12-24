@@ -1,0 +1,551 @@
+{
+ "date": "2026-11-18",
+ "data_root": "/home/user/Desktop/TPQI_Data",
+ "day": "20261024",
+ "motors": [
+  "24102026#1",
+  "24102026#2",
+  "24102026#3"
+ ],
+ "panels": {
+  "A PZEM vs clamp": {
+   "state": "PASS",
+   "n_points": 4,
+   "slope": 0.972,
+   "intercept_a": 0.0593,
+   "worst_residual_pct": 0.44,
+   "criterion": "≤ 2 % residual (clamp meter class ±2 %; the PZEM-004T V3.0 manual gives ±0.5 %)",
+   "points": [
+    {
+     "file": "ct_20261024_145428.json",
+     "clamp_a": 2.52,
+     "pzem_per_turn_a": 2.4976666666666665,
+     "a": 1.028702900825992,
+     "b": -0.060682836834270226,
+     "dated": "2026-10-24T14:54:28+03:00"
+    },
+    {
+     "file": "ct_20261024_145428.json",
+     "clamp_a": 3.92,
+     "pzem_per_turn_a": 3.873555555555556,
+     "a": 1.028702900825992,
+     "b": -0.060682836834270226,
+     "dated": "2026-10-24T14:54:28+03:00"
+    },
+    {
+     "file": "ct_20261024_145428.json",
+     "clamp_a": 7.14,
+     "pzem_per_turn_a": 7.029555555555556,
+     "a": 1.028702900825992,
+     "b": -0.060682836834270226,
+     "dated": "2026-10-24T14:54:28+03:00"
+    },
+    {
+     "file": "ct_20261024_145428.json",
+     "clamp_a": 8.89,
+     "pzem_per_turn_a": 8.678222222222223,
+     "a": 1.028702900825992,
+     "b": -0.060682836834270226,
+     "dated": "2026-10-24T14:54:28+03:00"
+    }
+   ],
+   "png": "A_pzem_vs_clamp.png"
+  },
+  "B winding R cross-check": {
+   "state": "NOT MEASURED",
+   "why": "4-wire DC resistance (battery + shunt or milliohm meter) is not on the equipment list (freeze 2026-11-14). Only the operator's multimeter reading exists; shown against the D-32 class band (a sanity check, not a reference: makers differ by ≈ 30 %).",
+   "rows": [
+    {
+     "motor": "24102026#1",
+     "P_kW": 1.5,
+     "R_meas_ohm": 2.2,
+     "winding": "unknown",
+     "lookup_ohm": 1.75,
+     "lookup_band": [
+      1.225,
+      2.275
+     ],
+     "source": "X+B — mean of Xinnuo 1.5 Ω & GAMAK bench 2.0 Ω",
+     "inside_band": true,
+     "u_multimeter_ohm": 0.061
+    },
+    {
+     "motor": "24102026#2",
+     "P_kW": 1.5,
+     "R_meas_ohm": 2.3,
+     "winding": "unknown",
+     "lookup_ohm": 1.75,
+     "lookup_band": [
+      1.225,
+      2.275
+     ],
+     "source": "X+B — mean of Xinnuo 1.5 Ω & GAMAK bench 2.0 Ω",
+     "inside_band": false,
+     "u_multimeter_ohm": 0.061
+    },
+    {
+     "motor": "24102026#3",
+     "P_kW": 0.74,
+     "R_meas_ohm": 5.1,
+     "winding": "unknown",
+     "lookup_ohm": 2.65,
+     "lookup_band": [
+      2.226,
+      3.074
+     ],
+     "source": "interpolated 0.55–0.75 kW",
+     "inside_band": false,
+     "u_multimeter_ohm": 0.075
+    }
+   ],
+   "png": "B_resistance_crosscheck.png"
+  },
+  "C 3-TC agreement": {
+   "state": "PASS",
+   "n_rows": 5947,
+   "minutes_at_rest": 19.8,
+   "probe_medians_c": {
+    "T_fan": 30.25,
+    "T_shaft": 29.5,
+    "T_cable": 29.25
+   },
+   "max_spread_c": 2.25,
+   "median_spread_c": 1.0,
+   "criterion": "≤ 2.25 °C (MAX6675 resolution 0.25 °C; K-type class-2 tolerance ±2.5 °C, IEC 60584-1 — SECONDARY_SOURCE)",
+   "day_ambient_json": {
+    "date": "20261024",
+    "ambient_c": 29.5,
+    "refused_reason": null,
+    "source": "median of MAX6675 T_fan/T_shaft/T_cable before the first energise of the day",
+    "probe_medians_c": [
+     30.25,
+     29.5,
+     29.25
+    ],
+    "spread_c": 1.0,
+    "n_samples": 150,
+    "window_s": 30.0,
+    "captured_at": "2026-10-24T14:21:22+03:00"
+   },
+   "png": "C_thermocouple_agreement.png"
+  },
+  "D vibration baseline": {
+   "state": "PASS",
+   "noise_floor_p95_mg": 1.69,
+   "motor_off_median_mg": 1.09,
+   "motor_on_median_mg": 81.47,
+   "ratio_on_median_to_off_p95": 48.3,
+   "criterion": "running RMS > 3 × the motor-off 95th percentile (otherwise the sensor cannot see the motor)",
+   "n_off_s": 7840,
+   "n_on_s": 2009,
+   "png": "D_vibration_baseline.png"
+  },
+  "E repeatability vs fleet": {
+   "state": "PASS",
+   "motors": [
+    {
+     "motor": "24102026#1",
+     "P_kW": 1.5,
+     "runs_W": {
+      "noload": 239.1,
+      "operational": 242.4,
+      "cycling_tails": 239.9
+     },
+     "specific_W_per_kW": {
+      "noload": 159.4,
+      "operational": 161.6,
+      "cycling_tails": 159.93333333333334
+     },
+     "cv_pct": 0.72,
+     "max_min_pct_of_mean": 1.37
+    },
+    {
+     "motor": "24102026#2",
+     "P_kW": 1.5,
+     "runs_W": {
+      "noload": 467.7,
+      "operational": 479.4,
+      "cycling_tails": 477.0
+     },
+     "specific_W_per_kW": {
+      "noload": 311.8,
+      "operational": 319.59999999999997,
+      "cycling_tails": 318.0
+     },
+     "cv_pct": 1.3,
+     "max_min_pct_of_mean": 2.46
+    },
+    {
+     "motor": "24102026#3",
+     "P_kW": 0.74,
+     "runs_W": {
+      "operational": 205.4,
+      "cycling_tails": 196.7
+     },
+     "specific_W_per_kW": {
+      "operational": 277.56756756756755,
+      "cycling_tails": 265.8108108108108
+     },
+     "cv_pct": 3.06,
+     "max_min_pct_of_mean": 4.33
+    }
+   ],
+   "pooled_within_sd_W": 5.1,
+   "between_motor_sd_W": 147.9,
+   "between_motor_sd_W_per_kW": 80.4,
+   "between_over_within": 28.8,
+   "pooled_within_sd_W_per_kW": 5.4,
+   "between_over_within_W_per_kW": 14.9,
+   "criterion": "between-motor SD > 3 × pooled within-motor SD, in W/kW (the ranking's unit) (else the ranking is noise)",
+   "caveat": "the runs on one motor are from the same day and share ONE cold-R reading, so the within-motor SD excludes the resistance error (two-wire 0.1 Ω, no 4-wire check); the 3-day repeat with a fresh R reading (TPQI_VALIDATION §7 week 2) is still to be done",
+   "png": "E_repeatability_vs_fleet.png"
+  },
+  "F v1 legacy re-derived": {
+   "state": "PASS",
+   "rows": [
+    {
+     "motor": "24102026#1",
+     "inputs": {
+      "R_meas_ohm": 2.2,
+      "R_nominal_ohm": 1.75,
+      "R_ratio": 1.257,
+      "I_NL_A": 8.930351654685424,
+      "I_FL_A": 10.0,
+      "I_ratio": 0.893,
+      "PF_steady_state": 0.2,
+      "R_nominal_independent": true,
+      "R_nominal_source": "D-32 class lookup at 1.5 kW (X+B — mean of Xinnuo 1.5 Ω & GAMAK bench 2.0 Ω); operator R_nominal 2.2 Ω was the R_meas reading (D-190), not a reference"
+     },
+     "rederived": {
+      "s_ra": 0.0,
+      "s_ic": 0.0,
+      "s_pf": 100.0,
+      "tpqi": 30.0,
+      "band": "LOW",
+      "ci95": [
+       30.0,
+       70.0
+      ],
+      "u_1sigma": 16.51
+     },
+     "stored": {
+      "s_ra": 0.0,
+      "s_ic": 0.0,
+      "s_pf": 100.0,
+      "tpqi": 30.0,
+      "band": "LOW",
+      "ci95": [
+       30.0,
+       70.0
+      ],
+      "u_1sigma": 16.51
+     },
+     "match": true,
+     "kernel_breakpoints": {
+      "R_ratio": {
+       "100 at |Δ| ≤": 0.075,
+       "0 at |Δ| ≥": 0.22499999999999998,
+       "target": 1.0
+      },
+      "I_ratio": {
+       "100 at |Δ| ≤": 0.1,
+       "0 at |Δ| ≥": 0.30000000000000004,
+       "target": 0.35
+      },
+      "PF": {
+       "100 at |Δ| ≤": 0.05,
+       "0 at |Δ| ≥": 0.15000000000000002,
+       "target": 0.22
+      }
+     }
+    },
+    {
+     "motor": "24102026#2",
+     "inputs": {
+      "R_meas_ohm": 2.3,
+      "R_nominal_ohm": 1.75,
+      "R_ratio": 1.314,
+      "I_NL_A": 8.409374826668346,
+      "I_FL_A": 10.0,
+      "I_ratio": 0.841,
+      "PF_steady_state": 0.33,
+      "R_nominal_independent": true,
+      "R_nominal_source": "D-32 class lookup at 1.5 kW (X+B — mean of Xinnuo 1.5 Ω & GAMAK bench 2.0 Ω); operator R_nominal 2.3 Ω was the R_meas reading (D-190), not a reference"
+     },
+     "rederived": {
+      "s_ra": 0.0,
+      "s_ic": 0.0,
+      "s_pf": 40.0,
+      "tpqi": 12.0,
+      "band": "LOW",
+      "ci95": [
+       4.8,
+       56.1
+      ],
+      "u_1sigma": 16.1
+     },
+     "stored": {
+      "s_ra": 0.0,
+      "s_ic": 0.0,
+      "s_pf": 40.0,
+      "tpqi": 12.0,
+      "band": "LOW",
+      "ci95": [
+       4.8,
+       56.1
+      ],
+      "u_1sigma": 16.1
+     },
+     "match": true,
+     "kernel_breakpoints": {
+      "R_ratio": {
+       "100 at |Δ| ≤": 0.075,
+       "0 at |Δ| ≥": 0.22499999999999998,
+       "target": 1.0
+      },
+      "I_ratio": {
+       "100 at |Δ| ≤": 0.1,
+       "0 at |Δ| ≥": 0.30000000000000004,
+       "target": 0.35
+      },
+      "PF": {
+       "100 at |Δ| ≤": 0.05,
+       "0 at |Δ| ≥": 0.15000000000000002,
+       "target": 0.22
+      }
+     }
+    },
+    {
+     "motor": "24102026#3",
+     "inputs": {
+      "R_meas_ohm": 5.1,
+      "R_nominal_ohm": 2.85,
+      "R_ratio": 1.789,
+      "I_NL_A": 1.915685831397433,
+      "I_FL_A": 4.6,
+      "I_ratio": 0.416,
+      "PF_steady_state": 0.52,
+      "R_nominal_independent": true,
+      "R_nominal_source": "operator / nameplate"
+     },
+     "rederived": {
+      "s_ra": 0.0,
+      "s_ic": 100.0,
+      "s_pf": 0.0,
+      "tpqi": 30.0,
+      "band": "LOW",
+      "ci95": [
+       30.0,
+       30.0
+      ],
+      "u_1sigma": 3.32
+     },
+     "stored": {
+      "s_ra": 0.0,
+      "s_ic": 100.0,
+      "s_pf": 0.0,
+      "tpqi": 30.0,
+      "band": "LOW",
+      "ci95": [
+       30.0,
+       30.0
+      ],
+      "u_1sigma": 3.32
+     },
+     "match": true,
+     "kernel_breakpoints": {
+      "R_ratio": {
+       "100 at |Δ| ≤": 0.075,
+       "0 at |Δ| ≥": 0.22499999999999998,
+       "target": 1.0
+      },
+      "I_ratio": {
+       "100 at |Δ| ≤": 0.1,
+       "0 at |Δ| ≥": 0.30000000000000004,
+       "target": 0.35
+      },
+      "PF": {
+       "100 at |Δ| ≤": 0.05,
+       "0 at |Δ| ≥": 0.15000000000000002,
+       "target": 0.22
+      }
+     }
+    }
+   ],
+   "criterion": "sub-scores, TPQI and the 95 % MC interval re-derived from the stored inputs equal tpqi.json",
+   "note": "v1 is LEGACY (D-199): this proves the arithmetic, not the index",
+   "png": "F_v1_rederived.png"
+  },
+  "G sweep fit + residuals": {
+   "state": "NOT MEASURED",
+   "why": "no variac sweep recorded yet — workshop day (WORKSHOP_DAY_FINAL §2)"
+  },
+  "H loss budget + thermal closure": {
+   "state": "INFO",
+   "why": "electrical budget per motor; thermal closure INSUFFICIENT DATA on every motor (runs < 1 τ)",
+   "rows": [
+    {
+     "motor": "24102026#1",
+     "kW": 1.5,
+     "source": "direct-mains no-load runs (no sweep yet): lower of 2 run(s) = noload_loss.json",
+     "anchor_P_in_W": 414.1,
+     "best_estimate_W": 239.17,
+     "strict_rotational_W": 159.62,
+     "P_cu1_estimate_W": 285.3,
+     "P_cu1_added": false,
+     "LOWER_BOUND_W": 159.6,
+     "lower_bound_W_per_kW": 106.4,
+     "kWh_per_year": 167.6,
+     "TL_per_year": 2026.4,
+     "hours_source": "D-14 duty-cycle assumption (3 h/day × 350 d) — UNSOURCED; replace with the customer's answer",
+     "rank_in_class": 1,
+     "class_n": 2,
+     "penalty_W": 0.0,
+     "thermal": "INSUFFICIENT DATA — every probe refused (run shorter than one thermal time constant); a ≥ 30 min uncoupled run is needed"
+    },
+    {
+     "motor": "24102026#2",
+     "kW": 1.5,
+     "source": "direct-mains no-load runs (no sweep yet): lower of 2 run(s) = noload_loss.json",
+     "anchor_P_in_W": 630.0,
+     "best_estimate_W": 467.63,
+     "strict_rotational_W": 369.9,
+     "P_cu1_estimate_W": 270.9,
+     "P_cu1_added": false,
+     "LOWER_BOUND_W": 369.9,
+     "lower_bound_W_per_kW": 246.6,
+     "kWh_per_year": 388.4,
+     "TL_per_year": 4696.5,
+     "hours_source": "D-14 duty-cycle assumption (3 h/day × 350 d) — UNSOURCED; replace with the customer's answer",
+     "rank_in_class": 2,
+     "class_n": 2,
+     "penalty_W": 215.9,
+     "thermal": "INSUFFICIENT DATA — every probe refused (run shorter than one thermal time constant); a ≥ 30 min uncoupled run is needed"
+    },
+    {
+     "motor": "24102026#3",
+     "kW": 0.74,
+     "source": "direct-mains no-load runs (no sweep yet): lower of 2 run(s) = noload_loss.json",
+     "anchor_P_in_W": 224.0,
+     "best_estimate_W": 205.17,
+     "strict_rotational_W": 194.51,
+     "P_cu1_estimate_W": 145.1,
+     "P_cu1_added": false,
+     "LOWER_BOUND_W": 194.5,
+     "lower_bound_W_per_kW": 262.8,
+     "kWh_per_year": 204.2,
+     "TL_per_year": 2469.5,
+     "hours_source": "D-14 duty-cycle assumption (3 h/day × 350 d) — UNSOURCED; replace with the customer's answer",
+     "rank_in_class": 1,
+     "class_n": 1,
+     "penalty_W": null,
+     "thermal": "INSUFFICIENT DATA — every probe refused (run shorter than one thermal time constant); a ≥ 30 min uncoupled run is needed"
+    }
+   ],
+   "png": "H_budget.png"
+  },
+  "I mechanical triangulation": {
+   "state": "INFO",
+   "why": "0 motor(s) flagged; 3 INSUFFICIENT DATA",
+   "rows": [
+    {
+     "motor": "24102026#1",
+     "paths": {
+      "p_fw_w": "missing",
+      "theta_mech_k": "not worst",
+      "coast_s": "missing"
+     },
+     "verdict": "INSUFFICIENT DATA — 1 usable path(s) of 3 in a class of 2",
+     "class_n": 2,
+     "inputs": {
+      "kw": 1.5,
+      "p_fw_w": null,
+      "theta_mech_k": -3.38,
+      "coast_s": 2.5
+     }
+    },
+    {
+     "motor": "24102026#2",
+     "paths": {
+      "p_fw_w": "missing",
+      "theta_mech_k": "worst",
+      "coast_s": "missing"
+     },
+     "verdict": "INSUFFICIENT DATA — 1 usable path(s) of 3 in a class of 2",
+     "class_n": 2,
+     "inputs": {
+      "kw": 1.5,
+      "p_fw_w": null,
+      "theta_mech_k": 0.12,
+      "coast_s": 0.5
+     }
+    },
+    {
+     "motor": "24102026#3",
+     "paths": {
+      "p_fw_w": "missing",
+      "theta_mech_k": "missing",
+      "coast_s": "missing"
+     },
+     "verdict": "INSUFFICIENT DATA — 0 usable path(s) of 3 in a class of 1",
+     "class_n": 1,
+     "inputs": {
+      "kw": 0.74,
+      "p_fw_w": null,
+      "theta_mech_k": -3.5,
+      "coast_s": 3.25
+     }
+    }
+   ]
+  },
+  "J seeded-fault check": {
+   "state": "NOT MEASURED",
+   "why": "no seeded-fault run yet — workshop day (WORKSHOP_DAY_FINAL §2)"
+  },
+  "K repeatability / u(P_cfw)": {
+   "state": "INFO",
+   "why": "u(P_cfw) = max(GUM u, half the spread over no-load / operational / cycling tails) — D-212; panel E gives the run-by-run values",
+   "rows": [
+    {
+     "motor": "24102026#1",
+     "p_cfw_w": 241.1,
+     "u_p_cfw_w": 5.6
+    },
+    {
+     "motor": "24102026#2",
+     "p_cfw_w": 477.6,
+     "u_p_cfw_w": 11.1
+    },
+    {
+     "motor": "24102026#3",
+     "p_cfw_w": 204.9,
+     "u_p_cfw_w": 4.2
+    }
+   ]
+  },
+  "L Spearman vs blind expert grade": {
+   "state": "INFO",
+   "why": "Spearman ρ = -0.87 with n = 3: expected sign negative (better grade, less loss). No significance is claimed at this n; ties in the grades.",
+   "rho": -0.866,
+   "n": 3,
+   "rows": [
+    {
+     "motor": "24102026#1",
+     "W_per_kW": 276.1,
+     "grade": "HIGH"
+    },
+    {
+     "motor": "24102026#2",
+     "W_per_kW": 420.0,
+     "grade": "MED"
+    },
+    {
+     "motor": "24102026#3",
+     "W_per_kW": 302.7,
+     "grade": "MED"
+    }
+   ],
+   "png": "L_spearman.png"
+  }
+ }
+}

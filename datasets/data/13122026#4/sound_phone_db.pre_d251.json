@@ -1,0 +1,24 @@
+{
+  "device": "phone dB meter app (uncalibrated)",
+  "distance_cm": 10,
+  "same_position_all_motors": true,
+  "phone_clock_note": "phone times run 1 h behind KKTC (matched to the app's installation-test stamps)",
+  "background_motor_off_db": null,
+  "background_note": "not measured — no street-noise subtraction possible (R3)",
+  "ratio_basis": "AVG (the quantity the app dialog asks for); MAX kept for reference",
+  "bolted": {
+    "phone_time": "19:04",
+    "duration": "00:44",
+    "min_db": 53.2,
+    "avg_db": 72.1,
+    "max_db": 79.3
+  },
+  "unbolted": {
+    "phone_time": "19:05",
+    "duration": "00:43",
+    "min_db": 56.4,
+    "avg_db": 73.5,
+    "max_db": 82.5
+  },
+  "label_note": "the unbolted recording was labelled 'LD#3UB' (7:05 PM) on the phone; it is #4: #3 was recorded at 5:17/5:20 PM, and the app's #4 sound ratio 1.45 = 82.5 vs 79.3 dB used this exact entry"
+}

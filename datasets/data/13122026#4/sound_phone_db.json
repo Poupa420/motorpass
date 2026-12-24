@@ -1,0 +1,32 @@
+{
+  "device": "phone dB meter app (uncalibrated)",
+  "distance_cm": 10,
+  "same_position_all_motors": true,
+  "phone_clock_note": "phone times run 1 h behind KKTC (matched to the app's installation-test stamps)",
+  "background_motor_off_db": {
+    "bolted": 53.2,
+    "unbolted": 56.4
+  },
+  "background_note": "operator 2026-12-19: every recording started BEFORE the motor was switched on, so MIN = quietest background instant (street + workshop); a LOWER edge of the background, not its average. AVG also contains those few motor-off seconds (same for every recording, so the bolted/unbolted ratio largely cancels). D-251",
+  "ratio_basis": "AVG (the quantity the app dialog asks for); MAX kept for reference",
+  "bolted": {
+    "phone_time": "19:04",
+    "duration": "00:44",
+    "min_db": 53.2,
+    "avg_db": 72.1,
+    "max_db": 79.3,
+    "margin_over_background_db": 18.9,
+    "avg_background_corrected_db": 72.04
+  },
+  "unbolted": {
+    "phone_time": "19:05",
+    "duration": "00:43",
+    "min_db": 56.4,
+    "avg_db": 73.5,
+    "max_db": 82.5,
+    "margin_over_background_db": 17.1,
+    "avg_background_corrected_db": 73.41
+  },
+  "label_note": "the unbolted recording was labelled 'LD#3UB' (7:05 PM) on the phone; it is #4: #3 was recorded at 5:17/5:20 PM, and the app's #4 sound ratio 1.45 = 82.5 vs 79.3 dB used this exact entry",
+  "background_check": "all margins ≥ 10.7 dB → energy subtraction moves AVG by ≤ 0.39 dB; installation verdicts unchanged (ratio raw→corrected: #1 1.660→1.665, #2 3.162→3.164, #3 1.230→1.223, #4 1.175→1.171)"
+}

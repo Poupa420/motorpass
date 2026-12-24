@@ -1,0 +1,29 @@
+{
+  "manufacturer": "UNKNOWN",
+  "p_rated_kw": 1.1,
+  "v_rated_v": 230.0,
+  "i_rated_a": 10.0,
+  "speed_rpm": null,
+  "f_rated_hz": 50.0,
+  "insulation_class": "",
+  "pf_nameplate": null,
+  "duty": "",
+  "ip_rating": "",
+  "run_cap_uf_nameplate": 45.0,
+  "run_cap_uf_measured": 45.4,
+  "run_cap_delta_pct": 0.9,
+  "wire_gauge_mm": 0.7,
+  "wire_gauge_mm_min": 0.7,
+  "wire_gauge_mm_max": 0.7,
+  "wire_gauge_mm_raw": "0,70",
+  "r_nominal_ohm": 2.05,
+  "has_pump": false,
+  "bearings_condition": "both_old",
+  "na_flags": {
+    "speed_rpm": true,
+    "eff_nameplate_pct": true,
+    "pf": true,
+    "ins": true,
+    "duty": true
+  }
+}

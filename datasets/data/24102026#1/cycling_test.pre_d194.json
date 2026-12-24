@@ -1,0 +1,41 @@
+{
+  "cycles": [
+    {
+      "cycle_num": 1,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.2,
+      "steady_i_a": 8.916,
+      "steady_pf": 0.209,
+      "on_duration_s": 30.5,
+      "housing_c_start": 43.0,
+      "housing_c_end": 43.5
+    },
+    {
+      "cycle_num": 2,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.2,
+      "steady_i_a": 8.868,
+      "steady_pf": 0.21,
+      "on_duration_s": 30.0,
+      "housing_c_start": 43.8,
+      "housing_c_end": 44.0
+    },
+    {
+      "cycle_num": 3,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.21,
+      "steady_i_a": 8.914,
+      "steady_pf": 0.21,
+      "on_duration_s": 30.0,
+      "housing_c_start": 44.2,
+      "housing_c_end": 44.2
+    }
+  ],
+  "starting_pf_drift_pct": 4.92,
+  "inrush_drift_pct": null,
+  "steady_i_drift_pct": 0.54,
+  "max_drift_pct": 4.92,
+  "verdict": "CONSISTENT",
+  "plain_note": "Starting fingerprint is stable across cycles — starting circuit is healthy.",
+  "dated": "2026-10-24T17:25:05+03:00"
+}

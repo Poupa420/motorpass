@@ -1,0 +1,109 @@
+[2026-10-24T14:21:52+03:00] Session opened (resume=False, has_pump=False, bearings=both_old)
+[2026-10-24T14:25:27+03:00] Nameplate saved — GAMAK 1.5 kW
+[2026-10-24T14:35:29+03:00] Inspection saved (operator=AE).
+[2026-10-24T14:35:29+03:00] Calibration in use: (none) a=0.8861 b=0.0 N=8 — REFUSED: no PZEM unit label — calibration predates D-116 and belongs to the old (burned-out) unit
+[2026-10-24T14:54:28+03:00] Calibration in use: 004T-100A a=1.028702900825992 b=-0.060682836834270226 N=9
+[2026-10-24T14:54:58+03:00] Resistance captured (multimeter) — R_meas = 2.200 Ω
+[2026-10-24T15:23:25+03:00] PI: R@1min = 2000.00 MΩ
+[2026-10-24T15:25:24+03:00] PI complete — Both R@1min and R@10min at meter over-range (≥ 2000 MΩ) — insulation is HIGH / healthy. PI ratio cannot be measured (would need a higher-range megger); the absolute reading is the useful signal here.
+[2026-10-24T15:27:11+03:00] I_NL/I_FL tripwire fired: ratio=0.87 (above 0.70) — see D-106.
+[2026-10-24T15:27:20+03:00] No-load re-run: previous I_NL 8.658 A replaced (kept in i_nl_history; its rows stay in raw_noload.csv, t_s restarts at 0)
+[2026-10-24T15:27:36+03:00] I_NL/I_FL tripwire fired: ratio=0.89 (above 0.70) — see D-106.
+[2026-10-24T15:27:44+03:00] Heating report (noload) — dT1=-0.5 dT2=-0.8 dT3=0.5 °C  peak slope=1.27 °C/min
+[2026-10-24T15:27:44+03:00] No-load waste projection — constant=0 W  projected copper=150 W  total waste at 75% load ≈ 151 W  η≈88% (HEALTHY)
+[2026-10-24T15:27:44+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (no-load stopped manually)
+[2026-10-24T15:28:17+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (operational stopped)
+[2026-10-24T15:28:17+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-10-24T15:28:17+03:00] MOTOR ABORTED — incomplete
+[2026-10-24T15:28:19+03:00] equation_summary.md written
+[2026-10-24T15:28:37+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-10-24T15:28:37+03:00] Nameplate loaded from disk (resume path) — GAMAK 1.5 kW
+[2026-10-24T15:28:37+03:00] Inspection loaded from disk (resume path).
+[2026-10-24T15:28:58+03:00] Operator jumped back to HOT_INSTALLATION via checklist click
+[2026-10-24T15:30:35+03:00] Operator jumped back to HOT_INSTALLATION via checklist click
+[2026-10-24T15:32:08+03:00] Operator jumped back to HOT_INSTALLATION via checklist click
+[2026-10-24T15:35:14+03:00] Installation Sub-D SENSITIVE — vib ratio 0.00, sound ratio 1.55
+[2026-10-24T15:35:22+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (installation Sub-D completed)
+[2026-10-24T15:36:31+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-10-24T15:36:31+03:00] MOTOR ABORTED — incomplete
+[2026-10-24T15:36:32+03:00] equation_summary.md written
+[2026-10-24T16:50:39+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-10-24T16:50:39+03:00] Nameplate loaded from disk (resume path) — GAMAK 1.5 kW
+[2026-10-24T16:50:39+03:00] Inspection loaded from disk (resume path).
+[2026-10-24T16:50:39+03:00] Calibration in use: 004T-100A a=1.0195241252780376 b=0.0 N=9
+[2026-10-24T16:50:47+03:00] Operator jumped back to COLD_PF via checklist click
+[2026-10-24T16:51:23+03:00] EMERGENCY STOP triggered — motor flagged interrupted
+[2026-10-24T16:51:45+03:00] partial_test.json written — reason=equipment_failure severity=concerning
+[2026-10-24T16:57:10+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-10-24T16:57:10+03:00] Nameplate loaded from disk (resume path) — GAMAK 1.5 kW
+[2026-10-24T16:57:10+03:00] Inspection loaded from disk (resume path).
+[2026-10-24T16:57:29+03:00] Operator jumped back to COLD_PF via checklist click
+[2026-10-24T16:59:10+03:00] Megger: R@1min = ≥ 2000 MΩ (over range)
+[2026-10-24T17:01:18+03:00] Megger complete — Winding INTACT — insulation ≥ 2000 MΩ at 1 min and ≥ 2000 MΩ at 3 min (IEEE 43 min 5 MΩ). No short to frame.
+[2026-10-24T17:01:35+03:00] No-load re-run: previous I_NL 8.888 A replaced (kept in i_nl_history; its rows stay in raw_noload.csv, t_s restarts at 0)
+[2026-10-24T17:01:43+03:00] Heating report (noload) — dT1=-0.2 dT2=-1.0 dT3=-0.5 °C  peak slope=-1.89 °C/min
+[2026-10-24T17:01:43+03:00] No-load waste projection — constant=410 W  projected copper=150 W  total waste at 75% load ≈ 560 W  η≈67% (DEGRADED)
+[2026-10-24T17:01:57+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (no-load completed)
+[2026-10-24T17:02:04+03:00] I_NL/I_FL tripwire fired: ratio=0.89 (above 0.70) — see D-106.
+[2026-10-24T17:04:22+03:00] Heating report (operational) — dT1=-2.8 dT2=nan dT3=3.5 °C  peak slope=1.64 °C/min
+[2026-10-24T17:04:22+03:00] Loaded waste — P_in=418 W  loss=596 W  η not computable (INCONSISTENT).
+[2026-10-24T17:04:29+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (operational stopped)
+[2026-10-24T17:04:29+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-10-24T17:04:29+03:00] MOTOR ABORTED — incomplete
+[2026-10-24T17:04:30+03:00] equation_summary.md written
+[2026-10-24T17:14:09+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-10-24T17:14:09+03:00] Nameplate loaded from disk (resume path) — GAMAK 1.5 kW
+[2026-10-24T17:14:09+03:00] Inspection loaded from disk (resume path).
+[2026-10-24T17:14:09+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-10-24T17:14:20+03:00] Operator jumped back to HOT_OPERATIONAL via checklist click
+[2026-10-24T17:18:24+03:00] Heating report (operational) — dT1=-4.8 dT2=-2.0 dT3=7.5 °C  peak slope=1.87 °C/min
+[2026-10-24T17:18:24+03:00] Loaded waste — P_in=423 W  loss=602 W  η not computable (INCONSISTENT).
+[2026-10-24T17:20:47+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (operational stopped)
+[2026-10-24T17:20:47+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-10-24T17:20:47+03:00] MOTOR ABORTED — incomplete
+[2026-10-24T17:20:48+03:00] equation_summary.md written
+[2026-10-24T17:21:29+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-10-24T17:21:29+03:00] Nameplate loaded from disk (resume path) — GAMAK 1.5 kW
+[2026-10-24T17:21:29+03:00] Inspection loaded from disk (resume path).
+[2026-10-24T17:21:29+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-10-24T17:21:45+03:00] Operator jumped back to HOT_CYCLING via checklist click
+[2026-10-24T17:25:05+03:00] Cycling CONSISTENT — max drift 4.9 %  (PF 4.9 %, inrush n/a — not measurable, D-143)
+[2026-10-24T17:25:05+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (cycling completed)
+[2026-10-24T17:29:28+03:00] Installation Sub-D STABLE — vib ratio 0.99, sound ratio 0.89
+[2026-10-24T17:29:28+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (installation Sub-D completed)
+[2026-10-24T17:30:21+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-10-24T17:30:21+03:00] MOTOR ABORTED — incomplete
+[2026-10-24T17:30:22+03:00] equation_summary.md written
+[2026-11-07T17:42:13+03:00] Calibration in use: 004T-100A a=1.0195241252780376 b=0.0 N=9 — REFUSED: Calibration is 14 days old (limit 7). Recalibrate before further tests.
+[2026-11-07T17:42:14+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T17:42:15+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T17:42:16+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-11-07T17:44:07+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T17:44:08+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T17:44:08+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-11-07T21:51:54+03:00] D-198: uncertainty recomputed (R_meas/R_nominal drawn same_reading); previous: *.pre_d198.json
+[2026-11-07T22:34:23+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T22:34:23+03:00] Uncoupled no-load loss — P_in 414 W, 276 W/kW, I²R 175 W, core+F&W 239 W; η / kWh not defined (uncoupled)
+[2026-11-07T22:34:23+03:00] Uncoupled operational (uncoupled) loss — P_in 423 W, 282 W/kW, I²R 180 W, core+F&W 243 W; η / kWh not defined (uncoupled)
+[2026-11-07T22:34:24+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T22:34:25+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T22:34:26+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-11-07T22:34:26+03:00] D-199/D-200: loss split re-derived with the cold-R reading temperature; TPQI v2 written (previous copies: *.pre_d199.json)
+[2026-11-14T21:33:57+03:00] Calibration in use: 004T-100A a=1.0195241252780376 b=0.0 N=9 — REFUSED: Calibration is 21 days old (limit 7). Recalibrate before further tests.
+[2026-11-14T21:33:58+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-14T21:33:59+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-14T21:34:00+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-20T06:13:29+03:00] Calibration in use: 004T-100A a=1.0127373617635347 b=0.0 N=9
+[2026-12-20T06:13:30+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:13:31+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:13:32+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-20T06:13:32+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json
+[2026-12-20T06:14:16+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:14:18+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:14:18+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-20T06:14:18+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json
+[2026-12-22T22:55:19+03:00] Calibration in use: 004T-100A a=1.0127373617635347 b=0.0 N=9 — REFUSED: Calibration is 9 days old (limit 7). Recalibrate before further tests.
+[2026-12-22T22:55:21+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-22T22:55:22+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-22T22:55:23+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-22T22:55:23+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json

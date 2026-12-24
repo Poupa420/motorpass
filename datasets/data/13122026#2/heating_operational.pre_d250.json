@@ -1,0 +1,43 @@
+{
+  "test_kind": "operational",
+  "duration_s": 239.88,
+  "tamb_start_c": 18.0,
+  "tamb_end_c": 18.0,
+  "dT_t_fan_c": 8.75,
+  "dT_t_shaft_c": 3.25,
+  "dT_t_cable_c": 0.0,
+  "slope_t_fan_c_per_min": 2.189,
+  "slope_t_shaft_c_per_min": 0.813,
+  "slope_t_cable_c_per_min": 0.0,
+  "verdicts": [
+    "Rise rate 2.19 °C/min is within the healthy early-stage band (0.5–3.0 °C/min).",
+    "Equilibrium rise NOT projected — a 4-min run is too short (needs ≈ 1 thermal time constant, D-180)."
+  ],
+  "reference": {
+    "tc_locations": {
+      "T_fan": "fan-exit (cowl outlet where cooling air leaves)          — semantic: T_fan",
+      "T_shaft": "shaft end-cap (perpendicular to the kapak at shaft end) — semantic: T_shaft",
+      "T_cable": "cable-exit (housing opening where winding leads exit)   — semantic: T_cable"
+    },
+    "noload_rise_band_c": [
+      5.0,
+      15.0
+    ],
+    "noload_window_s": 300.0,
+    "oprun_slope_band_c_per_min": [
+      0.5,
+      3.0
+    ],
+    "oprun_rise_at_equil_c": [
+      40.0,
+      70.0
+    ],
+    "oprun_time_to_equil_s": [
+      1800,
+      5400
+    ],
+    "excessive_heating_rate_c_per_min": 5.0,
+    "excessive_heating_alert_c_per_min": 5.0,
+    "sources_note": "HONESTY NOTE (D-30 audit): The specific numeric bands above are ORDER-OF-MAGNITUDE picks from workshop experience with the first tested motor. Previously this field claimed sources 'IEC 60034-1 §8, Fitzgerald ch 6, EASA rewind guidelines' — that claim was fabricated. None of the specific numbers were quoted verbatim from those documents. Treat this heating report as ADVISORY, not authoritative, until validated against a fleet of tested motors or against a verified primary source. Only the 120 °C hard alarm in _t_note() is primary-sourced (IEC 60034-1 Class F ceiling 155 °C minus 35 °C hot-spot margin — see config.py TYPICAL_HOT_WINDING_C)."
+  }
+}

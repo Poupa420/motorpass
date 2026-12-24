@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.11" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>TPQI / MotorPass: final workshop day, 13 December 2026</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+  <style type="text/css">body{font-family:"DejaVu Sans",sans-serif;font-size:10pt;line-height:1.35;margin:0;color:#0E0E10}
+h1{font-size:15pt;border-bottom:3px solid #F9A800;padding-bottom:3px} h2{font-size:12pt;margin-top:14px;color:#383E42}
+table{border-collapse:collapse;width:100%;margin:6px 0;page-break-inside:auto} tr{page-break-inside:avoid}
+th,td{border:1px solid #9aa;padding:4px 5px;vertical-align:top;text-align:left} th{background:#383E42;color:#fff}
+td{height:1.4em} code{font-size:9pt} header,#title-block-header{display:none}
+@page{size:A4;margin:12mm}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">TPQI / MotorPass: final workshop day, 13 December
+2026</h1>
+</header>
+<h1 id="final-workshop-day-run-sheet-print-this">Final workshop day: run
+sheet (print this)</h1>
+<p><strong>Supersedes:</strong></p>
+<ul>
+<li><code>tpqi_bench/CHECKLIST.md</code>, which still lists the banned
+before/after rewind pair;</li>
+<li><code>WORKSHOP_CHECKLIST_v2</code> (2 Dec).</li>
+</ul>
+<p>Prepared 12 Dec 2026 from the code, the launcher, the 24 Oct records
+and the corrected report.</p>
+<p><strong>Goal of the day.</strong> Leave with the evidence the report
+still lacks:</p>
+<ul>
+<li><ol type="1">
+<li><strong>a second test day</strong> of the same motors, which turns
+within-session repeatability into between-day repeatability and gives
+each MotorPass card its first real comparison;</li>
+</ol></li>
+<li>(2) the <strong>meter phase check</strong>;</li>
+<li>(3) the <strong>hardware cut-off test</strong>;</li>
+<li>(4) the <strong>capacitor and topology confirmation</strong> of
+motors #2 and #3;</li>
+<li>(5) <strong>voltage–current steps</strong> for motors #2 and
+#3;</li>
+<li>(6) the <strong>dimensions</strong> for the station drawings.</li>
+</ul>
+<h2 id="safety-every-time-unchanged">Safety, every time (unchanged)</h2>
+<ul>
+<li>The motor is <strong>UNCOUPLED</strong>: nothing on the shaft.</li>
+<li><strong>Never above the measured mains voltage.</strong>
+<strong>Never a locked shaft.</strong></li>
+<li><strong>UNPLUG before touching.</strong> The software OFF (SSR) and
+the variac do <strong>not</strong> isolate the motor.</li>
+<li><strong>Discharge every capacitor</strong> before touching it.</li>
+<li>The workshop owner (or another person competent with mains work) is
+present whenever something is energised.</li>
+</ul>
+<h2 id="must-do-in-this-order">MUST DO, in this order</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th>#</th>
+<th>Task</th>
+<th>Equipment</th>
+<th>What to record</th>
+<th>Time</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Set up: rig, laptop, both USB cables (<strong>Mega first, then the
+PZEM</strong>), mains through RCD + MCB, E-stop in reach</td>
+<td>Rig, laptop + charger, RCD/MCB lead</td>
+<td>Mains voltage at the socket (multimeter) → sheet A</td>
+<td>20 min</td>
+<td>Rig ready</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Hardware cut-off test.</strong> <code>cd tpqi_bench</code>
+then <code>./tpqi.sh</code> → <strong>1</strong>. Smoke test, then the
+kettle test with a 1.0 A nameplate (instructions are on the screen)</td>
+<td>Rig, kettle with water</td>
+<td>PASS/FAIL of each step → sheet A</td>
+<td>15 min</td>
+<td>First hardware proof of the cut-off (report §8.4 / §16 item 6).
+<strong>FAIL → no motor tests today</strong>; do only tasks 5 and 9</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Meter phase check.</strong> <code>./tpqi.sh</code> →
+<strong>2</strong> → toolbar <em>Calibration ▾ → Meter phase check (run
+capacitor)</em>. <strong>No motor</strong>: one loose run capacitor
+alone in the motor socket. Switch ON → 10 s → <em>Read meter now</em> →
+OFF → <strong>discharge</strong> → type µF → <em>Check</em></td>
+<td>1 run capacitor (shop stock, ≥ 400 V), clamp meter in nF mode</td>
+<td>µF label, measured µF, PASS/REDO → sheet A</td>
+<td>10 min</td>
+<td>Decides whether the no-load rotational estimates at PF 0.2–0.5 hold
+(34.8 W per degree of meter phase error)</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>CT calibration of the day.</strong> Same app:
+<em>Calibration ▾ → CT calibration (kettle + clamp meter)</em></td>
+<td>Kettle, clamp meter</td>
+<td>Clamp readings typed; CAL OK</td>
+<td>10 min</td>
+<td>Today’s currents are calibrated today, not with the 24 Oct
+factor</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Topology + capacitor labels</strong> of motors #1, #2, #3
+(if at the shop): open the terminal box, photograph it and the capacitor
+labels, count the capacitors, and ask the rewinder: start cap? run cap?
+centrifugal switch? <strong>Read motor #2’s label: 50 or 40
+µF?</strong></td>
+<td>Phone, screwdriver</td>
+<td>Sheet B per motor</td>
+<td>15 min</td>
+<td>Resolves audit findings F-02 / F-12 (records conflict)</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Retest motor #1</strong> (GAMAK 1.5 kW, card
+<code>TPQI-HQ7B8-XEVDK-7</code>). See the per-motor procedure below</td>
+<td>Rig, variac, multimeter, megger</td>
+<td>Sheet C</td>
+<td>45 min</td>
+<td>Between-day repeatability; first real card comparison</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Retest motor #2</strong> (1.5 kW, 4-pole, card
+<code>TPQI-0CBNE-8HN24-E</code>). Its 24 Oct no-load run lasted only
+<strong>8 s</strong>: today run the full no-load time</td>
+<td>same</td>
+<td>Sheet C</td>
+<td>45 min</td>
+<td>Replaces the weakest data point in the report; first V–I curve of a
+4-pole motor</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Retest motor #3</strong> (KAILSEN 0.74 kW, card
+<code>TPQI-X3WZE-849CN-Q</code>). Bolt it the same way as on 24 Oct (it
+has a three-legged frame); note how</td>
+<td>same</td>
+<td>Sheet C</td>
+<td>45 min</td>
+<td>Repeatability on the smallest motor; V–I curve tests the low
+capacitor (13.7 of 20 µF)</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Measurements for the station drawings</strong> (motors,
+variac, bench, supply, floor)</td>
+<td>Tape, steel rule or vernier, phone</td>
+<td>Sheet D</td>
+<td>40 min</td>
+<td>Turns every [W] dimension of the rev C drawings into a measured
+one</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Backup.</strong> Copy the whole
+<code>Desktop/TPQI_Data</code> folder to the USB stick. Check that the
+new <code>13122026#…</code> folders are on it</td>
+<td>USB stick</td>
+<td>—</td>
+<td>10 min</td>
+<td>Raw data cannot be re-taken</td>
+</tr>
+</tbody>
+</table>
+<p><strong>If motors #1–#3 are no longer at the shop</strong>, tasks 6–8
+become: test <strong>one or two rewound motors that are already
+finished</strong> and on the shelf as <strong>new</strong> MotorPass
+cards (do not look for a motor that needs rewinding).</p>
+<ul>
+<li>This adds V–I curves and grows the sample from 3.</li>
+<li>It does <strong>not</strong> give a between-day comparison. Say so
+in the report.</li>
+</ul>
+<p><strong>Total MUST DO:</strong> about <strong>4 h 15 min</strong>
+with three retests, plus 45 min buffer, so <strong>about 5
+h</strong>.</p>
+<h2 id="per-motor-procedure-tasks-68">Per-motor procedure (tasks
+6–8)</h2>
+<p>Use the familiar test program (<code>./tpqi.sh</code> →
+<strong>2</strong>). Link the folder to the card afterwards (end of the
+day, or at home; see §“After the day”). This keeps the day simple.</p>
+<ol type="1">
+<li><strong>Motor cold ≥ 2 h and unplugged.</strong> It has been on the
+shelf.</li>
+<li><em>Start</em> → motor ID = today’s date <code>13122026#N</code>,
+then <em>What is this motor? → retest of</em>
+<code>24102026#N</code>.</li>
+<li>Nameplate: <strong>rated current filled</strong> (#1 10 A, #2 10 A,
+#3 4.6 A). The cut-off needs it.</li>
+<li><strong>Cold R</strong> with probe temperature (multimeter).</li>
+<li><strong>Megger 1 min + 3 min</strong> (1000 V). Discharge
+afterwards.</li>
+<li><strong>Set the variac to the 24 Oct supply voltage</strong> before
+<em>Start</em>, if mains allows: <strong>#1 229 V, #2 223 V, #3 226
+V</strong>, within ±3 V.
+<ul>
+<li>The card comparison refuses electrical features if the voltage
+differs by more than 3 V.</li>
+<li><strong>Never above mains.</strong></li>
+<li><strong>Motor #1:</strong> its current rises as V^4.9 and reaches
+the 10 A nameplate at about <strong>235 V</strong>. The cut-off
+<strong>will</strong> trip it if fed above about 234 V. At 229 V it
+draws about 8.9 A.</li>
+</ul></li>
+<li><strong>No-load run</strong> (full length; hands off 30 s after it
+stops) → <strong>operational run</strong>.</li>
+<li><strong>No-load sweep</strong> (toolbar <em>No-load sweep</em>):
+type the wall voltage, set the variac to the ceiling shown, then each
+step 10 V down, ≥ 20 s each.
+<ul>
+<li>It stops by itself at the first current rise.</li>
+<li><strong>4–6 steps are enough.</strong></li>
+<li><strong>Hot R right after:</strong> UNPLUG → multimeter → type R +
+seconds.</li>
+</ul></li>
+<li>Skip today: cycling, Sub-D finger-tight, expert grade, customer
+hours, seeded fault, the 30-min thermal run. They are already recorded,
+withdrawn, or not worth the time (see the handover).</li>
+</ol>
+<h2 id="do-if-time-permits-in-this-order">DO IF TIME PERMITS (in this
+order)</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Task</th>
+<th>Why</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A finished rewound motor from the shelf as a <strong>new</strong>
+card (standard test + sweep)</td>
+<td>More V–I curves; a fourth motor in the fleet</td>
+<td>45 min</td>
+</tr>
+<tr>
+<td>Fix the printed QR stickers
+(<code>PRODUCT_SYSTEM_2026-12-03/03_IDENTITY_CARDS/stickers/*.png</code>,
+printed tonight) on the terminal-box lids of #1–#3</td>
+<td>The card system is physically demonstrated</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Photograph the whole rig from front, side and top with a tape
+measure in view</td>
+<td>Evidence for the report and the station design</td>
+<td>5 min</td>
+</tr>
+</tbody>
+</table>
+<h2 id="abandon-not-possible-or-not-worth-it">ABANDON (not possible or
+not worth it)</h2>
+<ul>
+<li><strong>Before/after rewind, new twin, searching for a motor to
+rewind:</strong> banned by the owner.</li>
+<li><strong>RPM / tachometer, coast-down as speed:</strong> no
+instrument; EQ-47 is not verifiable.</li>
+<li><strong>Second vibration sensor, phone SPL:</strong> removed; SPL is
+not useful (audit).</li>
+<li><strong>Pump-coupled or loaded tests, locked rotor,
+efficiency:</strong> hard limits R12.</li>
+<li><strong>Energy / TL per year:</strong> withdrawn; in-service loss is
+never measured.</li>
+<li><strong>Building or wiring the rev C station or its contactor /
+E-stop circuit:</strong> a design for later, not for tomorrow.</li>
+</ul>
+<h2 id="needs-the-workshop-owner-or-qualified-electrical-supervision">Needs
+the workshop owner or qualified electrical supervision</h2>
+<p>Tasks 2, 3, 4 and 6–8: anything energised, the 1000 V megger,
+capacitor discharge.</p>
+<p>Tasks 1, 5, 9 and 10 do not, but opening the motor terminal boxes (5)
+is done <strong>unplugged</strong>.</p>
+<h2 id="bring">Bring</h2>
+<ul>
+<li><strong>Rig:</strong> Mega, PZEM + 9-turn CT loop, SSR + heatsink, 3
+× MAX6675, MPU6050, cables, RCD/MCB lead.</li>
+<li><strong>Computing:</strong> laptop + charger, 2 USB cables, USB
+stick.</li>
+<li><strong>Instruments:</strong> multimeter, clamp meter, Meco-G
+megger.</li>
+<li><strong>Loads:</strong> kettle; 1 loose run capacitor (or use the
+shop’s).</li>
+<li><strong>Hand tools and measuring:</strong> tape measure (≥ 3 m),
+steel rule / vernier, spanners for the motor bolts, screwdriver for the
+terminal boxes.</li>
+<li><strong>Paper and phone:</strong> printed run sheet + recording
+sheets + pen; phone (photos); printed stickers (optional).</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "motor_id": "13122026#2",
+  "operator_id": "[operator]",
+  "dated": "2026-12-13T17:05:31+03:00",
+  "answers": {
+    "hand_spin": "notchy",
+    "bearing_sound": "silent",
+    "radial_play": "none",
+    "axial_play": "none",
+    "shaft_surface": "corroded",
+    "fan_condition": "intact",
+    "fan_cowl_airway": "clear",
+    "bearings_replaced": "unknown",
+    "rewound_here": "yes",
+    "impregnation": "none",
+    "winding_visual": "clean",
+    "slot_wedges": "secure",
+    "lead_exit": "clean",
+    "smell_during_run": "none",
+    "lamination_visual": "surface_rust",
+    "burnout_oven_used": "no",
+    "air_gap_feeler_check": "uniform",
+    "topology": "split_phase",
+    "run_capacitor_replaced": "n_a",
+    "start_capacitor_replaced": "yes",
+    "centrifugal_switch_click": "n_a",
+    "end_cap_seating": "flush",
+    "terminal_box_gasket": "present",
+    "mounting_feet": "flat"
+  },
+  "numeric": {
+    "run_cap_measured_uf": 45.5,
+    "nameplate_run_cap_uf": 45.0
+  },
+  "run_cap_delta_pct": 1.11,
+  "all_answered": true,
+  "unanswered_keys": []
+}

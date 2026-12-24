@@ -1,0 +1,148 @@
+{
+  "generated": "2026-12-20T06:14:31+03:00",
+  "budget": {
+    "motor": "13122026#2",
+    "p_rated_kw": 1.1,
+    "source": "direct-mains no-load runs (no sweep yet): lower of 2 run(s) = noload_loss.json",
+    "label": "no-load rotational loss = core + friction & windage + backward-field rotor I²R (single-phase; only stator I²R subtracted — no locked-rotor test, R12)",
+    "anchor_p_in_w": 622.2,
+    "rotational_best_w": 484.71,
+    "rotational_strict_w": 379.54,
+    "p_fw_w": null,
+    "p_fw_status": "REFUSED: no variac sweep — split needs ≥ 4 voltages",
+    "p_core_bf_w": null,
+    "p_cu1_estimate_w": 257.7,
+    "p_cu1_t_spec_c": 75.0,
+    "p_cu1_in_bound": false,
+    "p_cu1_note": "IEEE 112-2004 Table 1 specified temperature 75 °C (class unknown → A), applied to single-phase by analogy; topology split_phase: topology recorded as 'split_phase' but a run capacitor of 45.5 uF was measured — PSC or cap-start-cap-run likely; confirm at the shop. ESTIMATE at rated current — the pump may run below I_N and the winding below T_spec, so it is NOT part of the lower bound (D-219)",
+    "lower_bound_w": 379.5,
+    "lower_bound_w_per_kw": 345.0,
+    "meter_phase_check": "NOT DONE — the PZEM was not checked at low PF (court 2026-11-18). Each 1° of meter phase error moves this bound by 32.5 W. Check: motor run capacitor alone (D-222).",
+    "meter_phase_term_w": null,
+    "sensitivity_w_per_deg": 32.5,
+    "rotor_copper_w": null,
+    "rotor_copper_reason": "not measurable on this bench (no load, no dynamometer, no locked-rotor test — R12)",
+    "stray_load_w": null,
+    "stray_load_reason": "not measurable on this bench (no load, no dynamometer, no locked-rotor test — R12)",
+    "notes": [
+      "V_top 225.9 V < V_rated 230 V — losses at V_top are lower than at V_rated, so the bound stays a lower bound.",
+      "INCONSISTENT TOPOLOGY: topology recorded as 'split_phase' but a run capacitor of 45.5 uF was measured — PSC or cap-start-cap-run likely; confirm at the shop"
+    ]
+  },
+  "energy": {
+    "loss_w": 379.5,
+    "per_1000_running_hours": {
+      "kwh": 379.5,
+      "tl": 4588.9
+    },
+    "hours_per_year": 1050,
+    "hours_source": "D-14 duty-cycle assumption (3 h/day × 350 d) — UNSOURCED; replace with the customer's answer",
+    "tariff_tl_per_kwh": 12.092,
+    "tariff_source": "KIB-TEK 02 konut tarifesi, 251–500 kWh band (the marginal band of a household above 250 kWh/month), 'Tarife Ücretleri 1 Haziran 2026'dan itibaren', https://www.kibtek.com/wp-content/uploads/Tarifeler/28072026.pdf — opened 2026-11-18",
+    "tl_per_usd": null,
+    "fx_source": "",
+    "kwh_per_year": 398.5,
+    "tl_per_year": 4818.4,
+    "usd_per_year": null,
+    "status": "watt bound × hours entered — a lower bound only when the hours are this customer's own; per_1000_running_hours is the bound without any hours assumption (court 2026-11-18)"
+  },
+  "ranking": {
+    "class_kw": 1.1,
+    "rank": 2,
+    "class_n": 2,
+    "excess_over_class_best_w": 228.2,
+    "note": "excess no-load input over the class-best motor — NOT attributed to the rewind (needs the same motor before rewinding, or a twin)",
+    "candidates_kw": [
+      1.1,
+      1.5
+    ],
+    "scenarios": {
+      "1.1": {
+        "class_kw": 1.1,
+        "rank": 2,
+        "class_n": 2,
+        "excess_over_class_best_w": 228.2,
+        "note": "excess no-load input over the class-best motor — NOT attributed to the rewind (needs the same motor before rewinding, or a twin)"
+      },
+      "1.5": {
+        "class_kw": 1.5,
+        "rank": 2,
+        "class_n": 2,
+        "excess_over_class_best_w": 238.6,
+        "note": "excess no-load input over the class-best motor — NOT attributed to the rewind (needs the same motor before rewinding, or a twin)"
+      }
+    },
+    "rating_robust": true,
+    "summary": "same rank under every candidate rating [1.1, 1.5] kW — conclusion holds whichever rating is true",
+    "rating_status": "UNRESOLVED — two conflicting operator entries for the same motor; neither is proven by a nameplate photo yet",
+    "lower_bound_w_per_kw_range": [
+      345.0,
+      253.0
+    ]
+  },
+  "excess_over_class_best_energy": {
+    "loss_w": 228.2,
+    "per_1000_running_hours": {
+      "kwh": 228.2,
+      "tl": 2759.4
+    },
+    "hours_per_year": 1050,
+    "hours_source": "D-14 duty-cycle assumption (3 h/day × 350 d) — UNSOURCED; replace with the customer's answer",
+    "tariff_tl_per_kwh": 12.092,
+    "tariff_source": "KIB-TEK 02 konut tarifesi, 251–500 kWh band (the marginal band of a household above 250 kWh/month), 'Tarife Ücretleri 1 Haziran 2026'dan itibaren', https://www.kibtek.com/wp-content/uploads/Tarifeler/28072026.pdf — opened 2026-11-18",
+    "tl_per_usd": null,
+    "fx_source": "",
+    "kwh_per_year": 239.6,
+    "tl_per_year": 2897.4,
+    "usd_per_year": null,
+    "status": "watt bound × hours entered — a lower bound only when the hours are this customer's own; per_1000_running_hours is the bound without any hours assumption (court 2026-11-18)"
+  },
+  "shop_scale": {
+    "status": "INSUFFICIENT DATA — needs a class peer and the shop's yearly rewind count"
+  },
+  "thermal": {
+    "p_loss_w": 622.2,
+    "probes": [
+      {
+        "probe": "T_fan",
+        "r_th_k_per_w": null,
+        "dT_infty_c": null,
+        "tau_s": 195808.23829927586,
+        "refused_reason": "observation window 239.9 s shorter than one thermal time constant τ=195808.2 s (window/τ = 0.00 < 1.0); equilibrium rise not determinable"
+      },
+      {
+        "probe": "T_shaft",
+        "r_th_k_per_w": null,
+        "dT_infty_c": null,
+        "tau_s": 33550.42897815307,
+        "refused_reason": "observation window 239.9 s shorter than one thermal time constant τ=33550.4 s (window/τ = 0.01 < 1.0); equilibrium rise not determinable"
+      },
+      {
+        "probe": "T_cable",
+        "r_th_k_per_w": null,
+        "dT_infty_c": null,
+        "tau_s": 12257.620535033797,
+        "refused_reason": "observation window 239.9 s shorter than one thermal time constant τ=12257.6 s (window/τ = 0.02 < 1.0); equilibrium rise not determinable"
+      }
+    ],
+    "status": "INSUFFICIENT DATA — every probe refused (run shorter than one thermal time constant); a ≥ 30 min uncoupled run is needed",
+    "iec_context": "IEC 60034-1 Class F rise limit 105 K is for RATED LOAD by resistance (secondary: Nidec TN11) — a no-load housing ΔT is context, not a pass/fail."
+  },
+  "triangulation": {
+    "paths": {
+      "p_fw_w": "missing",
+      "theta_mech_k": "worst",
+      "coast_s": "missing"
+    },
+    "verdict": "INSUFFICIENT DATA — 1 usable path(s) of 3 in a class of 2",
+    "class_n": 2,
+    "rating_caveat": "class peers chosen with the recorded kW, which is unresolved (D-252)",
+    "inputs": {
+      "kw": 1.1,
+      "p_fw_w": null,
+      "theta_mech_k": -1.12,
+      "coast_s": 1.0
+    }
+  },
+  "statement": "LOWER BOUND on wasted POWER (W); energy = W × the customer's own hours. Not an efficiency (R12). The excess over the class-best motor is NOT attributed to the rewind."
+}

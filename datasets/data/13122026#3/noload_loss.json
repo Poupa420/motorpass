@@ -1,0 +1,25 @@
+{
+  "run": "no-load",
+  "v_v": 228.6,
+  "i_a": 1.9837837021344706,
+  "pf": 0.52,
+  "input_power_w": 234.6,
+  "apparent_va": 453.5,
+  "reactive_var": 388.1,
+  "r_cold_ohm": 5.7,
+  "winding_temp_c": 18.25,
+  "r_hot_ohm": 5.7,
+  "stator_copper_w": 22.4,
+  "core_friction_windage_w": 212.1,
+  "p_rated_kw": 0.74,
+  "specific_loss_w_per_kw": 317.0,
+  "efficiency": null,
+  "wasted_kwh_per_year": null,
+  "verdicts": [
+    "Uncoupled no-load: shaft output is zero, so all 235 W input is loss (229 V × 1.98 A, PF 0.52; apparent 453 VA, reactive 388 var).",
+    "Efficiency and annual waste are NOT defined for an uncoupled run (no shaft output).",
+    "Specific no-load loss = 235 W / 0.74 kW = 317 W/kW (ranked within the tested fleet; no standard band, R4).",
+    "Stator copper I²R = 1.98² × 5.700 Ω = 22 W (R read at 18.2 °C, corrected to 18.2 °C housing — lower bound for the winding); core + friction + windage = 235 − 22 = 212 W (IEEE 114 §7.4)."
+  ],
+  "r_cold_temp_c": 18.25
+}

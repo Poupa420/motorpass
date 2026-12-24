@@ -1,0 +1,52 @@
+{
+  "day": "2026-12-13",
+  "site": "the partner workshop workshop",
+  "entered": "2026-12-18 (operator statement to Claude, D-250)",
+  "supervisor": {
+    "name": "[on-site supervisor]",
+    "role": "qualified supervisor on site",
+    "did": "discharged the capacitors, safety checks, at the switch during the variac sweeps"
+  },
+  "instruments": {
+    "variac": {
+      "brand": null,
+      "brand_note": "no brand / nameplate on the unit",
+      "condition": "good, working fine",
+      "max_output_v_operator": 238.0,
+      "handling": "very sensitive knob",
+      "evidence": "video taken by operator",
+      "note": "PZEM read 243.1 V once at 19:34 (sweep trip on #4, trip.json) — above the 238 V the operator states"
+    },
+    "clamp_meter": {
+      "model": "UNI-T UT203+"
+    },
+    "megger": {
+      "model": "TES-1600 insulation tester",
+      "test_voltage_v": 1000,
+      "note": "operator: works better at 1000 V. Earlier project docs named a Meco-G; 13 Dec readings are from the TES-1600"
+    },
+    "multimeter": {
+      "model": null,
+      "note": "not stated"
+    },
+    "sound": {
+      "device": "phone dB meter app (uncalibrated)",
+      "distance_cm": 10,
+      "position": "same spot for every motor",
+      "entered_in_app": "MAX dB (the dialog asks for AVERAGE)"
+    }
+  },
+  "probe_placement": {
+    "before_13_dec": {
+      "T_fan (CS7, Housing 1)": "fan exit",
+      "T_shaft (CS8, Housing 2)": "shaft end",
+      "T_cable (CS9, Housing 3)": "terminal / cable exit"
+    },
+    "from_13_dec": {
+      "T_fan (CS7, Housing 1)": "terminal / cable exit",
+      "T_shaft (CS8, Housing 2)": "shaft end",
+      "T_cable (CS9, Housing 3)": "fan exit"
+    },
+    "handled_by": "app/thermal_probes.py (D-250): raw CSVs keep wire order; analysis swaps by date"
+  }
+}

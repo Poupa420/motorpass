@@ -1,0 +1,76 @@
+{
+  "motor_id": "13122026#4",
+  "dated": "2026-12-13T19:32:04+03:00",
+  "method": "IEEE 114-2010 \u00a77.3.3 variable-voltage no-load test, stator-I\u00b2R only (D-210)",
+  "v_ceiling_v": 223.4,
+  "ceiling_source": "measured mains: min of 223.4, 236.0 V",
+  "points": [
+    {
+      "v": 221.0,
+      "i": 2.834876928323192,
+      "p": 356.3260144178232,
+      "t_housing_c": 27.0
+    },
+    {
+      "v": 218.1,
+      "i": 2.6048730208293405,
+      "p": 351.0597801366528,
+      "t_housing_c": 27.0
+    },
+    {
+      "v": 209.75,
+      "i": 2.194545599754815,
+      "p": 328.3519579584438,
+      "t_housing_c": 27.875
+    },
+    {
+      "v": 200.0,
+      "i": 1.9004579225360374,
+      "p": 286.12080997290434,
+      "t_housing_c": 28.25
+    },
+    {
+      "v": 190.3,
+      "i": 1.8452637363199247,
+      "p": 271.0197706452748,
+      "t_housing_c": 28.5
+    },
+    {
+      "v": 180.6,
+      "i": 1.8930311818831047,
+      "p": 256.53762637205625,
+      "t_housing_c": 29.5
+    }
+  ],
+  "rejected_unsteady": [],
+  "end_reason": "current rose 1.99 A vs 1.89 A while voltage fell \u2014 minimum-current point reached (IEEE 114 \u00a77.3.3); sweep ended",
+  "r_cold_ohm": 2.2,
+  "r_cold_temp_c": 16.25,
+  "insulation_class": "F",
+  "hot_r_ohm": null,
+  "hot_r_seconds_after_off": null,
+  "current_power_source": "PZEM, CT-calibrated via app.corrections, fresh frames only (D-150)",
+  "separation": {
+    "label": "no-load rotational loss = core + friction & windage + backward-field rotor I\u00b2R (single-phase; only stator I\u00b2R subtracted \u2014 no locked-rotor test, R12)",
+    "v_top_v": 221.0,
+    "i_top_a": 2.834876928323192,
+    "p_in_top_w": 356.33,
+    "r_best_ohm": 2.2943,
+    "rotational_best_w": 337.89,
+    "r_upper_ohm": 3.4173,
+    "r_upper_source": "insulation class F temperature 155 \u00b0C (upper bound on the winding)",
+    "rotational_strict_w": 328.86,
+    "u_meter_w": 1.04,
+    "headline_lower_bound_w": 326.78,
+    "fit": null,
+    "p_fw_w": null,
+    "p_fw_ci95": null,
+    "p_fw_status": "REFUSED: no point in the lower voltage range",
+    "p_fw_min_power_w": 248.24,
+    "p_core_bf_w": null,
+    "notes": [
+      "V_top 221.0 V < V_rated 230 V \u2014 losses at V_top are lower than at V_rated, so the bound stays a lower bound."
+    ]
+  },
+  "intercept_w": null
+}

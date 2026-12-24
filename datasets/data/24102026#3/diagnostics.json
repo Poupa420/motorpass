@@ -1,0 +1,159 @@
+{
+  "engine_version": "1.0",
+  "dated": "2026-12-22T22:55:28+03:00",
+  "ranked": [
+    {
+      "fault_id": "worn_bearings",
+      "display_name": "Worn bearings (DE or NDE)",
+      "subsystem": "mechanical",
+      "confidence": 80.0,
+      "matched_symptoms": [
+        "vib_ratio=1.656 ↑ (Sub-D vibration ratio elevated (unanchored/anchored))",
+        "hand_spin = grinding (Operator hand-spin: grinding)"
+      ],
+      "exclusions_applied": [
+        "Operator checked rotor radially — no play. Bearings are holding the shaft centred"
+      ],
+      "plain_reasoning": "Worn bearings (DE or NDE) — 80%. Matched: vib_ratio=1.656 ↑ (Sub-D vibration ratio elevated (unanchored/anchored)); hand_spin = grinding (Operator hand-spin: grinding). Exclusions applied: Operator checked rotor radially — no play. Bearings are holding the shaft centred. NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+      "citations": [
+        "ISO 10816-1:1995 §5 vibration bands for Class I small machines; elevated ratio when moved from rigid to compliant mount = bearing wear / imbalance signature.",
+        "EASA 'Bearing Failure Analysis' technical reference — worn bearings produce elevated vibration and audible rumble/grind; hand-spin roughness is a direct operator check."
+      ],
+      "evidence": "CONTRADICTED — 1 operator check(s) argue against it; screening flag only"
+    },
+    {
+      "fault_id": "rotor_imbalance",
+      "display_name": "Rotor imbalance",
+      "subsystem": "mechanical",
+      "confidence": 45.0,
+      "matched_symptoms": [
+        "vib_ratio=1.656 ↑ (Vibration ratio elevated by rotating unbalance)"
+      ],
+      "exclusions_applied": [],
+      "plain_reasoning": "Rotor imbalance — 45%. Matched: vib_ratio=1.656 ↑ (Vibration ratio elevated by rotating unbalance). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+      "citations": [
+        "ISO 21940-11 §5 — rotor balance quality grades. Imbalance primarily elevates vibration; sound elevated at rotating frequency."
+      ],
+      "evidence": "SINGLE-SIGNAL — rests on one symptom; screening flag only"
+    },
+    {
+      "fault_id": "run_capacitor_drift",
+      "display_name": "Capacitor µF drift beyond ±10 % (start cap on cap-start, run cap on PSC)",
+      "subsystem": "electrical",
+      "confidence": 45.0,
+      "matched_symptoms": [
+        "cap_delta_run_pct=-31.5 ↑ (Measured µF differs from nameplate by > 10 %)"
+      ],
+      "exclusions_applied": [],
+      "plain_reasoning": "Capacitor µF drift beyond ±10 % (start cap on cap-start, run cap on PSC) — 45%. Matched: cap_delta_run_pct=-31.5 ↑ (Measured µF differs from nameplate by > 10 %). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+      "citations": [
+        "Veinott ch 11 — run capacitor µF drift ±10 % is normal; beyond that degrades PF and starting behaviour."
+      ],
+      "evidence": "SINGLE-SIGNAL — rests on one symptom; screening flag only"
+    }
+  ],
+  "primitives": {
+    "r_ratio": 1.789,
+    "r_ratio_dev_pct": 78.9,
+    "i_nl_over_i_fl": 0.416,
+    "pf_steady_state": 0.52,
+    "v_mains_mean": 226.08,
+    "rpm_noload": null,
+    "dT_t_fan_c": 0.25,
+    "dT_t_shaft_c": 1.75,
+    "dT_t_cable_c": 10.25,
+    "t_fan_localisation_c": -5.75,
+    "t_shaft_localisation_c": -3.5,
+    "t_cable_localisation_c": 9.25,
+    "heating_slope_max_c_per_min": 2.562,
+    "is_noload_only": false,
+    "vib_ratio": 1.656,
+    "sound_ratio": 0.684,
+    "vib_broadband_rms_g": null,
+    "vib_crest_factor": null,
+    "vib_kurtosis": null,
+    "vib_band_rms_low_g": null,
+    "vib_band_rms_mid_g": null,
+    "vib_velocity_rms_mms": null,
+    "burst_dominant_verdict": null,
+    "cycling_drift_max_pct": 0.1,
+    "cycling_inrush_drift_pct": null,
+    "pi_band": "INTACT",
+    "cap_delta_run_pct": -31.5,
+    "hand_spin": "grinding",
+    "bearing_sound": "faint_rustle",
+    "switch_caps_freshly_serviced": "unknown",
+    "radial_play": "no",
+    "axial_play": "no",
+    "has_pump": false,
+    "has_centrifugal_switch": true,
+    "provenance": {
+      "r_ratio": "ctx.tpqi.inputs.R_ratio",
+      "i_nl_over_i_fl": "ctx.tpqi.inputs.I_ratio",
+      "pf_steady_state": "ctx.tpqi.inputs.PF_steady_state",
+      "dT_t_fan_c": "heating_operational.json.dT_t_fan_c (fan zone)",
+      "dT_t_shaft_c": "heating_operational.json.dT_t_shaft_c (shaft/bearing zone)",
+      "dT_t_cable_c": "heating_operational.json.dT_t_cable_c (junction zone)",
+      "t_fan_localisation_c": "dT_t1 − mean(dT_t2, dT_t3)",
+      "t_shaft_localisation_c": "dT_t2 − mean(dT_t1, dT_t3)",
+      "t_cable_localisation_c": "dT_t3 − mean(dT_t1, dT_t2)",
+      "is_noload_only": "heating_operational.json",
+      "heating_slope_max_c_per_min": "heating_operational.json (max slope over T_fan/T_shaft/T_cable)",
+      "vib_ratio": "ctx.installation_result.vib_ratio",
+      "sound_ratio": "ctx.installation_result.sound_ratio",
+      "cycling_drift_max_pct": "ctx.cycling_result.max_drift_pct",
+      "cycling_inrush_drift_pct": "ctx.cycling_result.inrush_drift_pct",
+      "pi_band": "ctx.pi_result.band",
+      "cap_delta_run_pct": "nameplate.run_cap_uf(_measured) — the START capacitor (inspection topology = 'cap_start')",
+      "hand_spin": "ctx.hand_spin (operator input, D-37)",
+      "bearing_sound": "ctx.bearing_sound (operator input, D-37)",
+      "switch_caps_freshly_serviced": "ctx.switch_caps_freshly_serviced (operator input, D-38)",
+      "radial_play": "ctx.radial_play (operator input, D-39)",
+      "axial_play": "ctx.axial_play (operator input, D-39)",
+      "has_pump": "ctx.has_pump (motor-id screen operator input)",
+      "has_centrifugal_switch": "inspection.json topology = 'cap_start'",
+      "v_mains_mean": "raw_operational.csv (mean V, V>50 samples)"
+    }
+  },
+  "tpqi_snapshot": {
+    "s_ra": 0.0,
+    "s_ic": 100.0,
+    "s_pf": 0.0,
+    "tpqi": 30.0,
+    "band": "LOW",
+    "veto_triggered": false,
+    "inputs": {
+      "R_meas_ohm": 5.1,
+      "R_nominal_ohm": 2.85,
+      "R_ratio": 1.789,
+      "I_NL_A": 1.915685831397433,
+      "I_FL_A": 4.6,
+      "I_ratio": 0.416,
+      "PF_steady_state": 0.52,
+      "R_nominal_independent": true,
+      "R_nominal_source": "operator / nameplate"
+    },
+    "advisories": [
+      {
+        "level": "red",
+        "sub_score": "S_Ra",
+        "value": 0.0,
+        "threshold": 20.0,
+        "failure_modes": "wire cross-section mismatch, turn-count error, copper temperature correction error",
+        "recommended_check": "re-measure R_meas with multimeter at winding leads; verify wire diameter with caliper (D-36: verified by shop chief); cross-check r_nominal against SP_R_NOMINAL_LOOKUP class",
+        "citation": "Fitzgerald 'Electric Machinery' 7th ed ch 6 §6.1"
+      },
+      {
+        "level": "red",
+        "sub_score": "S_PF",
+        "value": 0.0,
+        "threshold": 20.0,
+        "failure_modes": "start capacitor degraded, start-winding turns shorted, starting circuit topology mismatch",
+        "recommended_check": "measure start-cap µF (if present); megger start-winding vs ground (IEEE 43-2013); check for centrifugal switch failing to close on start",
+        "citation": "Veinott ch 12; IEEE Std 43-2013 §7"
+      }
+    ]
+  },
+  "plain_text": "Ranked diagnostic hypotheses (ordinal only):\n\nworn_bearings – 80% – Worn bearings (DE or NDE) — 80%. Matched: vib_ratio=1.656 ↑ (Sub-D vibration ratio elevated (unanchored/anchored)); hand_spin = grinding (Operator hand-spin: grinding). Exclusions applied: Operator checked rotor radially — no play. Bearings are holding the shaft centred. NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.\nrotor_imbalance – 45% – Rotor imbalance — 45%. Matched: vib_ratio=1.656 ↑ (Vibration ratio elevated by rotating unbalance). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.\nrun_capacitor_drift – 45% – Capacitor µF drift beyond ±10 % (start cap on cap-start, run cap on PSC) — 45%. Matched: cap_delta_run_pct=-31.5 ↑ (Measured µF differs from nameplate by > 10 %). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+  "note": "Confidence numbers are ORDINAL RANKING AID, not calibrated probabilities. Every rule cites its source inline in app/diagnostics.py or is marked UNSOURCED. See DEVIATIONS_LOG D-37."
+}

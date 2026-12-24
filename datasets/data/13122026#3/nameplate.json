@@ -1,0 +1,26 @@
+{
+  "manufacturer": "KAISLEN",
+  "p_rated_kw": 0.74,
+  "v_rated_v": 230.0,
+  "i_rated_a": 4.6,
+  "speed_rpm": 2800.0,
+  "f_rated_hz": 50.0,
+  "insulation_class": "F",
+  "pf_nameplate": null,
+  "duty": "CONTINUOUS DUTY / IP 44",
+  "ip_rating": "",
+  "run_cap_uf_nameplate": 20.0,
+  "run_cap_uf_measured": 12.89,
+  "run_cap_delta_pct": -35.5,
+  "wire_gauge_mm": null,
+  "wire_gauge_mm_min": null,
+  "wire_gauge_mm_max": null,
+  "wire_gauge_mm_raw": "",
+  "r_nominal_ohm": null,
+  "has_pump": false,
+  "bearings_condition": "both_old",
+  "na_flags": {
+    "wire_gauge_mm": true,
+    "eff_nameplate_pct": true
+  }
+}

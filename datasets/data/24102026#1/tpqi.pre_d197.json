@@ -1,0 +1,28 @@
+{
+  "s_ra": 100.0,
+  "s_ic": 0.0,
+  "s_pf": 100.0,
+  "tpqi": 70.0,
+  "band": "MED",
+  "veto_triggered": false,
+  "inputs": {
+    "R_meas_ohm": 2.2,
+    "R_nominal_ohm": 2.2,
+    "R_ratio": 1.0,
+    "I_NL_A": 8.930351654685424,
+    "I_FL_A": 10.0,
+    "I_ratio": 0.893,
+    "PF_steady_state": 0.2
+  },
+  "advisories": [
+    {
+      "level": "red",
+      "sub_score": "S_Ic",
+      "value": 0.0,
+      "threshold": 20.0,
+      "failure_modes": "iron/core losses, air-gap non-uniformity, stuck centrifugal switch (start cap remains connected), run capacitor failure or drift",
+      "recommended_check": "measure run-cap µF with LCR meter (spec ±10 % of nameplate); visual air-gap check with feeler gauge; listen for centrifugal switch click on de-energisation",
+      "citation": "Fitzgerald ch 6 §6.3; Veinott 'Fractional & Subfractional HP Motors' ch 11-12"
+    }
+  ]
+}

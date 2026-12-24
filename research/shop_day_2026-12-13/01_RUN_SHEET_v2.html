@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.11" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Final workshop day, 13 Dec 2026: run sheet v2 (supersedes v1)</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+  <style type="text/css">body{font-family:"DejaVu Sans",sans-serif;font-size:10pt;line-height:1.35;margin:0;color:#0E0E10}
+h1{font-size:15pt;border-bottom:3px solid #F9A800;padding-bottom:3px} h2{font-size:12pt;margin-top:14px;color:#383E42}
+table{border-collapse:collapse;width:100%;margin:6px 0;page-break-inside:auto} tr{page-break-inside:avoid}
+th,td{border:1px solid #9aa;padding:4px 5px;vertical-align:top;text-align:left} th{background:#383E42;color:#fff}
+td{height:1.4em} code{font-size:9pt} header,#title-block-header{display:none}
+@page{size:A4;margin:12mm}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Final workshop day, 13 Dec 2026: run sheet v2
+(supersedes v1)</h1>
+</header>
+<h1 id="final-workshop-day-run-sheet-v2">Final workshop day: run sheet
+<strong>v2</strong></h1>
+<p><strong>What changed from v1</strong> (safety review of 12 Dec
+evening): - the variac: its model and rating are not yet documented (the
+variac is not known to be faulty: on 24 Oct it ran motor #1 at 178–229 V
+without incident). Record the rating plate first; it is
+<strong>GO</strong> once the 5 checks in step 0 pass; - an
+insulation-test procedure is added; - the limits of the kettle test are
+stated; - a capacitor discharge method is required; - the instrument
+models are recorded.</p>
+<p>v1 is kept unchanged for traceability.</p>
+<p><strong>Rule for the whole day:</strong> the workshop owner, or a
+person competent with mains work, approves and supervises every
+energised step. <strong>If they say no, it is no.</strong> Nothing on
+this sheet overrides their judgement because it is the last day.</p>
+<h2 id="safety-every-time">Safety, every time</h2>
+<ul>
+<li><strong>Motor:</strong> UNCOUPLED, never a locked shaft.</li>
+<li><strong>Voltage:</strong> never above the measured mains
+voltage.</li>
+<li><strong>Isolation:</strong> UNPLUG before touching. The SSR, the
+software OFF and the variac do <strong>not</strong> isolate.</li>
+<li><strong>Capacitors:</strong> discharge each one with the agreed
+method (step 0) and confirm 0 V with the multimeter (DC and AC ranges)
+before touching it.</li>
+</ul>
+<h2 id="step-0-verify-before-anything-is-energised-20-min-must-no-power-needed">Step
+0: verify before anything is energised (20 min, MUST, no power
+needed)</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Check</th>
+<th>Record on sheet A</th>
+<th>If it fails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Variac: physical condition and rating plate.</strong> (1)
+Condition: case undamaged, knob and brush move smoothly, no burn marks
+or smell, leads intact. (2) Rating plate: make, model, input V, output V
+range, <strong>rated output current (A)</strong> and/or VA, fuse.
+Photograph it</td>
+<td>photo + values</td>
+<td>(3) <strong>Suitability:</strong> GO for #1/#2 if the rated output
+current is <strong>≥ 12 A</strong> (they draw 8.6–8.9 A at no load, plus
+a start-up surge of about 1 s; ask the supervisor if the plate gives a
+short-time rating). GO for #3 if <strong>≥ 6 A</strong> (1.9 A at no
+load, 4.6 A nameplate). Below that: use the variac only for the motor(s)
+it suits, and run the others on direct mains</td>
+</tr>
+<tr>
+<td>Variac installation: (4) supply through the RCD (30 mA) + MCB;
+protective earth connected to its case (multimeter continuity case ↔︎
+plug earth pin, unplugged); a plug or switch that disconnects it; output
+goes only to the rig’s motor socket; the supervisor agrees. (5)
+Remember: a variac is an autotransformer, so its output is <strong>not
+isolated</strong> from mains. That is normal for this test; the RCD,
+“unplug before touching” and never touching live parts handle it</td>
+<td>yes/no</td>
+<td>If a check fails or is unclear: run motors on direct mains today,
+and record what is missing</td>
+</tr>
+<tr>
+<td><strong>Clamp meter:</strong> make, model, range, stated accuracy
+(label or manual)</td>
+<td>photo</td>
+<td>Still usable, but the calibration has an unknown class: write
+that</td>
+</tr>
+<tr>
+<td><strong>Insulation tester:</strong> make, model, <strong>available
+test voltages</strong> (is there a 500 V position?), ranges</td>
+<td>photo</td>
+<td>Not confirmed: skip the IR step</td>
+</tr>
+<tr>
+<td><strong>Capacitor discharge method</strong> agreed with the
+supervisor (bleed resistor about 10 kΩ / 5 W on insulated leads, or the
+shop’s tool)</td>
+<td>method</td>
+<td><strong>No agreed method: skip task 3 and any capacitor
+handling</strong></td>
+</tr>
+<tr>
+<td>E-stop, RCD test button, MCB present on the rig supply</td>
+<td>yes/no</td>
+<td>Missing: NO-GO for every energised step</td>
+</tr>
+<tr>
+<td><strong>Named supervisor</strong> (name, role or qualification),
+<strong>who switches off the mains and where</strong> (isolation point),
+emergency phone number, one E-stop press rehearsed before the first
+energised step</td>
+<td>names + place</td>
+<td>No named supervisor: NO-GO for every energised step</td>
+</tr>
+<tr>
+<td><strong>Per-motor ceilings written on sheet C:</strong> voltage ≤
+measured mains (re-read at lunch); current ≤ nameplate (#1 10 A, #2 10
+A, #3 4.6 A). The software trips at these as well, but write them
+down</td>
+<td>values</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="must-do-in-this-order">MUST DO (in this order)</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>#</th>
+<th>Task</th>
+<th>What it establishes (and what it does NOT)</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Mains voltage at the socket (multimeter); repeat at lunch</td>
+<td>Ceiling for the day</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Smoke test + kettle cut-off test</strong>
+(<code>./tpqi.sh</code> → 1), supervised</td>
+<td><strong>Establishes:</strong> with a resistive load and a 1.0 A
+nameplate, software over-current detection → <code>M0</code> → SSR
+opens, plus latch and reset. <strong>Does NOT establish:</strong>
+protection against an SSR failing short; behaviour with motor inrush or
+inductive current; the temperature trip; the sweep trips; response time
+with a motor. Report it as <em>a partial hardware test of the
+cut-off</em></td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Meter phase check</strong> (<code>./tpqi.sh</code> → 2 →
+<em>Calibration ▾ → Meter phase check</em>), supervised, capacitor rated
+≥ 400 V AC, <strong>only if step 0 agreed a discharge
+method</strong></td>
+<td>Measures the PZEM’s phase error at PF ≈ 0. This decides whether the
+low-PF power readings (PF 0.2–0.5) can be trusted</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>CT calibration</strong> (kettle + clamp)</td>
+<td>Current gain at PF ≈ 1 against the clamp meter of step 0. <strong>It
+does not validate active power at low PF</strong> (that is task 3)</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Topology and capacitor labels</strong> of #1–#3, terminal
+boxes open, motors <strong>UNPLUGGED</strong></td>
+<td>Settles the conflicting records (cap-start vs run capacitor; motor
+#2 label 50 or 40 µF)</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>6–8</td>
+<td><strong>Retest #1, #2, #3</strong> (see the per-motor rules)</td>
+<td><strong>Between-day repeatability</strong> (the only repeatability
+so far is within one day); the first real card comparisons; V–I steps
+for #2/#3 <strong>only if the variac passed step 0</strong></td>
+<td>45 min each</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Measurements for the station drawings (sheet D)</td>
+<td>Real dimensions instead of assumptions</td>
+<td>40 min</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Copy all of <code>Desktop/TPQI_Data</code> to the USB stick</td>
+<td>Backup</td>
+<td>10 min</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total ≈ 5 h.</strong> If the variac is not used, it is about
+30 min shorter: no voltage steps.</p>
+<h2 id="per-motor-rules-tasks-68">Per-motor rules (tasks 6–8)</h2>
+<ol type="1">
+<li><strong>Cold R</strong> (multimeter), with the probe temperature.
+Motor unplugged and cold ≥ 2 h.</li>
+<li><strong>Insulation (IR), only if step 0 confirmed the
+tester:</strong>
+<ul>
+<li>motor <strong>disconnected from the rig</strong> (the PZEM and SSR
+must not see the test voltage);</li>
+<li>winding-to-frame;</li>
+<li>use <strong>500 V DC if the tester has it</strong> (recommended for
+windings rated &lt; 1000 V; IEEE 43 cited SECONDARY), else 1000 V with
+the supervisor’s approval;</li>
+<li>1 min and 3 min readings;</li>
+<li><strong>discharge the winding afterwards</strong> (most testers do
+this automatically: wait for it);</li>
+<li>write “≥” when the display is over-range.</li>
+</ul></li>
+<li><strong>Supply voltage:</strong>
+<ul>
+<li><strong>Variac GO (step 0 passed for this motor):</strong> set it to
+the 24 Oct voltage (#1 229 V, #2 223 V, #3 226 V, ±3 V), never above
+mains. The card comparison needs this.</li>
+<li><strong>Variac not used for this motor:</strong> direct mains.
+Record the voltage. If it differs from 24 Oct by more than 3 V, the card
+will say NOT COMPARABLE for power. That is honest; do not fix it any
+other way.</li>
+<li><strong>Motor #1 on direct mains:</strong> if the mains is
+<strong>above 234 V, do NOT run motor #1.</strong> It exceeds its 10 A
+nameplate current with no load, and the cut-off will (correctly) trip
+it.</li>
+</ul></li>
+<li>No-load run → operational run (full length; hands off 30 s after
+stop).</li>
+<li><strong>Voltage steps only where the variac is GO for that
+motor:</strong> 4–6 steps down, ≥ 20 s each; the sweep stops by itself
+at the first current rise.</li>
+<li><strong>Hot R</strong> right after: UNPLUG first.</li>
+<li><strong>Not today:</strong> cycling, the finger-tight vibration
+test, the expert grade, customer hours, the seeded fault, the 30-min
+thermal run.</li>
+</ol>
+<h2 id="do-if-time-permits">DO IF TIME PERMITS</h2>
+<ul>
+<li>A finished rewound motor from the shelf, as a <strong>new</strong>
+card. Same rules.</li>
+<li>Stickers on #1–#3.</li>
+<li>Photos of the whole rig with a tape measure in view.</li>
+</ul>
+<h2 id="do-not-do">DO NOT DO</h2>
+<ul>
+<li>Before/after rewind, twin, or searching for a motor to rewind.</li>
+<li>RPM, coast-down as a speed measure, phone sound readings.</li>
+<li>Any loaded, pump-coupled or locked-rotor run.</li>
+<li>Building or wiring the rev C station.</li>
+<li>Any step the supervisor does not approve.</li>
+</ul>
+<h2 id="verify-first-then-go-go-once-the-condition-is-met">VERIFY FIRST,
+THEN GO (GO once the condition is met)</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Step</th>
+<th>Condition to go</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variac use with a motor</td>
+<td>Step 0 checks (1)–(5) passed and its rated output current suits that
+motor (≥ 12 A for #1/#2, ≥ 6 A for #3); then <strong>GO</strong> within
+these limits, supervised</td>
+</tr>
+<tr>
+<td>Meter phase check</td>
+<td>Agreed capacitor discharge method + capacitor ≥ 400 V AC +
+supervisor</td>
+</tr>
+<tr>
+<td>Insulation test</td>
+<td>Tester model and voltage confirmed; motor disconnected from the
+rig</td>
+</tr>
+<tr>
+<td>Any energised step</td>
+<td>E-stop + RCD + MCB in the supply; supervisor present</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

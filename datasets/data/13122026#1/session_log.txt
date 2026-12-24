@@ -1,0 +1,59 @@
+[2026-12-13T15:14:12+03:00] Session opened (resume=False, has_pump=False, bearings=both_old)
+[2026-12-13T15:14:28+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-12-13T15:23:34+03:00] Nameplate saved — GAMAK 1.5 kW
+[2026-12-13T15:39:39+03:00] Inspection saved (operator=[student]).
+[2026-12-13T15:39:39+03:00] Calibration in use: 004T-100A a=1.0195241252780376 b=0.0 N=9 — REFUSED: Calibration is 50 days old (limit 7). Recalibrate before further tests.
+[2026-12-13T15:43:06+03:00] Resistance captured (multimeter) — R_meas = 2.200 Ω
+[2026-12-13T15:53:59+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-12-13T15:53:59+03:00] Nameplate loaded from disk (resume path) — GAMAK 1.5 kW
+[2026-12-13T15:53:59+03:00] Inspection loaded from disk (resume path).
+[2026-12-13T15:57:44+03:00] Calibration in use: 004T-100A a=1.0127373617635347 b=0.0 N=9
+[2026-12-13T16:08:41+03:00] Ambient entered by operator: 18.0 °C
+[2026-12-13T16:10:20+03:00] Megger: R@1min = ≥ 2000 MΩ (over range)
+[2026-12-13T16:12:19+03:00] Megger complete — Winding INTACT — insulation ≥ 2000 MΩ at 1 min and ≥ 2000 MΩ at 3 min (IEEE 43 min 5 MΩ). No short to frame.
+[2026-12-13T16:12:31+03:00] Heating report (noload) — dT1=-0.5 dT2=0.2 dT3=0.0 °C  peak slope=1.90 °C/min
+[2026-12-13T16:12:31+03:00] Uncoupled no-load loss — P_in 384 W, 256 W/kW, I²R 162 W, core+F&W 222 W; η / kWh not defined (uncoupled)
+[2026-12-13T16:12:33+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (no-load completed)
+[2026-12-13T16:12:34+03:00] I_NL/I_FL tripwire fired: ratio=0.85 (above 0.70) — see D-106.
+[2026-12-13T16:16:40+03:00] Heating report (operational) — dT1=6.8 dT2=1.0 dT3=-1.2 °C  peak slope=1.69 °C/min
+[2026-12-13T16:16:40+03:00] Uncoupled operational (uncoupled) loss — P_in 400 W, 266 W/kW, I²R 165 W, core+F&W 234 W; η / kWh not defined (uncoupled)
+[2026-12-13T16:16:54+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (operational stopped)
+[2026-12-13T16:16:55+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-12-13T16:16:57+03:00] MOTOR INCOMPLETE — PROVISIONAL — INCOMPLETE — expert_grade missing; cycling missing; installation missing; noload_sweep missing; coastdown missing
+[2026-12-13T16:16:58+03:00] equation_summary.md written
+[2026-12-13T16:17:05+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-12-13T16:17:05+03:00] Nameplate loaded from disk (resume path) — GAMAK 1.5 kW
+[2026-12-13T16:17:05+03:00] Inspection loaded from disk (resume path).
+[2026-12-13T16:17:06+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-13T16:20:16+03:00] Cycling CONSISTENT — max drift 0.8 %  (PF 4.8 %, inrush n/a — not measurable, D-143)
+[2026-12-13T16:20:17+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (cycling completed)
+[2026-12-13T16:21:12+03:00] Sub-D phase vibration from 2966 clean windows (119 glitched windows excluded, 96 % clean)
+[2026-12-13T16:21:31+03:00] Operator jumped back to HOT_INSTALLATION via checklist click
+[2026-12-13T16:22:45+03:00] Sub-D phase vibration from 2989 clean windows (119 glitched windows excluded, 96 % clean)
+[2026-12-13T16:26:50+03:00] Sub-D phase vibration NOT measured — MPU failed in 1645 window(s), 1437 good
+[2026-12-13T16:27:45+03:00] Installation Sub-D SENSITIVE — vib ratio not measured (MPU), sound ratio 1.74
+[2026-12-13T16:27:46+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (installation Sub-D completed)
+[2026-12-13T16:28:25+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-12-13T16:28:26+03:00] MOTOR INCOMPLETE — PROVISIONAL — INCOMPLETE — noload_sweep missing; coastdown missing
+[2026-12-13T16:28:27+03:00] equation_summary.md written
+[2026-12-18T20:24:15+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-18T20:24:15+03:00] Heating report (noload) — dT1=0.0 dT2=0.2 dT3=-0.5 °C  peak slope=1.90 °C/min
+[2026-12-18T20:24:15+03:00] Heating report (operational) — dT1=-1.2 dT2=1.0 dT3=6.8 °C  peak slope=1.69 °C/min
+[2026-12-18T20:24:16+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-18T20:24:18+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-18T20:24:18+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-18T20:24:18+03:00] D-250: probe swap applied to heating reports; installation sound ratio from phone AVG dB; derived files refreshed (previous copies: *.pre_d250.json)
+[2026-12-20T06:13:39+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:13:40+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:13:41+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-20T06:13:41+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json
+[2026-12-20T06:14:15+03:00] D-252: noload_sweep skip recorded from the operator's shop-day decision (variac on #4 only)
+[2026-12-20T06:14:26+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:14:27+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:14:27+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-20T06:14:27+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json
+[2026-12-22T22:55:29+03:00] Calibration in use: 004T-100A a=1.0127373617635347 b=0.0 N=9 — REFUSED: Calibration is 9 days old (limit 7). Recalibrate before further tests.
+[2026-12-22T22:55:30+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-22T22:55:31+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-22T22:55:32+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-22T22:55:32+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json

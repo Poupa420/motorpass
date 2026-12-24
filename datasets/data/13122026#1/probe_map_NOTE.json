@@ -1,0 +1,12 @@
+{
+ "written": "2026-12-13T08:31:21-05:00",
+ "source": "operator statement during the shop day (13 Dec 2026), relayed to Claude",
+ "probe_map_13dec": {
+  "T_fan  (CS7, app tile 'Housing 1')": "TERMINAL / cable-exit area",
+  "T_shaft (CS8, app tile 'Housing 2')": "shaft end cap (same as 24 Oct)",
+  "T_cable (CS9, app tile 'Housing 3')": "FAN exit"
+ },
+ "consequence": "T_fan and T_cable columns are SWAPPED in meaning versus 24 Oct. Any comparison must remap: 13 Dec T_cable <-> 24 Oct T_fan (fan exit), 13 Dec T_fan <-> 24 Oct T_cable (cable exit). T_shaft is directly comparable. NOT yet applied in software (owner: fix later).",
+ "applies_to": "every 13122026#N session tested after the probes were re-fitted (motor #1 onwards, per operator)",
+ "phone_spl": "Values typed into the phone-SPL dialog on 13 Dec are the MAXIMUM dB shown by a phone app (the dialog asks for the AVERAGE). Uncalibrated phone, street noise present. Background (motor OFF, minimum dB) to be added by the owner later; subtraction must be energetic, not arithmetic, and is valid only if the reading exceeds background by >= 3 dB. Indicative only, never a conclusion."
+}

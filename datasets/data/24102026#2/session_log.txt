@@ -1,0 +1,78 @@
+[2026-10-24T17:56:14+03:00] Session opened (resume=False, has_pump=False, bearings=both_old)
+[2026-10-24T18:01:34+03:00] Nameplate saved — UNKNOWN 1.5 kW
+[2026-10-24T18:05:26+03:00] Inspection saved (operator=AE).
+[2026-10-24T18:05:26+03:00] Calibration in use: 004T-100A a=1.0195241252780376 b=0.0 N=9
+[2026-10-24T18:06:40+03:00] Resistance captured (multimeter) — R_meas = 2.300 Ω
+[2026-10-24T18:07:50+03:00] Megger: R@1min = ≥ 2000 MΩ (over range)
+[2026-10-24T18:10:13+03:00] Megger complete — Winding INTACT — insulation ≥ 2000 MΩ at 1 min and ≥ 2000 MΩ at 3 min (IEEE 43 min 5 MΩ). No short to frame.
+[2026-10-24T18:10:33+03:00] Heating report (noload) — dT1=0.0 dT2=0.0 dT3=0.0 °C  peak slope=0.00 °C/min
+[2026-10-24T18:10:33+03:00] Uncoupled no-load loss — P_in 630 W, 420 W/kW, I²R 168 W, core+F&W 462 W; η / kWh not defined (uncoupled)
+[2026-10-24T18:10:37+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (no-load completed)
+[2026-10-24T18:12:41+03:00] I_NL/I_FL tripwire fired: ratio=0.85 (above 0.70) — see D-106.
+[2026-10-24T18:12:49+03:00] Operator jumped back to HOT_NOLOAD via checklist click
+[2026-10-24T18:12:54+03:00] No-load re-run: previous I_NL 8.454 A replaced (kept in i_nl_history; its rows stay in raw_noload.csv, t_s restarts at 0)
+[2026-10-24T18:13:02+03:00] Heating report (noload) — dT1=-0.5 dT2=-0.2 dT3=0.2 °C  peak slope=1.90 °C/min
+[2026-10-24T18:13:02+03:00] Uncoupled no-load loss — P_in 631 W, 421 W/kW, I²R 171 W, core+F&W 460 W; η / kWh not defined (uncoupled)
+[2026-10-24T18:13:04+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (no-load completed)
+[2026-10-24T18:13:05+03:00] I_NL/I_FL tripwire fired: ratio=0.84 (above 0.70) — see D-106.
+[2026-10-24T18:17:10+03:00] Heating report (operational) — dT1=-0.8 dT2=3.8 dT3=8.0 °C  peak slope=2.00 °C/min
+[2026-10-24T18:17:10+03:00] Uncoupled operational (uncoupled) loss — P_in 661 W, 440 W/kW, I²R 179 W, core+F&W 482 W; η / kWh not defined (uncoupled)
+[2026-10-24T18:17:39+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (operational stopped)
+[2026-10-24T18:17:39+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-10-24T18:17:39+03:00] MOTOR ABORTED — incomplete
+[2026-10-24T18:17:40+03:00] equation_summary.md written
+[2026-10-24T18:17:46+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-10-24T18:17:46+03:00] Nameplate loaded from disk (resume path) — UNKNOWN 1.5 kW
+[2026-10-24T18:17:46+03:00] Inspection loaded from disk (resume path).
+[2026-10-24T18:17:46+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-10-24T18:20:54+03:00] Cycling CONSISTENT — max drift 0.2 %  (PF 0.0 %, inrush n/a — not measurable, D-143)
+[2026-10-24T18:20:54+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (cycling completed)
+[2026-10-24T18:21:52+03:00] Operator jumped back to HOT_INSTALLATION via checklist click
+[2026-10-24T18:23:15+03:00] Operator jumped back to HOT_INSTALLATION via checklist click
+[2026-10-24T18:27:34+03:00] Sub-D phase vibration NOT measured — MPU failed in 138 window(s), 2831 good
+[2026-10-24T18:27:47+03:00] Installation Sub-D UNSTABLE — vib ratio not measured (MPU), sound ratio 4.73
+[2026-10-24T18:27:47+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (installation Sub-D completed)
+[2026-10-24T18:27:50+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-10-24T18:27:50+03:00] MOTOR ABORTED — incomplete
+[2026-10-24T18:27:50+03:00] equation_summary.md written
+[2026-10-24T18:27:56+03:00] Session opened (resume=True, has_pump=False, bearings=both_old)
+[2026-10-24T18:27:56+03:00] Nameplate loaded from disk (resume path) — UNKNOWN 1.5 kW
+[2026-10-24T18:27:56+03:00] Inspection loaded from disk (resume path).
+[2026-10-24T18:27:56+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-10-24T18:28:49+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (finalize)
+[2026-10-24T18:28:49+03:00] MOTOR ABORTED — incomplete
+[2026-10-24T18:28:50+03:00] equation_summary.md written
+[2026-10-30T16:21:26+03:00] D-184 backfill: Sub-D UNSTABLE — vib ratio 0.471, sound ratio 4.732 (recomputed from logged raw vibration)
+[2026-11-07T17:42:16+03:00] Calibration in use: 004T-100A a=1.0195241252780376 b=0.0 N=9 — REFUSED: Calibration is 14 days old (limit 7). Recalibrate before further tests.
+[2026-11-07T17:42:17+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T17:42:18+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T17:42:19+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-11-07T17:44:10+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T17:44:11+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T17:44:11+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-11-07T21:51:55+03:00] D-198: uncertainty recomputed (R_meas/R_nominal drawn same_reading); previous: *.pre_d198.json
+[2026-11-07T22:34:27+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T22:34:27+03:00] Uncoupled no-load loss — P_in 630 W, 420 W/kW, I²R 162 W, core+F&W 468 W; η / kWh not defined (uncoupled)
+[2026-11-07T22:34:27+03:00] Uncoupled operational (uncoupled) loss — P_in 661 W, 440 W/kW, I²R 173 W, core+F&W 488 W; η / kWh not defined (uncoupled)
+[2026-11-07T22:34:28+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T22:34:29+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-07T22:34:30+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-11-07T22:34:30+03:00] D-199/D-200: loss split re-derived with the cold-R reading temperature; TPQI v2 written (previous copies: *.pre_d199.json)
+[2026-11-14T21:34:00+03:00] Calibration in use: 004T-100A a=1.0195241252780376 b=0.0 N=9 — REFUSED: Calibration is 21 days old (limit 7). Recalibrate before further tests.
+[2026-11-14T21:34:01+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-14T21:34:02+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-11-14T21:34:03+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-20T06:13:32+03:00] Calibration in use: 004T-100A a=1.0127373617635347 b=0.0 N=9
+[2026-12-20T06:13:33+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:13:34+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:13:35+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-20T06:13:35+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json
+[2026-12-20T06:14:19+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:14:21+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-20T06:14:21+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-20T06:14:21+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json
+[2026-12-22T22:55:23+03:00] Calibration in use: 004T-100A a=1.0127373617635347 b=0.0 N=9 — REFUSED: Calibration is 9 days old (limit 7). Recalibrate before further tests.
+[2026-12-22T22:55:24+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-22T22:55:25+03:00] Auto-refreshed tpqi.json + summary.json + diagnostics.json (resume)
+[2026-12-22T22:55:26+03:00] D-197: tpqi/diagnostics/summary refreshed through the current code (previous copies: *.pre_d197.json)
+[2026-12-22T22:55:26+03:00] D-252: installation verdict re-derived (disagreeing channels → INCONCLUSIVE); diagnostics carry evidence labels; previous copies *.pre_d252.json

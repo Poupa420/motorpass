@@ -1,0 +1,26 @@
+{
+  "anchored": {
+    "condition": "anchored",
+    "vib_rms_mm_s": 4.764055295254278,
+    "mic_level_adc": 10232.929922807536,
+    "duration_s": 33.23780501799956,
+    "n_samples": 2989,
+    "housing_c_end": 32.0
+  },
+  "unanchored": {
+    "condition": "unanchored",
+    "vib_rms_mm_s": null,
+    "mic_level_adc": 16982.436524617424,
+    "duration_s": 33.262846731000536,
+    "n_samples": 1437,
+    "housing_c_end": 32.0
+  },
+  "vib_ratio": null,
+  "sound_ratio": 1.66,
+  "max_ratio": 1.66,
+  "verdict": "SENSITIVE",
+  "plain_note": "Vibration / sound noticeably worse when loose. Motor is sensitive to installation quality — flag for the customer to fit rigidly. Vibration was not measured in both phases (MPU failed or frozen) — verdict from sound only.",
+  "dated": "2026-12-18T20:24:15+03:00",
+  "basis": "sound only (INDICATIVE — the 1.3/2.5 bands were derived for vibration velocity, D-49/D-252)",
+  "sound_source": "phone AVG dB 80.2 bolted / 84.6 unbolted (D-250; the app entry was the MAX — kept in installation_test.pre_d250.json)"
+}

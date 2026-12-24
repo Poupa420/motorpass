@@ -1,0 +1,636 @@
+{
+ "note": "SIMULATION / hand calculation. Nothing built or tested. Bought devices have no published mass and are left out.",
+ "mass_B1": {
+  "total_with_density": {
+   "kg": 285.2,
+   "cg_mm": [
+    840,
+    358,
+    709
+   ]
+  },
+  "clamp": {
+   "kg": 9.0,
+   "cg_mm": [
+    990,
+    375,
+    843
+   ]
+  },
+  "door": {
+   "kg": 6.8,
+   "cg_mm": [
+    210,
+    98,
+    464
+   ]
+  },
+  "elec": {
+   "kg": 6.5,
+   "cg_mm": [
+    210,
+    353,
+    444
+   ]
+  },
+  "frame": {
+   "kg": 78.7,
+   "cg_mm": [
+    982,
+    376,
+    513
+   ]
+  },
+  "hood": {
+   "kg": 18.9,
+   "cg_mm": [
+    990,
+    387,
+    1076
+   ]
+  },
+  "ibase": {
+   "kg": 122.0,
+   "cg_mm": [
+    990,
+    375,
+    770
+   ]
+  },
+  "mounts": {
+   "kg": 2.5,
+   "cg_mm": [
+    990,
+    375,
+    726
+   ]
+  },
+  "tower": {
+   "kg": 40.8,
+   "cg_mm": [
+    210,
+    301,
+    788
+   ]
+  }
+ },
+ "mass_E1": {
+  "total_with_density": {
+   "kg": 323.1,
+   "cg_mm": [
+    957,
+    359,
+    691
+   ]
+  },
+  "clamp": {
+   "kg": 9.0,
+   "cg_mm": [
+    990,
+    375,
+    843
+   ]
+  },
+  "door": {
+   "kg": 6.8,
+   "cg_mm": [
+    210,
+    98,
+    464
+   ]
+  },
+  "elec": {
+   "kg": 6.5,
+   "cg_mm": [
+    210,
+    353,
+    444
+   ]
+  },
+  "frame": {
+   "kg": 78.9,
+   "cg_mm": [
+    983,
+    376,
+    514
+   ]
+  },
+  "hood": {
+   "kg": 18.9,
+   "cg_mm": [
+    990,
+    387,
+    1076
+   ]
+  },
+  "ibase": {
+   "kg": 122.0,
+   "cg_mm": [
+    990,
+    375,
+    770
+   ]
+  },
+  "mounts": {
+   "kg": 2.5,
+   "cg_mm": [
+    990,
+    375,
+    726
+   ]
+  },
+  "tower": {
+   "kg": 40.8,
+   "cg_mm": [
+    210,
+    301,
+    788
+   ]
+  },
+  "water": {
+   "kg": 37.6,
+   "cg_mm": [
+    1842,
+    362,
+    550
+   ]
+  }
+ },
+ "rigid_modes": {
+  "motor_8kg": {
+   "moving_kg": 139.0,
+   "cg_mm": [
+    990,
+    375,
+    785
+   ],
+   "inertia_kgm2": [
+    3.26,
+    9.67,
+    12.08
+   ],
+   "cases": {
+    "k75_x1.0": [
+     4.86,
+     4.99,
+     5.85,
+     7.39,
+     7.94,
+     9.87
+    ],
+    "k75_x1.5": [
+     5.95,
+     6.11,
+     7.17,
+     9.06,
+     9.72,
+     12.09
+    ],
+    "k80_x1.0": [
+     5.02,
+     5.15,
+     6.05,
+     7.64,
+     8.2,
+     10.19
+    ],
+    "k80_x1.5": [
+     6.14,
+     6.31,
+     7.41,
+     9.35,
+     10.04,
+     12.49
+    ],
+    "k85_x1.0": [
+     5.17,
+     5.31,
+     6.23,
+     7.87,
+     8.45,
+     10.51
+    ],
+    "k85_x1.5": [
+     6.33,
+     6.5,
+     7.63,
+     9.64,
+     10.35,
+     12.87
+    ]
+   },
+   "static_deflection_mm_k75_80_85": [
+    4.55,
+    4.26,
+    4.01
+   ]
+  },
+  "motor_45kg": {
+   "moving_kg": 176.0,
+   "cg_mm": [
+    990,
+    375,
+    819
+   ],
+   "inertia_kgm2": [
+    4.25,
+    10.82,
+    12.47
+   ],
+   "cases": {
+    "k75_x1.0": [
+     4.09,
+     4.3,
+     5.76,
+     6.57,
+     7.73,
+     9.13
+    ],
+    "k75_x1.5": [
+     5.01,
+     5.27,
+     7.06,
+     8.05,
+     9.47,
+     11.18
+    ],
+    "k80_x1.0": [
+     4.22,
+     4.44,
+     5.95,
+     6.79,
+     7.98,
+     9.43
+    ],
+    "k80_x1.5": [
+     5.17,
+     5.44,
+     7.29,
+     8.31,
+     9.78,
+     11.55
+    ],
+    "k85_x1.0": [
+     4.35,
+     4.58,
+     6.13,
+     7.0,
+     8.23,
+     9.72
+    ],
+    "k85_x1.5": [
+     5.33,
+     5.61,
+     7.51,
+     8.57,
+     10.08,
+     11.91
+    ]
+   },
+   "static_deflection_mm_k75_80_85": [
+    5.76,
+    5.4,
+    5.08
+   ]
+  },
+  "motor_60kg": {
+   "moving_kg": 191.0,
+   "cg_mm": [
+    990,
+    375,
+    829
+   ],
+   "inertia_kgm2": [
+    4.56,
+    11.2,
+    12.63
+   ],
+   "cases": {
+    "k75_x1.0": [
+     3.86,
+     4.09,
+     5.73,
+     6.31,
+     7.67,
+     8.96
+    ],
+    "k75_x1.5": [
+     4.73,
+     5.01,
+     7.01,
+     7.73,
+     9.39,
+     10.97
+    ],
+    "k80_x1.0": [
+     3.99,
+     4.23,
+     5.91,
+     6.51,
+     7.92,
+     9.25
+    ],
+    "k80_x1.5": [
+     4.88,
+     5.18,
+     7.24,
+     7.98,
+     9.7,
+     11.33
+    ],
+    "k85_x1.0": [
+     4.11,
+     4.36,
+     6.1,
+     6.72,
+     8.16,
+     9.54
+    ],
+    "k85_x1.5": [
+     5.04,
+     5.34,
+     7.47,
+     8.22,
+     9.99,
+     11.68
+    ]
+   },
+   "static_deflection_mm_k75_80_85": [
+    6.25,
+    5.86,
+    5.51
+   ]
+  }
+ },
+ "base_bending_Hz": {
+  "8x5x1": 385.6,
+  "16x10x2": 384.8,
+  "24x14x2": 384.8
+ },
+ "clamp_rail_deflection_mm": {
+  "motor_60kg": 0.0042,
+  "set_down_1200N": 0.0086
+ },
+ "frame_lumped_kg": {
+  "on_top_surround": 24.6,
+  "on_shelf": 12.1
+ },
+ "frame_modes_Hz_on_feet_studs": {
+  "2": [
+   63.09208,
+   64.15574,
+   82.85859,
+   171.4379,
+   213.6974,
+   214.0949
+  ],
+  "4": [
+   61.96615,
+   62.51521,
+   81.5149,
+   164.9208,
+   206.8338,
+   211.4629
+  ],
+  "8": [
+   61.47332,
+   61.90906,
+   80.93935,
+   162.9438,
+   204.6943,
+   210.4347
+  ]
+ },
+ "frame_modes_Hz_legs_pinned_no_studs": [
+  89.56601,
+  93.5647,
+  138.6033,
+  187.8568,
+  218.1848,
+  231.7867
+ ],
+ "static_load_cases_factor_1.5": {
+  "LC1_base_plus_60kg_motor": {
+   "4": {
+    "vm_MPa": 14.1,
+    "umax_mm": 0.019
+   },
+   "8": {
+    "vm_MPa": 22.6,
+    "umax_mm": 0.019
+   },
+   "16": {
+    "vm_MPa": 29.7,
+    "umax_mm": 0.019
+   }
+  },
+  "LC2_set_down_1200N_front_buffers": {
+   "4": {
+    "vm_MPa": 21.5,
+    "umax_mm": 0.025
+   },
+   "8": {
+    "vm_MPa": 34.4,
+    "umax_mm": 0.025
+   },
+   "16": {
+    "vm_MPa": 45.2,
+    "umax_mm": 0.025
+   }
+  },
+  "LC3_LC1_plus_lean_1500N_front_corner": {
+   "4": {
+    "vm_MPa": 48.6,
+    "umax_mm": 0.027
+   },
+   "8": {
+    "vm_MPa": 77.8,
+    "umax_mm": 0.028
+   },
+   "16": {
+    "vm_MPa": 102.1,
+    "umax_mm": 0.028
+   }
+  },
+  "LC4_LC1_plus_push_300N_front_top": {
+   "4": {
+    "vm_MPa": 18.5,
+    "umax_mm": 0.092
+   },
+   "8": {
+    "vm_MPa": 29.5,
+    "umax_mm": 0.093
+   },
+   "16": {
+    "vm_MPa": 39.0,
+    "umax_mm": 0.094
+   }
+  }
+ },
+ "tipping": {
+  "tower_alone_300N_at_1600": {
+   "kg": 54.1,
+   "cg_mm": [
+    210,
+    282,
+    706
+   ],
+   "force_N": 300.0,
+   "height_mm": 1600.0,
+   "safety_factor": {
+    "push_to_rear": 0.36,
+    "push_to_front": 0.19,
+    "push_to_right": 0.21,
+    "push_to_left": 0.21
+   },
+   "tipping_force_N": 57,
+   "safe_force_N_at_SF_1p5": 38
+  },
+  "station_tied_hood_closed_300N_at_1600": {
+   "kg": 285.2,
+   "cg_mm": [
+    840,
+    358,
+    709
+   ],
+   "force_N": 300.0,
+   "height_mm": 1600.0,
+   "safety_factor": {
+    "push_to_rear": 1.9,
+    "push_to_front": 1.71,
+    "push_to_right": 3.94,
+    "push_to_left": 4.78
+   },
+   "tipping_force_N": 513,
+   "safe_force_N_at_SF_1p5": 342
+  },
+  "station_tied_hood_open_300N_at_1600": {
+   "kg": 285.2,
+   "cg_mm": [
+    840,
+    387,
+    719
+   ],
+   "force_N": 300.0,
+   "height_mm": 1600.0,
+   "safety_factor": {
+    "push_to_rear": 1.74,
+    "push_to_front": 1.88,
+    "push_to_right": 3.94,
+    "push_to_left": 4.78
+   },
+   "tipping_force_N": 522,
+   "safe_force_N_at_SF_1p5": 348
+  },
+  "bench_without_tower_hood_open_300N_at_1250": {
+   "kg": 231.1,
+   "cg_mm": [
+    987,
+    412,
+    722
+   ],
+   "force_N": 300.0,
+   "height_mm": 1250,
+   "safety_factor": {
+    "push_to_rear": 1.65,
+    "push_to_front": 2.1,
+    "push_to_right": 3.19,
+    "push_to_left": 3.16
+   },
+   "tipping_force_N": 495,
+   "safe_force_N_at_SF_1p5": 330
+  },
+  "frame_hood_only_base_removed_hood_open_300N_at_1250": {
+   "kg": 97.7,
+   "cg_mm": [
+    983,
+    463,
+    651
+   ],
+   "force_N": 300.0,
+   "height_mm": 1250,
+   "safety_factor": {
+    "push_to_rear": 0.57,
+    "push_to_front": 1.02,
+    "push_to_right": 1.36,
+    "push_to_left": 1.32
+   },
+   "tipping_force_N": 170,
+   "safe_force_N_at_SF_1p5": 113
+  },
+  "frame_hood_only_base_removed_hood_closed_300N_at_1250": {
+   "kg": 97.7,
+   "cg_mm": [
+    983,
+    378,
+    622
+   ],
+   "force_N": 300.0,
+   "height_mm": 1250,
+   "safety_factor": {
+    "push_to_rear": 0.78,
+    "push_to_front": 0.8,
+    "push_to_right": 1.36,
+    "push_to_left": 1.32
+   },
+   "tipping_force_N": 234,
+   "safe_force_N_at_SF_1p5": 156
+  },
+  "tied_station_base_removed_hood_open_300N_at_1600": {
+   "kg": 154.2,
+   "cg_mm": [
+    712,
+    398,
+    672
+   ],
+   "force_N": 300.0,
+   "height_mm": 1600.0,
+   "safety_factor": {
+    "push_to_rear": 0.91,
+    "push_to_front": 1.05,
+    "push_to_right": 2.53,
+    "push_to_left": 2.18
+   },
+   "tipping_force_N": 273,
+   "safe_force_N_at_SF_1p5": 182
+  },
+  "station_self_stability_hood_open_cg": {
+   "kg": 231.1,
+   "cg_mm": [
+    987,
+    412,
+    722
+   ]
+  }
+ },
+ "tower_tie": {
+  "limit_MPa": 141,
+  "note": "cantilever bound, both load directions; tower sheet 1.5 mm and leg wall pull-out not analysed",
+  "cases": {
+   "one_tie_takes_all_no_self_weight": {
+    "top_tie_force_N_factored": 1125,
+    "bolt_stress_MPa": 19.4,
+    "bracket_bending_MPa": {
+     "t6": 188,
+     "t8": 105
+    }
+   },
+   "two_ties_no_self_weight": {
+    "top_tie_force_N_factored": 922,
+    "bolt_stress_MPa": 15.9,
+    "bracket_bending_MPa": {
+     "t6": 154,
+     "t8": 86
+    }
+   },
+   "two_ties_with_tower_self_weight": {
+    "top_tie_force_N_factored": 747,
+    "bolt_stress_MPa": 12.9,
+    "bracket_bending_MPa": {
+     "t6": 125,
+     "t8": 70
+    }
+   }
+  }
+ }
+}

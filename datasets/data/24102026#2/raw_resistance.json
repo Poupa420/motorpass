@@ -1,0 +1,10 @@
+{
+  "R_meas_ohm": 2.3,
+  "source": "multimeter",
+  "temps_at_entry_c": {
+    "T_fan": 29.75,
+    "T_shaft": 28.0,
+    "T_cable": 28.25,
+    "TAMB": null
+  }
+}

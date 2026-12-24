@@ -1,0 +1,345 @@
+{
+  "motor_id": "24102026#1",
+  "completed_at": "2026-10-24T17:30:21+03:00",
+  "has_pump": false,
+  "pzem_source": "usb",
+  "bearings_condition": "both_old",
+  "calibration": {
+    "dated": "2026-10-24T14:54:28+03:00",
+    "n_loops": 9,
+    "a": 1.0195241252780376,
+    "b": 0.0
+  },
+  "tpqi": {
+    "s_ra": 100.0,
+    "s_ic": 0.0,
+    "s_pf": 100.0,
+    "tpqi": 70.0,
+    "band": "MED",
+    "veto_triggered": false,
+    "inputs": {
+      "R_meas_ohm": 2.2,
+      "R_nominal_ohm": 2.2,
+      "R_ratio": 1.0,
+      "I_NL_A": 8.930351654685424,
+      "I_FL_A": 10.0,
+      "I_ratio": 0.893,
+      "PF_steady_state": 0.2,
+      "R_nominal_independent": false,
+      "S_Ra_note": "R_nominal is the same reading as R_meas — S_Ra = 100 by construction, not a comparison against an independent reference"
+    },
+    "advisories": [
+      {
+        "level": "red",
+        "sub_score": "S_Ic",
+        "value": 0.0,
+        "threshold": 20.0,
+        "failure_modes": "iron/core losses, air-gap non-uniformity, stuck centrifugal switch (start cap remains connected), run capacitor failure or drift",
+        "recommended_check": "measure run-cap µF with LCR meter (spec ±10 % of nameplate); visual air-gap check with feeler gauge; listen for centrifugal switch click on de-energisation",
+        "citation": "Fitzgerald ch 6 §6.3; Veinott 'Fractional & Subfractional HP Motors' ch 11-12"
+      }
+    ],
+    "uncertainty": {
+      "monte_carlo": {
+        "n_samples": 20000,
+        "seed": 42,
+        "tpqi_mean": 49.11,
+        "tpqi_ci95_low": 30.0,
+        "tpqi_ci95_high": 70.0,
+        "u_tpqi_1sigma": 16.9,
+        "band_confidence": "MED (95% CI spans LOW–MED; band assignment not defensible)"
+      },
+      "gum": {
+        "u_tpqi": 0.0
+      },
+      "disagreement_flag": true
+    }
+  },
+  "cold_start_pf_capture": {
+    "pf_value": 0.2,
+    "capture_time_s_post_current_onset": 5.0,
+    "pf_register_age_ms": null,
+    "onset_delay_s_ssr_to_current": null,
+    "target_s_post_onset": 5.0,
+    "note": "Capture anchored to the first current the PZEM reports, not the SSR command, per D-31. onset_delay_s is M1 → first reported current; D-179 rig measurement: it is dominated by the PZEM's own update (≈1.2 s refresh; relay → reading ≈2.2 s), not by SSR/motor physics, so the true time after energising is ≈ capture time + onset_delay_s."
+  },
+  "no_load_rpm_from_tachometer": null,
+  "i_nl_replaced_history": [],
+  "mechanical_observations": {
+    "hand_spin": "slight_drag",
+    "bearing_sound": "faint_rustle",
+    "switch_caps_freshly_serviced": "unknown",
+    "radial_play": "no",
+    "axial_play": "no"
+  },
+  "diagnostics": {
+    "engine_version": "1.0",
+    "dated": "2026-11-07T17:44:07+03:00",
+    "ranked": [
+      {
+        "fault_id": "stuck_centrifugal_switch",
+        "display_name": "Stuck centrifugal switch (start cap remains connected)",
+        "subsystem": "electrical",
+        "confidence": 45.0,
+        "matched_symptoms": [
+          "i_nl_over_i_fl=0.893 ↑ (Very elevated I_NL: start-cap reactive current adds ~ V·ωC on top of no-load magnetising)"
+        ],
+        "exclusions_applied": [],
+        "plain_reasoning": "Stuck centrifugal switch (start cap remains connected) — 45%. Matched: i_nl_over_i_fl=0.893 ↑ (Very elevated I_NL: start-cap reactive current adds ~ V·ωC on top of no-load magnetising). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+        "citations": [
+          "Veinott, Fractional & Subfractional HP Motors ch 12 — centrifugal switch: if stuck closed, start capacitor remains connected → very high no-load current."
+        ]
+      }
+    ],
+    "primitives": {
+      "r_ratio": 1.0,
+      "r_ratio_dev_pct": 0.0,
+      "i_nl_over_i_fl": 0.893,
+      "pf_steady_state": 0.2,
+      "v_mains_mean": 229.25,
+      "rpm_noload": null,
+      "dT_t_fan_c": -4.75,
+      "dT_t_shaft_c": -2.0,
+      "dT_t_cable_c": 7.5,
+      "t_fan_localisation_c": -7.5,
+      "t_shaft_localisation_c": -3.38,
+      "t_cable_localisation_c": 10.88,
+      "heating_slope_max_c_per_min": 1.874,
+      "is_noload_only": false,
+      "vib_ratio": 0.993,
+      "sound_ratio": 0.891,
+      "vib_broadband_rms_g": null,
+      "vib_crest_factor": null,
+      "vib_kurtosis": null,
+      "vib_band_rms_low_g": null,
+      "vib_band_rms_mid_g": null,
+      "vib_velocity_rms_mms": null,
+      "burst_dominant_verdict": null,
+      "cycling_drift_max_pct": 0.54,
+      "cycling_inrush_drift_pct": null,
+      "pi_band": "INTACT",
+      "cap_delta_run_pct": -5.75,
+      "hand_spin": "slight_drag",
+      "bearing_sound": "faint_rustle",
+      "switch_caps_freshly_serviced": "unknown",
+      "radial_play": "no",
+      "axial_play": "no",
+      "has_pump": false,
+      "has_centrifugal_switch": true,
+      "provenance": {
+        "r_ratio": "ctx.tpqi.inputs.R_ratio",
+        "i_nl_over_i_fl": "ctx.tpqi.inputs.I_ratio",
+        "pf_steady_state": "ctx.tpqi.inputs.PF_steady_state",
+        "dT_t_fan_c": "heating_operational.json.dT_t_fan_c (fan zone)",
+        "dT_t_shaft_c": "heating_operational.json.dT_t_shaft_c (shaft/bearing zone)",
+        "dT_t_cable_c": "heating_operational.json.dT_t_cable_c (junction zone)",
+        "t_fan_localisation_c": "dT_t1 − mean(dT_t2, dT_t3)",
+        "t_shaft_localisation_c": "dT_t2 − mean(dT_t1, dT_t3)",
+        "t_cable_localisation_c": "dT_t3 − mean(dT_t1, dT_t2)",
+        "is_noload_only": "heating_operational.json",
+        "heating_slope_max_c_per_min": "heating_operational.json (max slope over T_fan/T_shaft/T_cable)",
+        "vib_ratio": "ctx.installation_result.vib_ratio",
+        "sound_ratio": "ctx.installation_result.sound_ratio",
+        "cycling_drift_max_pct": "ctx.cycling_result.max_drift_pct",
+        "cycling_inrush_drift_pct": "ctx.cycling_result.inrush_drift_pct",
+        "pi_band": "ctx.pi_result.band",
+        "cap_delta_run_pct": "nameplate.run_cap_uf(_measured) — the RUN capacitor (inspection topology = 'cap_start_cap_run')",
+        "hand_spin": "ctx.hand_spin (operator input, D-37)",
+        "bearing_sound": "ctx.bearing_sound (operator input, D-37)",
+        "switch_caps_freshly_serviced": "ctx.switch_caps_freshly_serviced (operator input, D-38)",
+        "radial_play": "ctx.radial_play (operator input, D-39)",
+        "axial_play": "ctx.axial_play (operator input, D-39)",
+        "has_pump": "ctx.has_pump (motor-id screen operator input)",
+        "has_centrifugal_switch": "inspection.json topology = 'cap_start_cap_run'",
+        "v_mains_mean": "raw_operational.csv (mean V, V>50 samples)"
+      }
+    },
+    "tpqi_snapshot": {
+      "s_ra": 100.0,
+      "s_ic": 0.0,
+      "s_pf": 100.0,
+      "tpqi": 70.0,
+      "band": "MED",
+      "veto_triggered": false,
+      "inputs": {
+        "R_meas_ohm": 2.2,
+        "R_nominal_ohm": 2.2,
+        "R_ratio": 1.0,
+        "I_NL_A": 8.930351654685424,
+        "I_FL_A": 10.0,
+        "I_ratio": 0.893,
+        "PF_steady_state": 0.2,
+        "R_nominal_independent": false,
+        "S_Ra_note": "R_nominal is the same reading as R_meas — S_Ra = 100 by construction, not a comparison against an independent reference"
+      },
+      "advisories": [
+        {
+          "level": "red",
+          "sub_score": "S_Ic",
+          "value": 0.0,
+          "threshold": 20.0,
+          "failure_modes": "iron/core losses, air-gap non-uniformity, stuck centrifugal switch (start cap remains connected), run capacitor failure or drift",
+          "recommended_check": "measure run-cap µF with LCR meter (spec ±10 % of nameplate); visual air-gap check with feeler gauge; listen for centrifugal switch click on de-energisation",
+          "citation": "Fitzgerald ch 6 §6.3; Veinott 'Fractional & Subfractional HP Motors' ch 11-12"
+        }
+      ]
+    },
+    "plain_text": "Ranked diagnostic hypotheses (ordinal only):\n\nstuck_centrifugal_switch – 45% – Stuck centrifugal switch (start cap remains connected) — 45%. Matched: i_nl_over_i_fl=0.893 ↑ (Very elevated I_NL: start-cap reactive current adds ~ V·ωC on top of no-load magnetising). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+    "note": "Confidence numbers are ORDINAL RANKING AID, not calibrated probabilities. Every rule cites its source inline in app/diagnostics.py or is marked UNSOURCED. See DEVIATIONS_LOG D-37."
+  },
+  "diagnostics_plain_text": "Ranked diagnostic hypotheses (ordinal only):\n\nstuck_centrifugal_switch – 45% – Stuck centrifugal switch (start cap remains connected) — 45%. Matched: i_nl_over_i_fl=0.893 ↑ (Very elevated I_NL: start-cap reactive current adds ~ V·ωC on top of no-load magnetising). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+  "pi_test": {
+    "r_1min_mohm": 2000.0,
+    "r_10min_mohm": null,
+    "pi": null,
+    "band": "INTACT",
+    "test_voltage_v": 1000,
+    "verdict": "Winding INTACT — insulation ≥ 2000 MΩ at 1 min and ≥ 2000 MΩ at 3 min (IEEE 43 min 5 MΩ). No short to frame.",
+    "dated": "2026-10-24T17:01:18+03:00",
+    "ieee43_in_scope": true,
+    "scope_note": "",
+    "interpretability_note": "",
+    "r_3min_mohm": 2000.0,
+    "r_1min_over_range": true,
+    "r_3min_over_range": true,
+    "method": "ir_1min_3min"
+  },
+  "sub_b_efficiency": null,
+  "cycling_test": {
+    "cycles": [
+      {
+        "cycle_num": 1,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.2,
+        "steady_i_a": 8.916,
+        "steady_pf": 0.209,
+        "on_duration_s": 30.5,
+        "housing_c_start": 43.0,
+        "housing_c_end": 43.5
+      },
+      {
+        "cycle_num": 2,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.2,
+        "steady_i_a": 8.868,
+        "steady_pf": 0.21,
+        "on_duration_s": 30.0,
+        "housing_c_start": 43.8,
+        "housing_c_end": 44.0
+      },
+      {
+        "cycle_num": 3,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.21,
+        "steady_i_a": 8.914,
+        "steady_pf": 0.21,
+        "on_duration_s": 30.0,
+        "housing_c_start": 44.2,
+        "housing_c_end": 44.2
+      }
+    ],
+    "starting_pf_drift_pct": 4.92,
+    "inrush_drift_pct": null,
+    "steady_i_drift_pct": 0.54,
+    "max_drift_pct": 0.54,
+    "verdict": "CONSISTENT",
+    "plain_note": "Starting fingerprint is stable across cycles — starting circuit is healthy. (Starting-PF spread 4.9 % is one 0.01 PZEM resolution step — not counted as drift.)",
+    "dated": "2026-10-24T17:25:05+03:00",
+    "starting_pf_within_resolution": true
+  },
+  "installation_test": {
+    "anchored": {
+      "condition": "anchored",
+      "vib_rms_mm_s": 5.7095765062457975,
+      "mic_level_adc": 8317.637711026717,
+      "duration_s": 33.07342462299857,
+      "n_samples": 2969,
+      "housing_c_end": 44.0
+    },
+    "unanchored": {
+      "condition": "unanchored",
+      "vib_rms_mm_s": 5.668496856535656,
+      "mic_level_adc": 7413.102413009177,
+      "duration_s": 33.37464952500159,
+      "n_samples": 3001,
+      "housing_c_end": 43.5
+    },
+    "vib_ratio": 0.993,
+    "sound_ratio": 0.891,
+    "max_ratio": 0.993,
+    "verdict": "STABLE",
+    "plain_note": "Motor is well-behaved even in a bad install — vibration and sound stay similar with the bolts loose.",
+    "dated": "2026-10-24T17:29:28+03:00"
+  },
+  "time_source": {
+    "probed_at": "2026-10-24T17:14:01+03:00",
+    "synced": true,
+    "drift_ms": null,
+    "last_sync": null,
+    "source": "NTP=active",
+    "raw": "               Local time: Sat 2026-10-24 10:14:01 EDT\n           Universal time: Sat 2026-10-24 14:14:01 UTC\n                 RTC time: Sat 2026-10-24 14:14:01\n                Time zone: America/New_York (EDT, -0400)\nSystem clock synchronized: yes\n              NTP service: active\n          RTC in local TZ: no\n"
+  },
+  "methodology": {
+    "sprint_number": 8,
+    "sprint_start": "2026-10-12",
+    "sprint_end": "2026-10-25",
+    "sprint_length_days": 14,
+    "kanban_state": "VERIFIED",
+    "kanban_wip_limit": 2,
+    "lean_waste_taxonomy": "DOWNTIME (8 wastes, Womack/Jones)",
+    "computed_at": "2026-10-24T17:30:21+03:00"
+  },
+  "skipped_pi": false,
+  "skipped_sub_b": false,
+  "skipped_cycling": false,
+  "skipped_installation": false,
+  "completion_tag": "incomplete",
+  "protocol": {
+    "nameplate": {
+      "label": "Nameplate",
+      "state": "done"
+    },
+    "inspection": {
+      "label": "Pre-test inspection",
+      "state": "done"
+    },
+    "expert_grade": {
+      "label": "Expert blind grade",
+      "state": "done"
+    },
+    "resistance": {
+      "label": "Cold winding resistance",
+      "state": "done"
+    },
+    "coldstart_pf": {
+      "label": "Cold-start PF",
+      "state": "done"
+    },
+    "megger": {
+      "label": "Megger 1 + 3 min",
+      "state": "done"
+    },
+    "noload": {
+      "label": "No-load run",
+      "state": "done"
+    },
+    "tacho": {
+      "label": "Tachometer RPM (no-load)",
+      "state": "missing"
+    },
+    "operational": {
+      "label": "Operational run",
+      "state": "done"
+    },
+    "cycling": {
+      "label": "Cycling 3×",
+      "state": "done"
+    },
+    "installation": {
+      "label": "Sub-D bolted / finger-tight",
+      "state": "done"
+    }
+  },
+  "band_status": "PROVISIONAL — INCOMPLETE — tacho missing",
+  "recomputed_at": "2026-11-07T17:44:08+03:00"
+}

@@ -1,0 +1,130 @@
+{
+  "history": [
+    {
+      "calibration": {
+        "n_loops": 9,
+        "a": 1.0127373617635347,
+        "b": 0.0,
+        "dated": "2026-12-13T15:57:44+03:00",
+        "clamp_readings": [
+          {
+            "kktc_time": "2026-12-13T15:55:33.470+03:00",
+            "millis": 116840,
+            "pzem_a": 62.575,
+            "i_age_ms": 48,
+            "V": 219.3,
+            "P": 2841.1,
+            "PF": 0.21,
+            "clamp_a": 7.01,
+            "load_note": "",
+            "n_loops": 9
+          },
+          {
+            "kktc_time": "2026-12-13T15:56:21.831+03:00",
+            "millis": 165199,
+            "pzem_a": 61.733,
+            "i_age_ms": 8,
+            "V": 219.4,
+            "P": 2812.1,
+            "PF": 0.21,
+            "clamp_a": 6.95,
+            "load_note": "",
+            "n_loops": 9
+          },
+          {
+            "kktc_time": "2026-12-13T15:56:58.090+03:00",
+            "millis": 201453,
+            "pzem_a": 62.527,
+            "i_age_ms": 63,
+            "V": 219.3,
+            "P": 2863.9,
+            "PF": 0.21,
+            "clamp_a": 7.1,
+            "load_note": "",
+            "n_loops": 9
+          },
+          {
+            "kktc_time": "2026-12-13T15:57:41.791+03:00",
+            "millis": 245164,
+            "pzem_a": 81.117,
+            "i_age_ms": 175,
+            "V": 230.6,
+            "P": 3825.0,
+            "PF": 0.2,
+            "clamp_a": 9.1,
+            "load_note": "",
+            "n_loops": 9
+          }
+        ],
+        "unit_label": "004T-100A",
+        "pzem_a_is_raw": true,
+        "clamp_position": "single_conductor"
+      },
+      "refused": null,
+      "applied_from": "2026-12-13T17:05:39+03:00"
+    },
+    {
+      "calibration": {
+        "n_loops": 9,
+        "a": 1.0127373617635347,
+        "b": 0.0,
+        "dated": "2026-12-13T15:57:44+03:00",
+        "clamp_readings": [
+          {
+            "kktc_time": "2026-12-13T15:55:33.470+03:00",
+            "millis": 116840,
+            "pzem_a": 62.575,
+            "i_age_ms": 48,
+            "V": 219.3,
+            "P": 2841.1,
+            "PF": 0.21,
+            "clamp_a": 7.01,
+            "load_note": "",
+            "n_loops": 9
+          },
+          {
+            "kktc_time": "2026-12-13T15:56:21.831+03:00",
+            "millis": 165199,
+            "pzem_a": 61.733,
+            "i_age_ms": 8,
+            "V": 219.4,
+            "P": 2812.1,
+            "PF": 0.21,
+            "clamp_a": 6.95,
+            "load_note": "",
+            "n_loops": 9
+          },
+          {
+            "kktc_time": "2026-12-13T15:56:58.090+03:00",
+            "millis": 201453,
+            "pzem_a": 62.527,
+            "i_age_ms": 63,
+            "V": 219.3,
+            "P": 2863.9,
+            "PF": 0.21,
+            "clamp_a": 7.1,
+            "load_note": "",
+            "n_loops": 9
+          },
+          {
+            "kktc_time": "2026-12-13T15:57:41.791+03:00",
+            "millis": 245164,
+            "pzem_a": 81.117,
+            "i_age_ms": 175,
+            "V": 230.6,
+            "P": 3825.0,
+            "PF": 0.2,
+            "clamp_a": 9.1,
+            "load_note": "",
+            "n_loops": 9
+          }
+        ],
+        "unit_label": "004T-100A",
+        "pzem_a_is_raw": true,
+        "clamp_position": "single_conductor"
+      },
+      "refused": "Calibration is 9 days old (limit 7). Recalibrate before further tests.",
+      "applied_from": "2026-12-22T22:55:32+03:00"
+    }
+  ]
+}

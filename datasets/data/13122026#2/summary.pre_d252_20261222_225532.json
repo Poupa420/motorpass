@@ -1,0 +1,437 @@
+{
+  "motor_id": "13122026#2",
+  "completed_at": "2026-12-13T17:30:45+03:00",
+  "has_pump": false,
+  "pzem_source": "usb",
+  "bearings_condition": "both_old",
+  "calibration": {
+    "dated": "2026-12-13T15:57:44+03:00",
+    "n_loops": 9,
+    "a": 1.0127373617635347,
+    "b": 0.0
+  },
+  "tpqi": {
+    "s_ra": 100.0,
+    "s_ic": 0.0,
+    "s_pf": 40.0,
+    "tpqi": 52.0,
+    "band": "MED",
+    "veto_triggered": false,
+    "inputs": {
+      "R_meas_ohm": 2.1,
+      "R_nominal_ohm": 2.05,
+      "R_ratio": 1.024,
+      "I_NL_A": 8.715055103469332,
+      "I_FL_A": 10.0,
+      "I_ratio": 0.872,
+      "PF_steady_state": 0.33,
+      "R_nominal_independent": true,
+      "R_nominal_source": "operator / nameplate"
+    },
+    "advisories": [
+      {
+        "level": "red",
+        "sub_score": "S_Ic",
+        "value": 0.0,
+        "threshold": 20.0,
+        "failure_modes": "iron/core losses, air-gap non-uniformity, stuck centrifugal switch (start cap remains connected), run capacitor failure or drift",
+        "recommended_check": "measure run-cap µF with LCR meter (spec ±10 % of nameplate); visual air-gap check with feeler gauge; listen for centrifugal switch click on de-energisation",
+        "citation": "Fitzgerald ch 6 §6.3; Veinott 'Fractional & Subfractional HP Motors' ch 11-12"
+      }
+    ],
+    "uncertainty": {
+      "monte_carlo": {
+        "n_samples": 20000,
+        "seed": 42,
+        "tpqi_mean": 31.16,
+        "tpqi_ci95_low": 6.2,
+        "tpqi_ci95_high": 57.4,
+        "u_tpqi_1sigma": 17.37,
+        "band_confidence": "MED (95% CI spans LOW–MED; band assignment not defensible)"
+      },
+      "gum": {
+        "u_tpqi": 4.0
+      },
+      "disagreement_flag": true,
+      "r_correlation": "independent"
+    }
+  },
+  "tpqi_v1_status": "LEGACY — not validated; superseded by tpqi_v2 (D-199)",
+  "tpqi_v2": {
+    "verdict": "NOT ASSESSABLE",
+    "reasons": [
+      "No-load speed gate (AR100-2025 §4.5.1) not applied — no speed sensor on this bench (R12).",
+      "No motor-specific reference (pre-rewind test of this unit, a new unit of the same model, or OEM loss data). AR100-2025 §3.2 judges a rewind against the ORIGINAL winding; generic per-kW tables vary ≥ 30 % between makers and cannot resolve a rewind defect (R8)."
+    ],
+    "gates": {
+      "insulation": {
+        "state": "PASS",
+        "ir_1min_mohm": 2000.0,
+        "min_mohm": 5.0,
+        "why": "IR1min 2000 MΩ ≥ 5 MΩ (AR100-2025 Table 4-2, ref IEEE 43 Table 3)"
+      }
+    },
+    "measured": {
+      "p_cfw_w": 481.2,
+      "u_p_cfw_w": 6.0,
+      "v_noload_v": 223.9,
+      "r_cold_ohm": 2.1,
+      "r_cold_temp_c": 17.75,
+      "r20_ohm": 2.1187,
+      "u_r20_ohm": 0.061,
+      "specific_cfw_w_per_kw": 437.5
+    },
+    "comparison": null,
+    "tau": 0.15,
+    "method": "D-199 rewind equivalence (AR100-2025 §3.2; EASA/AEMT 2003)"
+  },
+  "cold_start_pf_capture": {
+    "pf_value": 0.33,
+    "capture_time_s_post_current_onset": 5.0,
+    "pf_register_age_ms": null,
+    "onset_delay_s_ssr_to_current": null,
+    "target_s_post_onset": 5.0,
+    "note": "Capture anchored to the first current the PZEM reports, not the SSR command, per D-31. onset_delay_s is M1 → first reported current; D-179 rig measurement: it is dominated by the PZEM's own update (≈1.2 s refresh; relay → reading ≈2.2 s), not by SSR/motor physics, so the true time after energising is ≈ capture time + onset_delay_s."
+  },
+  "no_load_rpm_from_tachometer": null,
+  "i_nl_replaced_history": [],
+  "mechanical_observations": {
+    "hand_spin": "grinding",
+    "bearing_sound": "quiet",
+    "switch_caps_freshly_serviced": "unknown",
+    "radial_play": "no",
+    "axial_play": "no"
+  },
+  "diagnostics": {
+    "engine_version": "1.0",
+    "dated": "2026-12-20T06:14:29+03:00",
+    "ranked": [
+      {
+        "fault_id": "worn_bearings",
+        "display_name": "Worn bearings (DE or NDE)",
+        "subsystem": "mechanical",
+        "confidence": 60.0,
+        "matched_symptoms": [
+          "sound_ratio=3.162 ↑ (Sub-D sound ratio elevated (unanchored/anchored))",
+          "hand_spin = grinding (Operator hand-spin: grinding)",
+          "i_nl_over_i_fl=0.872 ↑ (Slight I_NL elevation from mechanical drag)"
+        ],
+        "exclusions_applied": [
+          "Operator explicitly reported bearing_sound=quiet",
+          "Operator checked rotor radially — no play. Bearings are holding the shaft centred"
+        ],
+        "plain_reasoning": "Worn bearings (DE or NDE) — 60%. Matched: sound_ratio=3.162 ↑ (Sub-D sound ratio elevated (unanchored/anchored)); hand_spin = grinding (Operator hand-spin: grinding); i_nl_over_i_fl=0.872 ↑ (Slight I_NL elevation from mechanical drag). Exclusions applied: Operator explicitly reported bearing_sound=quiet; Operator checked rotor radially — no play. Bearings are holding the shaft centred. NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+        "citations": [
+          "ISO 10816-1:1995 §5 vibration bands for Class I small machines; elevated ratio when moved from rigid to compliant mount = bearing wear / imbalance signature.",
+          "EASA 'Bearing Failure Analysis' technical reference — worn bearings produce elevated vibration and audible rumble/grind; hand-spin roughness is a direct operator check."
+        ],
+        "evidence": "CONTRADICTED — 2 operator check(s) argue against it; screening flag only"
+      },
+      {
+        "fault_id": "air_gap_eccentricity",
+        "display_name": "Air-gap eccentricity (static or dynamic)",
+        "subsystem": "mechanical",
+        "confidence": 55.0,
+        "matched_symptoms": [
+          "sound_ratio=3.162 ↑ (Sound ratio elevated: rotor may lightly rub stator)",
+          "i_nl_over_i_fl=0.872 ↑ (Elevated magnetising current from uneven air gap)"
+        ],
+        "exclusions_applied": [
+          "Operator confirmed no radial play — rotor is centred in the bore"
+        ],
+        "plain_reasoning": "Air-gap eccentricity (static or dynamic) — 55%. Matched: sound_ratio=3.162 ↑ (Sound ratio elevated: rotor may lightly rub stator); i_nl_over_i_fl=0.872 ↑ (Elevated magnetising current from uneven air gap). Exclusions applied: Operator confirmed no radial play — rotor is centred in the bore. NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+        "citations": [
+          "ISO 10816-1:1995 §5 vibration bands for Class I small machines; elevated ratio when moved from rigid to compliant mount = bearing wear / imbalance signature.",
+          "Fitzgerald, Electric Machinery 7th ed ch 6 — inter-turn shorts reduce effective winding impedance → elevated magnetising current at no-load; localised I²R heating at the coil-end near the shorted turns."
+        ],
+        "evidence": "CONTRADICTED — 1 operator check(s) argue against it; screening flag only"
+      },
+      {
+        "fault_id": "stuck_centrifugal_switch",
+        "display_name": "Stuck centrifugal switch (start cap remains connected)",
+        "subsystem": "electrical",
+        "confidence": 45.0,
+        "matched_symptoms": [
+          "i_nl_over_i_fl=0.872 ↑ (Very elevated I_NL: start-cap reactive current adds ~ V·ωC on top of no-load magnetising)"
+        ],
+        "exclusions_applied": [],
+        "plain_reasoning": "Stuck centrifugal switch (start cap remains connected) — 45%. Matched: i_nl_over_i_fl=0.872 ↑ (Very elevated I_NL: start-cap reactive current adds ~ V·ωC on top of no-load magnetising). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+        "citations": [
+          "Veinott, Fractional & Subfractional HP Motors ch 12 — centrifugal switch: if stuck closed, start capacitor remains connected → very high no-load current."
+        ],
+        "evidence": "SINGLE-SIGNAL — rests on one symptom; screening flag only"
+      },
+      {
+        "fault_id": "rotor_imbalance",
+        "display_name": "Rotor imbalance",
+        "subsystem": "mechanical",
+        "confidence": 30.0,
+        "matched_symptoms": [
+          "sound_ratio=3.162 ↑ (Elevated sound at running frequency)"
+        ],
+        "exclusions_applied": [],
+        "plain_reasoning": "Rotor imbalance — 30%. Matched: sound_ratio=3.162 ↑ (Elevated sound at running frequency). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+        "citations": [
+          "ISO 21940-11 §5 — rotor balance quality grades. Imbalance primarily elevates vibration; sound elevated at rotating frequency."
+        ],
+        "evidence": "SINGLE-SIGNAL — rests on one symptom; screening flag only"
+      }
+    ],
+    "primitives": {
+      "r_ratio": 1.024,
+      "r_ratio_dev_pct": 2.4,
+      "i_nl_over_i_fl": 0.872,
+      "pf_steady_state": 0.33,
+      "v_mains_mean": 221.94,
+      "rpm_noload": null,
+      "dT_t_fan_c": 0.0,
+      "dT_t_shaft_c": 3.25,
+      "dT_t_cable_c": 8.75,
+      "t_fan_localisation_c": -6.0,
+      "t_shaft_localisation_c": -1.12,
+      "t_cable_localisation_c": 7.12,
+      "heating_slope_max_c_per_min": 2.189,
+      "is_noload_only": false,
+      "vib_ratio": 0.899,
+      "sound_ratio": 3.162,
+      "vib_broadband_rms_g": null,
+      "vib_crest_factor": null,
+      "vib_kurtosis": null,
+      "vib_band_rms_low_g": null,
+      "vib_band_rms_mid_g": null,
+      "vib_velocity_rms_mms": null,
+      "burst_dominant_verdict": null,
+      "cycling_drift_max_pct": 0.25,
+      "cycling_inrush_drift_pct": null,
+      "pi_band": "INTACT",
+      "cap_delta_run_pct": 0.89,
+      "hand_spin": "grinding",
+      "bearing_sound": "quiet",
+      "switch_caps_freshly_serviced": "unknown",
+      "radial_play": "no",
+      "axial_play": "no",
+      "has_pump": false,
+      "has_centrifugal_switch": true,
+      "provenance": {
+        "r_ratio": "ctx.tpqi.inputs.R_ratio",
+        "i_nl_over_i_fl": "ctx.tpqi.inputs.I_ratio",
+        "pf_steady_state": "ctx.tpqi.inputs.PF_steady_state",
+        "dT_t_fan_c": "heating_operational.json.dT_t_fan_c (fan zone)",
+        "dT_t_shaft_c": "heating_operational.json.dT_t_shaft_c (shaft/bearing zone)",
+        "dT_t_cable_c": "heating_operational.json.dT_t_cable_c (junction zone)",
+        "t_fan_localisation_c": "dT_t1 − mean(dT_t2, dT_t3)",
+        "t_shaft_localisation_c": "dT_t2 − mean(dT_t1, dT_t3)",
+        "t_cable_localisation_c": "dT_t3 − mean(dT_t1, dT_t2)",
+        "is_noload_only": "heating_operational.json",
+        "heating_slope_max_c_per_min": "heating_operational.json (max slope over T_fan/T_shaft/T_cable)",
+        "vib_ratio": "ctx.installation_result.vib_ratio",
+        "sound_ratio": "ctx.installation_result.sound_ratio",
+        "cycling_drift_max_pct": "ctx.cycling_result.max_drift_pct",
+        "cycling_inrush_drift_pct": "ctx.cycling_result.inrush_drift_pct",
+        "pi_band": "ctx.pi_result.band",
+        "cap_delta_run_pct": "nameplate.run_cap_uf(_measured) — the UNSPECIFIED (topology not recorded) capacitor (inspection topology = 'split_phase')",
+        "hand_spin": "ctx.hand_spin (operator input, D-37)",
+        "bearing_sound": "ctx.bearing_sound (operator input, D-37)",
+        "switch_caps_freshly_serviced": "ctx.switch_caps_freshly_serviced (operator input, D-38)",
+        "radial_play": "ctx.radial_play (operator input, D-39)",
+        "axial_play": "ctx.axial_play (operator input, D-39)",
+        "has_pump": "ctx.has_pump (motor-id screen operator input)",
+        "has_centrifugal_switch": "inspection.json topology = 'split_phase'",
+        "v_mains_mean": "raw_operational.csv (mean V, V>50 samples)"
+      }
+    },
+    "tpqi_snapshot": {
+      "s_ra": 100.0,
+      "s_ic": 0.0,
+      "s_pf": 40.0,
+      "tpqi": 52.0,
+      "band": "MED",
+      "veto_triggered": false,
+      "inputs": {
+        "R_meas_ohm": 2.1,
+        "R_nominal_ohm": 2.05,
+        "R_ratio": 1.024,
+        "I_NL_A": 8.715055103469332,
+        "I_FL_A": 10.0,
+        "I_ratio": 0.872,
+        "PF_steady_state": 0.33,
+        "R_nominal_independent": true,
+        "R_nominal_source": "operator / nameplate"
+      },
+      "advisories": [
+        {
+          "level": "red",
+          "sub_score": "S_Ic",
+          "value": 0.0,
+          "threshold": 20.0,
+          "failure_modes": "iron/core losses, air-gap non-uniformity, stuck centrifugal switch (start cap remains connected), run capacitor failure or drift",
+          "recommended_check": "measure run-cap µF with LCR meter (spec ±10 % of nameplate); visual air-gap check with feeler gauge; listen for centrifugal switch click on de-energisation",
+          "citation": "Fitzgerald ch 6 §6.3; Veinott 'Fractional & Subfractional HP Motors' ch 11-12"
+        }
+      ]
+    },
+    "plain_text": "Ranked diagnostic hypotheses (ordinal only):\n\nworn_bearings – 60% – Worn bearings (DE or NDE) — 60%. Matched: sound_ratio=3.162 ↑ (Sub-D sound ratio elevated (unanchored/anchored)); hand_spin = grinding (Operator hand-spin: grinding); i_nl_over_i_fl=0.872 ↑ (Slight I_NL elevation from mechanical drag). Exclusions applied: Operator explicitly reported bearing_sound=quiet; Operator checked rotor radially — no play. Bearings are holding the shaft centred. NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.\nair_gap_eccentricity – 55% – Air-gap eccentricity (static or dynamic) — 55%. Matched: sound_ratio=3.162 ↑ (Sound ratio elevated: rotor may lightly rub stator); i_nl_over_i_fl=0.872 ↑ (Elevated magnetising current from uneven air gap). Exclusions applied: Operator confirmed no radial play — rotor is centred in the bore. NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.\nstuck_centrifugal_switch – 45% – Stuck centrifugal switch (start cap remains connected) — 45%. Matched: i_nl_over_i_fl=0.872 ↑ (Very elevated I_NL: start-cap reactive current adds ~ V·ωC on top of no-load magnetising). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.\nrotor_imbalance – 30% – Rotor imbalance — 30%. Matched: sound_ratio=3.162 ↑ (Elevated sound at running frequency). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+    "note": "Confidence numbers are ORDINAL RANKING AID, not calibrated probabilities. Every rule cites its source inline in app/diagnostics.py or is marked UNSOURCED. See DEVIATIONS_LOG D-37."
+  },
+  "diagnostics_plain_text": "Ranked diagnostic hypotheses (ordinal only):\n\nworn_bearings – 60% – Worn bearings (DE or NDE) — 60%. Matched: sound_ratio=3.162 ↑ (Sub-D sound ratio elevated (unanchored/anchored)); hand_spin = grinding (Operator hand-spin: grinding); i_nl_over_i_fl=0.872 ↑ (Slight I_NL elevation from mechanical drag). Exclusions applied: Operator explicitly reported bearing_sound=quiet; Operator checked rotor radially — no play. Bearings are holding the shaft centred. NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.\nair_gap_eccentricity – 55% – Air-gap eccentricity (static or dynamic) — 55%. Matched: sound_ratio=3.162 ↑ (Sound ratio elevated: rotor may lightly rub stator); i_nl_over_i_fl=0.872 ↑ (Elevated magnetising current from uneven air gap). Exclusions applied: Operator confirmed no radial play — rotor is centred in the bore. NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.\nstuck_centrifugal_switch – 45% – Stuck centrifugal switch (start cap remains connected) — 45%. Matched: i_nl_over_i_fl=0.872 ↑ (Very elevated I_NL: start-cap reactive current adds ~ V·ωC on top of no-load magnetising). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.\nrotor_imbalance – 30% – Rotor imbalance — 30%. Matched: sound_ratio=3.162 ↑ (Elevated sound at running frequency). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+  "pi_test": {
+    "r_1min_mohm": 2000.0,
+    "r_10min_mohm": null,
+    "pi": null,
+    "band": "INTACT",
+    "test_voltage_v": 1000,
+    "verdict": "Winding INTACT — insulation ≥ 2000 MΩ at 1 min and ≥ 2000 MΩ at 3 min (IEEE 43 min 5 MΩ). No short to frame.",
+    "dated": "2026-12-13T17:10:34+03:00",
+    "ieee43_in_scope": true,
+    "scope_note": "",
+    "interpretability_note": "",
+    "r_3min_mohm": 2000.0,
+    "r_1min_over_range": true,
+    "r_3min_over_range": true,
+    "method": "ir_1min_3min"
+  },
+  "sub_b_efficiency": null,
+  "cycling_test": {
+    "cycles": [
+      {
+        "cycle_num": 1,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.34,
+        "steady_i_a": 8.142,
+        "steady_pf": 0.34,
+        "on_duration_s": 30.08,
+        "housing_c_start": 27.8,
+        "housing_c_end": 28.5
+      },
+      {
+        "cycle_num": 2,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.34,
+        "steady_i_a": 8.162,
+        "steady_pf": 0.34,
+        "on_duration_s": 30.5,
+        "housing_c_start": 29.5,
+        "housing_c_end": 30.8
+      },
+      {
+        "cycle_num": 3,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.34,
+        "steady_i_a": 8.149,
+        "steady_pf": 0.34,
+        "on_duration_s": 30.5,
+        "housing_c_start": 30.5,
+        "housing_c_end": 32.0
+      }
+    ],
+    "starting_pf_drift_pct": 0.0,
+    "inrush_drift_pct": null,
+    "steady_i_drift_pct": 0.25,
+    "max_drift_pct": 0.25,
+    "verdict": "CONSISTENT",
+    "plain_note": "Starting fingerprint is stable across cycles — starting circuit is healthy.",
+    "dated": "2026-12-13T17:22:30+03:00",
+    "starting_pf_within_resolution": true
+  },
+  "installation_test": {
+    "anchored": {
+      "condition": "anchored",
+      "vib_rms_mm_s": 15.36484555876045,
+      "mic_level_adc": 8912.509381337459,
+      "duration_s": 33.16078258900052,
+      "n_samples": 2980,
+      "housing_c_end": 33.0
+    },
+    "unanchored": {
+      "condition": "unanchored",
+      "vib_rms_mm_s": 13.80583997179701,
+      "mic_level_adc": 28183.82931264455,
+      "duration_s": 33.32310351200067,
+      "n_samples": 2699,
+      "housing_c_end": 32.5
+    },
+    "vib_ratio": 0.899,
+    "sound_ratio": 3.162,
+    "max_ratio": 3.162,
+    "verdict": "INCONCLUSIVE",
+    "plain_note": "Vibration and sound disagree on how much worse the motor is when loose — no installation verdict (R8). Both ratios are kept.",
+    "dated": "2026-12-18T20:24:20+03:00",
+    "basis": ""
+  },
+  "time_source": {
+    "probed_at": "2026-12-13T15:53:34+03:00",
+    "synced": true,
+    "drift_ms": null,
+    "last_sync": null,
+    "source": "NTP=active",
+    "raw": "               Local time: Sun 2026-12-13 07:53:34 EST\n           Universal time: Sun 2026-12-13 12:53:34 UTC\n                 RTC time: Sun 2026-12-13 12:53:34\n                Time zone: America/New_York (EST, -0500)\nSystem clock synchronized: yes\n              NTP service: active\n          RTC in local TZ: no\n"
+  },
+  "methodology": {
+    "sprint_number": 12,
+    "sprint_start": "2026-12-07",
+    "sprint_end": "2026-12-20",
+    "sprint_length_days": 14,
+    "kanban_state": "VERIFIED",
+    "kanban_wip_limit": 2,
+    "lean_waste_taxonomy": "DOWNTIME (8 wastes, Womack/Jones)",
+    "computed_at": "2026-12-13T17:30:46+03:00"
+  },
+  "skipped_pi": false,
+  "skipped_sub_b": false,
+  "skipped_cycling": false,
+  "skipped_installation": false,
+  "completion_tag": "incomplete",
+  "protocol": {
+    "nameplate": {
+      "label": "Nameplate",
+      "state": "done"
+    },
+    "inspection": {
+      "label": "Pre-test inspection",
+      "state": "done"
+    },
+    "expert_grade": {
+      "label": "Expert blind grade",
+      "state": "done"
+    },
+    "resistance": {
+      "label": "Cold winding resistance",
+      "state": "done"
+    },
+    "coldstart_pf": {
+      "label": "Cold-start PF",
+      "state": "done"
+    },
+    "megger": {
+      "label": "Megger 1 + 3 min",
+      "state": "done"
+    },
+    "noload": {
+      "label": "No-load run",
+      "state": "done"
+    },
+    "operational": {
+      "label": "Operational run",
+      "state": "done"
+    },
+    "cycling": {
+      "label": "Cycling 3×",
+      "state": "done"
+    },
+    "installation": {
+      "label": "Sub-D bolted / finger-tight",
+      "state": "done"
+    },
+    "noload_sweep": {
+      "label": "Variac no-load sweep",
+      "state": "skipped",
+      "reason": "Operator decision on the shop day (13 Dec 2026, relayed to Claude in the session): 'I WILL DO VARIAC ONLY FOR [motor #4]'. Retest of an already-characterised motor; strict bound comes from the direct-mains runs instead (D-252)"
+    },
+    "coastdown": {
+      "label": "Coast-down (scripts/coastdown_report.py)",
+      "state": "done"
+    }
+  },
+  "band_status": "PROVISIONAL — INCOMPLETE — noload_sweep skipped: Operator decision on the shop day (13 Dec 2026, relayed to Claude in the session): 'I WILL DO VARIAC ONLY FOR [motor #4]'. Retest of an already-characterised motor; strict bound comes from the direct-mains runs instead (D-252)",
+  "recomputed_at": "2026-12-20T06:14:31+03:00"
+}

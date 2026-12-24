@@ -1,0 +1,536 @@
+[
+  {
+    "motor_id": "23082026#2",
+    "csv_kind": "operational",
+    "n_rows_total": 1185,
+    "n_rows_energised": 1185,
+    "n_rows_used": 32,
+    "n_transient_excluded": 30,
+    "n_stale_excluded": 1123,
+    "per_field_median_age_s": {
+      "V": 98.18029813900012,
+      "I": 1.8005082909994599,
+      "P": 2.4604495040002803,
+      "PF": 37.68045289699967,
+      "HZ": null
+    },
+    "per_field_p95_age_s": {
+      "V": 206.2802833530004,
+      "I": 10.580769660000442,
+      "P": 10.879887236000286,
+      "PF": 138.95968340200034,
+      "HZ": null
+    },
+    "liveness": {
+      "V": "dead",
+      "I": "live",
+      "P": "live",
+      "PF": "dead",
+      "HZ": "live"
+    },
+    "R1_reconstruction": {
+      "method": "R1_nearest_hold",
+      "V_median": 229.8,
+      "I_median": 9.5010964875,
+      "PF_median": 0.36,
+      "P_median": 790.41227625,
+      "n_rows_after_gates": 32
+    },
+    "R2_reconstruction": {
+      "method": "R2_naive_median",
+      "V_median": 229.8,
+      "I_median": 9.5010964875,
+      "PF_median": 0.36,
+      "P_median": 782.6921299999999,
+      "n_rows_after_gates": 1185
+    },
+    "R3_reconstruction": {
+      "method": "R3_fresh_only_median",
+      "V_median": 230.0,
+      "I_median": 9.4944507375,
+      "PF_median": 0.36,
+      "P_median": 788.557004375,
+      "n_rows_after_gates": null
+    },
+    "physics_violations_R1": [],
+    "physics_violations_R2": [],
+    "physics_violations_R3": [],
+    "sensitivity_notes": [
+      "V_median: robust across methods (229.800\u2013230.000, 0.1%)",
+      "I_median: robust across methods (9.494\u20139.501, 0.1%)",
+      "PF_median: robust across methods (0.360\u20130.360)",
+      "P_median: robust across methods (782.692\u2013790.412, 1.0%)"
+    ],
+    "residual_errors": [
+      "Lock 2 (Objection 4): PF-at-5s is PF-at-4-to-6s; \u00b11 s baked in permanently",
+      "Lock 1 (Objections 1+2): dead vs steady indistinguishable from data alone; verdict is untestable when SSR-ON/mains cross-check is weak",
+      "PZEM V: liveness = DEAD in this stream",
+      "PZEM PF: liveness = DEAD in this stream"
+    ]
+  },
+  {
+    "motor_id": "23082026#2",
+    "csv_kind": "noload",
+    "n_rows_total": 296,
+    "n_rows_energised": 296,
+    "n_rows_used": 29,
+    "n_transient_excluded": 18,
+    "n_stale_excluded": 249,
+    "per_field_median_age_s": {
+      "V": 5.800603458499609,
+      "I": 1.8390483060002225,
+      "P": 1.8015403545000481,
+      "PF": 17.579562967999664,
+      "HZ": null
+    },
+    "per_field_p95_age_s": {
+      "V": 28.427046193000024,
+      "I": 11.205845643999965,
+      "P": 8.120225198000298,
+      "PF": 44.68587238100008,
+      "HZ": null
+    },
+    "liveness": {
+      "V": "dead",
+      "I": "live",
+      "P": "live",
+      "PF": "dead",
+      "HZ": "live"
+    },
+    "R1_reconstruction": {
+      "method": "R1_nearest_hold",
+      "V_median": 229.0,
+      "I_median": 9.261074149999999,
+      "PF_median": 0.36,
+      "P_median": 755.14549625,
+      "n_rows_after_gates": 29
+    },
+    "R2_reconstruction": {
+      "method": "R2_naive_median",
+      "V_median": 229.9,
+      "I_median": 9.261074149999999,
+      "PF_median": 0.35,
+      "P_median": 755.14549625,
+      "n_rows_after_gates": 296
+    },
+    "R3_reconstruction": {
+      "method": "R3_fresh_only_median",
+      "V_median": 229.1,
+      "I_median": 9.261074149999999,
+      "PF_median": 0.36,
+      "P_median": 755.14549625,
+      "n_rows_after_gates": null
+    },
+    "physics_violations_R1": [],
+    "physics_violations_R2": [],
+    "physics_violations_R3": [],
+    "sensitivity_notes": [
+      "V_median: robust across methods (229.000\u2013229.900, 0.4%)",
+      "I_median: robust across methods (9.261\u20139.261, 0.0%)",
+      "PF_median: robust across methods (0.350\u20130.360)",
+      "P_median: robust across methods (755.145\u2013755.145, 0.0%)"
+    ],
+    "residual_errors": [
+      "Lock 2 (Objection 4): PF-at-5s is PF-at-4-to-6s; \u00b11 s baked in permanently",
+      "Lock 1 (Objections 1+2): dead vs steady indistinguishable from data alone; verdict is untestable when SSR-ON/mains cross-check is weak",
+      "PZEM V: liveness = DEAD in this stream",
+      "PZEM PF: liveness = DEAD in this stream"
+    ]
+  },
+  {
+    "motor_id": "23082026#2",
+    "csv_kind": "coldstart",
+    "n_rows_total": 6783,
+    "n_rows_energised": 6783,
+    "n_rows_used": 4837,
+    "n_transient_excluded": 723,
+    "n_stale_excluded": 1223,
+    "per_field_median_age_s": {
+      "V": 0.0,
+      "I": 0.0,
+      "P": 0.0,
+      "PF": 0.0,
+      "HZ": null
+    },
+    "per_field_p95_age_s": {
+      "V": 27.361113870000736,
+      "I": 157.83928870100044,
+      "P": 157.83928870100044,
+      "PF": 45.079399523000575,
+      "HZ": null
+    },
+    "liveness": {
+      "V": "dead",
+      "I": "dead",
+      "P": "dead",
+      "PF": "dead",
+      "HZ": "live"
+    },
+    "R1_reconstruction": {
+      "method": "R1_nearest_hold",
+      "V_median": 234.5,
+      "I_median": 0.0,
+      "PF_median": 1.0,
+      "P_median": 0.16614375,
+      "n_rows_after_gates": 4837
+    },
+    "R2_reconstruction": {
+      "method": "R2_naive_median",
+      "V_median": 234.6,
+      "I_median": 0.0,
+      "PF_median": 1.0,
+      "P_median": 0.16614375,
+      "n_rows_after_gates": 6783
+    },
+    "R3_reconstruction": {
+      "method": "R3_fresh_only_median",
+      "V_median": 234.6,
+      "I_median": 9.2926414625,
+      "PF_median": 0.36,
+      "P_median": 740.69099,
+      "n_rows_after_gates": null
+    },
+    "physics_violations_R1": [],
+    "physics_violations_R2": [],
+    "physics_violations_R3": [],
+    "sensitivity_notes": [
+      "V_median: robust across methods (234.500\u2013234.600, 0.0%)",
+      "I_median: swings 0.000\u20139.293 = 100.0% \u2192 NOT DEFENSIBLE",
+      "PF_median: swings 0.360\u20131.000 = 0.640 absolute > 0.05 \u2192 NOT DEFENSIBLE",
+      "P_median: swings 0.166\u2013740.691 = 100.0% \u2192 NOT DEFENSIBLE"
+    ],
+    "residual_errors": [
+      "Lock 2 (Objection 4): PF-at-5s is PF-at-4-to-6s; \u00b11 s baked in permanently",
+      "Lock 1 (Objections 1+2): dead vs steady indistinguishable from data alone; verdict is untestable when SSR-ON/mains cross-check is weak",
+      "PZEM V: liveness = DEAD in this stream",
+      "PZEM I: liveness = DEAD in this stream",
+      "PZEM P: liveness = DEAD in this stream",
+      "PZEM PF: liveness = DEAD in this stream"
+    ]
+  },
+  {
+    "motor_id": "23082026#3",
+    "csv_kind": "coldstart",
+    "n_rows_total": 79,
+    "n_rows_energised": 0,
+    "n_rows_used": 0,
+    "n_transient_excluded": 0,
+    "n_stale_excluded": 0,
+    "per_field_median_age_s": {
+      "V": 0.0,
+      "I": 0.0,
+      "P": 0.0,
+      "PF": 0.0,
+      "HZ": null
+    },
+    "per_field_p95_age_s": {
+      "V": 0.0,
+      "I": 0.0,
+      "P": 0.0,
+      "PF": 0.0,
+      "HZ": null
+    },
+    "liveness": {
+      "V": "untestable_short_run",
+      "I": "untestable_short_run",
+      "P": "untestable_short_run",
+      "PF": "untestable_short_run",
+      "HZ": "untestable_short_run"
+    },
+    "R1_reconstruction": {
+      "method": "R1_nearest_hold",
+      "V_median": null,
+      "I_median": null,
+      "PF_median": null,
+      "P_median": null,
+      "n_rows_after_gates": 0
+    },
+    "R2_reconstruction": null,
+    "R3_reconstruction": null,
+    "physics_violations_R1": [],
+    "physics_violations_R2": [],
+    "physics_violations_R3": [],
+    "sensitivity_notes": [
+      "V_median: fewer than 2 methods produced a value",
+      "I_median: fewer than 2 methods produced a value",
+      "PF_median: fewer than 2 methods produced a value",
+      "P_median: fewer than 2 methods produced a value"
+    ],
+    "residual_errors": [
+      "Lock 2 (Objection 4): PF-at-5s is PF-at-4-to-6s; \u00b11 s baked in permanently",
+      "Lock 1 (Objections 1+2): dead vs steady indistinguishable from data alone; verdict is untestable when SSR-ON/mains cross-check is weak",
+      "PZEM V: liveness = untestable_short_run",
+      "PZEM I: liveness = untestable_short_run",
+      "PZEM P: liveness = untestable_short_run",
+      "PZEM PF: liveness = untestable_short_run",
+      "PZEM HZ: liveness = untestable_short_run"
+    ]
+  },
+  {
+    "motor_id": "24072026#1",
+    "csv_kind": "operational",
+    "n_rows_total": 175810,
+    "n_rows_energised": 175810,
+    "n_rows_used": 12850,
+    "n_transient_excluded": 3312,
+    "n_stale_excluded": 159648,
+    "per_field_median_age_s": {
+      "V": 33.88085913499526,
+      "I": 3.299485797993839,
+      "P": 5.299577556012082,
+      "PF": 33.10090505100379,
+      "HZ": null
+    },
+    "per_field_p95_age_s": {
+      "V": 111.9796592030034,
+      "I": 113.79940938399523,
+      "P": 111.61948903299344,
+      "PF": 114.2401832609903,
+      "HZ": null
+    },
+    "liveness": {
+      "V": "dead",
+      "I": "dead",
+      "P": "dead",
+      "PF": "dead",
+      "HZ": "live"
+    },
+    "R1_reconstruction": {
+      "method": "R1_nearest_hold",
+      "V_median": 230.4,
+      "I_median": 9.96075,
+      "PF_median": 0.23,
+      "P_median": 516.2875,
+      "n_rows_after_gates": 12850
+    },
+    "R2_reconstruction": {
+      "method": "R2_naive_median",
+      "V_median": 230.6,
+      "I_median": 9.870125,
+      "PF_median": 0.23,
+      "P_median": 508.0875,
+      "n_rows_after_gates": 175810
+    },
+    "R3_reconstruction": {
+      "method": "R3_fresh_only_median",
+      "V_median": 230.4,
+      "I_median": 9.966125,
+      "PF_median": 0.23,
+      "P_median": 516.7875,
+      "n_rows_after_gates": null
+    },
+    "physics_violations_R1": [],
+    "physics_violations_R2": [],
+    "physics_violations_R3": [],
+    "sensitivity_notes": [
+      "V_median: robust across methods (230.400\u2013230.600, 0.1%)",
+      "I_median: robust across methods (9.870\u20139.966, 1.0%)",
+      "PF_median: robust across methods (0.230\u20130.230)",
+      "P_median: robust across methods (508.087\u2013516.788, 1.7%)"
+    ],
+    "residual_errors": [
+      "Lock 2 (Objection 4): PF-at-5s is PF-at-4-to-6s; \u00b11 s baked in permanently",
+      "Lock 1 (Objections 1+2): dead vs steady indistinguishable from data alone; verdict is untestable when SSR-ON/mains cross-check is weak",
+      "PZEM V: liveness = DEAD in this stream",
+      "PZEM I: liveness = DEAD in this stream",
+      "PZEM P: liveness = DEAD in this stream",
+      "PZEM PF: liveness = DEAD in this stream"
+    ]
+  },
+  {
+    "motor_id": "24072026#1",
+    "csv_kind": "noload",
+    "n_rows_total": 1459,
+    "n_rows_energised": 1459,
+    "n_rows_used": 152,
+    "n_transient_excluded": 13,
+    "n_stale_excluded": 1294,
+    "per_field_median_age_s": {
+      "V": 22.10115548799513,
+      "I": 1.6194781349913683,
+      "P": 1.639599043992348,
+      "PF": 19.91885873400315,
+      "HZ": null
+    },
+    "per_field_p95_age_s": {
+      "V": 103.69914721998794,
+      "I": 5.480319916008739,
+      "P": 7.520758394006407,
+      "PF": 142.45825231100025,
+      "HZ": null
+    },
+    "liveness": {
+      "V": "dead",
+      "I": "live",
+      "P": "live",
+      "PF": "dead",
+      "HZ": "live"
+    },
+    "R1_reconstruction": {
+      "method": "R1_nearest_hold",
+      "V_median": 230.8,
+      "I_median": 10.039875,
+      "PF_median": 0.22,
+      "P_median": 523.2875,
+      "n_rows_after_gates": 152
+    },
+    "R2_reconstruction": {
+      "method": "R2_naive_median",
+      "V_median": 230.8,
+      "I_median": 10.036375,
+      "PF_median": 0.23,
+      "P_median": 524.075,
+      "n_rows_after_gates": 1459
+    },
+    "R3_reconstruction": {
+      "method": "R3_fresh_only_median",
+      "V_median": 230.7,
+      "I_median": 10.0405,
+      "PF_median": 0.23,
+      "P_median": 522.7625,
+      "n_rows_after_gates": null
+    },
+    "physics_violations_R1": [],
+    "physics_violations_R2": [],
+    "physics_violations_R3": [],
+    "sensitivity_notes": [
+      "V_median: robust across methods (230.700\u2013230.800, 0.0%)",
+      "I_median: robust across methods (10.036\u201310.040, 0.0%)",
+      "PF_median: robust across methods (0.220\u20130.230)",
+      "P_median: robust across methods (522.763\u2013524.075, 0.3%)"
+    ],
+    "residual_errors": [
+      "Lock 2 (Objection 4): PF-at-5s is PF-at-4-to-6s; \u00b11 s baked in permanently",
+      "Lock 1 (Objections 1+2): dead vs steady indistinguishable from data alone; verdict is untestable when SSR-ON/mains cross-check is weak",
+      "PZEM V: liveness = DEAD in this stream",
+      "PZEM PF: liveness = DEAD in this stream"
+    ]
+  },
+  {
+    "motor_id": "24072026#1",
+    "csv_kind": "coldstart",
+    "n_rows_total": 24054,
+    "n_rows_energised": 24054,
+    "n_rows_used": 23638,
+    "n_transient_excluded": 411,
+    "n_stale_excluded": 5,
+    "per_field_median_age_s": {
+      "V": 0.0,
+      "I": 0.0,
+      "P": 0.0,
+      "PF": 0.0,
+      "HZ": null
+    },
+    "per_field_p95_age_s": {
+      "V": 0.0,
+      "I": 0.0,
+      "P": 0.0,
+      "PF": 0.0,
+      "HZ": null
+    },
+    "liveness": {
+      "V": "live",
+      "I": "live",
+      "P": "live",
+      "PF": "live",
+      "HZ": "live"
+    },
+    "R1_reconstruction": {
+      "method": "R1_nearest_hold",
+      "V_median": 236.2,
+      "I_median": 0.0,
+      "PF_median": 1.0,
+      "P_median": 0.1875,
+      "n_rows_after_gates": 23638
+    },
+    "R2_reconstruction": {
+      "method": "R2_naive_median",
+      "V_median": 236.2,
+      "I_median": 0.0,
+      "PF_median": 1.0,
+      "P_median": 0.1875,
+      "n_rows_after_gates": 24054
+    },
+    "R3_reconstruction": {
+      "method": "R3_fresh_only_median",
+      "V_median": 236.0,
+      "I_median": 6.913749999999999,
+      "PF_median": 0.36,
+      "P_median": 202.9625,
+      "n_rows_after_gates": null
+    },
+    "physics_violations_R1": [],
+    "physics_violations_R2": [],
+    "physics_violations_R3": [
+      "PF-consistency: reported PF=0.360, computed P/(V\u00b7I)=0.124, delta=0.236 \u2014 the fields are from different physical moments"
+    ],
+    "sensitivity_notes": [
+      "V_median: robust across methods (236.000\u2013236.200, 0.1%)",
+      "I_median: swings 0.000\u20136.914 = 100.0% \u2192 NOT DEFENSIBLE",
+      "PF_median: swings 0.360\u20131.000 = 0.640 absolute > 0.05 \u2192 NOT DEFENSIBLE",
+      "P_median: swings 0.188\u2013202.963 = 99.9% \u2192 NOT DEFENSIBLE"
+    ],
+    "residual_errors": [
+      "Lock 2 (Objection 4): PF-at-5s is PF-at-4-to-6s; \u00b11 s baked in permanently",
+      "Lock 1 (Objections 1+2): dead vs steady indistinguishable from data alone; verdict is untestable when SSR-ON/mains cross-check is weak"
+    ]
+  },
+  {
+    "motor_id": "30082026#4",
+    "csv_kind": "coldstart",
+    "n_rows_total": 5894,
+    "n_rows_energised": 0,
+    "n_rows_used": 0,
+    "n_transient_excluded": 0,
+    "n_stale_excluded": 0,
+    "per_field_median_age_s": {
+      "V": 13.366277247998369,
+      "I": 13.366277247998369,
+      "P": 13.366277247998369,
+      "PF": 13.366277247998369,
+      "HZ": null
+    },
+    "per_field_p95_age_s": {
+      "V": 95.30500987900086,
+      "I": 95.30500987900086,
+      "P": 95.30500987900086,
+      "PF": 95.30500987900086,
+      "HZ": null
+    },
+    "liveness": {
+      "V": "untestable_short_run",
+      "I": "untestable_short_run",
+      "P": "untestable_short_run",
+      "PF": "untestable_short_run",
+      "HZ": "untestable_short_run"
+    },
+    "R1_reconstruction": {
+      "method": "R1_nearest_hold",
+      "V_median": null,
+      "I_median": null,
+      "PF_median": null,
+      "P_median": null,
+      "n_rows_after_gates": 0
+    },
+    "R2_reconstruction": null,
+    "R3_reconstruction": null,
+    "physics_violations_R1": [],
+    "physics_violations_R2": [],
+    "physics_violations_R3": [],
+    "sensitivity_notes": [
+      "V_median: fewer than 2 methods produced a value",
+      "I_median: fewer than 2 methods produced a value",
+      "PF_median: fewer than 2 methods produced a value",
+      "P_median: fewer than 2 methods produced a value"
+    ],
+    "residual_errors": [
+      "Lock 2 (Objection 4): PF-at-5s is PF-at-4-to-6s; \u00b11 s baked in permanently",
+      "Lock 1 (Objections 1+2): dead vs steady indistinguishable from data alone; verdict is untestable when SSR-ON/mains cross-check is weak",
+      "PZEM V: liveness = untestable_short_run",
+      "PZEM I: liveness = untestable_short_run",
+      "PZEM P: liveness = untestable_short_run",
+      "PZEM PF: liveness = untestable_short_run",
+      "PZEM HZ: liveness = untestable_short_run"
+    ]
+  }
+]

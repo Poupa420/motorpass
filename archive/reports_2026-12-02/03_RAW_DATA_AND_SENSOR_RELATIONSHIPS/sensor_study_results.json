@@ -1,0 +1,274 @@
+{
+ "catalogue_rows": 59,
+ "within_run": {
+  "24102026#1": {
+   "n_1s_windows": 238,
+   "V_range": [
+    229.1,
+    229.5
+   ],
+   "rho_vib_rms_g_vs_V": -0.25,
+   "rho_vib_rms_g_vs_I": 0.24,
+   "rho_vib_rms_g_vs_P": 0.42,
+   "rho_I_vs_PF": -0.21,
+   "T_cable_rise_K": 7.12,
+   "T_cable_slope_K_per_min_last60s": 2.14,
+   "vib_rms_mg_median": 184.4,
+   "vib_rms_cv_pct": 11.4
+  },
+  "24102026#2": {
+   "n_1s_windows": 239,
+   "dlnI_dlnV_mains": [
+    -44.81,
+    1.2
+   ],
+   "dlnP_dlnV_mains": [
+    -45.33,
+    1.14
+   ],
+   "V_range": [
+    223.2,
+    225.9
+   ],
+   "rho_vib_rms_g_vs_V": -0.02,
+   "rho_vib_rms_g_vs_I": -0.04,
+   "rho_vib_rms_g_vs_P": -0.2,
+   "rho_I_vs_PF": 0.24,
+   "T_cable_rise_K": 8.25,
+   "T_cable_slope_K_per_min_last60s": 2.79,
+   "vib_rms_mg_median": 697.4,
+   "vib_rms_cv_pct": 10.4
+  },
+  "24102026#3": {
+   "n_1s_windows": 238,
+   "V_range": [
+    225.9,
+    226.3
+   ],
+   "rho_vib_rms_g_vs_V": 0.06,
+   "rho_vib_rms_g_vs_I": -0.16,
+   "rho_vib_rms_g_vs_P": -0.08,
+   "rho_I_vs_PF": -0.62,
+   "T_cable_rise_K": 9.5,
+   "T_cable_slope_K_per_min_last60s": 2.77,
+   "vib_rms_mg_median": 53.2,
+   "vib_rms_cv_pct": 5.8
+  }
+ },
+ "variac_steps_motor1": {
+  "points": [
+   {
+    "V": 178.4,
+    "I": 2.604,
+    "P": 144.489,
+    "PF": 0.31
+   },
+   {
+    "V": 196.4,
+    "I": 3.999,
+    "P": 192.577,
+    "PF": 0.25
+   },
+   {
+    "V": 220.3,
+    "I": 7.226,
+    "P": 327.052,
+    "PF": 0.21
+   },
+   {
+    "V": 229.0,
+    "I": 8.8,
+    "P": 413.859,
+    "PF": 0.21
+   }
+  ],
+  "pre_cal_235V_runs": [
+   {
+    "V": 235.6,
+    "I": 10.18,
+    "P": 485.68
+   },
+   {
+    "V": 235.6,
+    "I": 10.18,
+    "P": 490.53
+   },
+   {
+    "V": 235.6,
+    "I": 10.18,
+    "P": 494.0
+   },
+   {
+    "V": 235.7,
+    "I": 10.18,
+    "P": 495.5
+   },
+   {
+    "V": 235.6,
+    "I": 10.19,
+    "P": 494.42
+   }
+  ],
+  "dlnI_dlnV": 4.91,
+  "predicted_I_at_235.6V_from_fit": 10.03,
+  "rot_intercept_W": -48.7
+ },
+ "vib_fs_in_run_hz": {
+  "24102026#1": 98.57,
+  "24102026#2": 98.83,
+  "24102026#3": 98.82
+ },
+ "spectra_top_peaks": {
+  "24102026#1": [
+   {
+    "f_hz": 1.25,
+    "psd_rel": 1754.8
+   },
+   {
+    "f_hz": 48.8,
+    "psd_rel": 1397.2
+   },
+   {
+    "f_hz": 2.41,
+    "psd_rel": 57.9
+   },
+   {
+    "f_hz": 24.35,
+    "psd_rel": 24.1
+   }
+  ],
+  "24102026#2": [
+   {
+    "f_hz": 1.25,
+    "psd_rel": 2789.7
+   },
+   {
+    "f_hz": 2.41,
+    "psd_rel": 1045.4
+   },
+   {
+    "f_hz": 25.57,
+    "psd_rel": 69.9
+   },
+   {
+    "f_hz": 31.85,
+    "psd_rel": 55.8
+   }
+  ],
+  "24102026#3": [
+   {
+    "f_hz": 1.25,
+    "psd_rel": 1146.2
+   },
+   {
+    "f_hz": 49.02,
+    "psd_rel": 786.3
+   },
+   {
+    "f_hz": 47.77,
+    "psd_rel": 49.6
+   },
+   {
+    "f_hz": 3.67,
+    "psd_rel": 27.8
+   }
+  ]
+ },
+ "between_motor": [
+  {
+   "motor": "24102026#1",
+   "kW": 1.5,
+   "poles": 2,
+   "P_in_W": 418.6,
+   "P_per_kW": 279.1,
+   "I_over_IN": 0.89,
+   "PF": 0.21,
+   "dT_cable_240s_K": 7.12,
+   "dT_per_W_mK": 17.0,
+   "vib_bolted_mg": 184.4,
+   "inst_vib_ratio": 0.993,
+   "inst_sound_ratio": 0.891,
+   "IR1min_MOhm": 2000.0,
+   "cap_dev_pct": -5.7,
+   "hand_spin": "slight_drag",
+   "expert": "HIGH",
+   "dlnI_dlnV": null
+  },
+  {
+   "motor": "24102026#2",
+   "kW": 1.5,
+   "poles": 4,
+   "P_in_W": 646.9,
+   "P_per_kW": 431.3,
+   "I_over_IN": 0.85,
+   "PF": 0.34,
+   "dT_cable_240s_K": 8.25,
+   "dT_per_W_mK": 12.8,
+   "vib_bolted_mg": 697.4,
+   "inst_vib_ratio": 0.471,
+   "inst_sound_ratio": 4.732,
+   "IR1min_MOhm": 2000.0,
+   "cap_dev_pct": -9.2,
+   "hand_spin": "slight_drag",
+   "expert": "MED",
+   "dlnI_dlnV": -44.81
+  },
+  {
+   "motor": "24102026#3",
+   "kW": 0.74,
+   "poles": 2,
+   "P_in_W": 224.8,
+   "P_per_kW": 303.8,
+   "I_over_IN": 0.42,
+   "PF": 0.52,
+   "dT_cable_240s_K": 9.5,
+   "dT_per_W_mK": 42.3,
+   "vib_bolted_mg": 53.2,
+   "inst_vib_ratio": 1.656,
+   "inst_sound_ratio": 0.684,
+   "IR1min_MOhm": 363.0,
+   "cap_dev_pct": -31.5,
+   "hand_spin": "notchy",
+   "expert": "MED",
+   "dlnI_dlnV": null
+  }
+ ],
+ "old_generation_runs": [
+  {
+   "motor": "23082026#2",
+   "run": "raw_noload.csv",
+   "n": 287,
+   "PF_median": 0.35,
+   "V": 229.9,
+   "RPM_nonzero_frac": 0.0,
+   "note": "I/P used the refused July CT calibration (burned-out PZEM unit) \u2014 not comparable; PF is the PZEM's own"
+  },
+  {
+   "motor": "23082026#2",
+   "run": "raw_operational.csv",
+   "n": 1181,
+   "PF_median": 0.36,
+   "V": 229.8,
+   "RPM_nonzero_frac": 0.005,
+   "note": "I/P used the refused July CT calibration (burned-out PZEM unit) \u2014 not comparable; PF is the PZEM's own"
+  },
+  {
+   "motor": "24072026#1",
+   "run": "raw_noload.csv",
+   "n": 1448,
+   "PF_median": 0.23,
+   "V": 230.8,
+   "RPM_nonzero_frac": 0.0,
+   "note": "I/P used the refused July CT calibration (burned-out PZEM unit) \u2014 not comparable; PF is the PZEM's own"
+  },
+  {
+   "motor": "24072026#1",
+   "run": "raw_operational.csv",
+   "n": 93489,
+   "PF_median": 0.23,
+   "V": 230.4,
+   "RPM_nonzero_frac": 0.008,
+   "note": "I/P used the refused July CT calibration (burned-out PZEM unit) \u2014 not comparable; PF is the PZEM's own"
+  }
+ ]
+}

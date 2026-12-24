@@ -1,0 +1,42 @@
+{
+  "cycles": [
+    {
+      "cycle_num": 1,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.21,
+      "steady_i_a": 8.526,
+      "steady_pf": 0.21,
+      "on_duration_s": 30.49,
+      "housing_c_start": 30.0,
+      "housing_c_end": 30.0
+    },
+    {
+      "cycle_num": 2,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.2,
+      "steady_i_a": 8.518,
+      "steady_pf": 0.21,
+      "on_duration_s": 30.0,
+      "housing_c_start": 30.2,
+      "housing_c_end": 31.2
+    },
+    {
+      "cycle_num": 3,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.21,
+      "steady_i_a": 8.461,
+      "steady_pf": 0.21,
+      "on_duration_s": 30.5,
+      "housing_c_start": 30.5,
+      "housing_c_end": 31.5
+    }
+  ],
+  "starting_pf_drift_pct": 4.84,
+  "inrush_drift_pct": null,
+  "steady_i_drift_pct": 0.76,
+  "max_drift_pct": 0.76,
+  "verdict": "CONSISTENT",
+  "plain_note": "Starting fingerprint is stable across cycles — starting circuit is healthy. (Starting-PF spread 4.8 % is one 0.01 PZEM resolution step — not counted as drift.)",
+  "dated": "2026-12-13T16:20:16+03:00",
+  "starting_pf_within_resolution": true
+}

@@ -1,0 +1,52 @@
+{
+ "24102026#1": {
+  "poles": 2,
+  "I_mod_freq_hz": 0.1743,
+  "I_mod_period_s": 5.74,
+  "slip_if_2sf": 0.00174,
+  "rpm_if_2sf": 2994.8,
+  "vib_fs_hz": 98.651,
+  "vib_bin_hz": 0.012,
+  "predicted_vib_peak_hz": 48.738,
+  "observed_vib_peak_hz": 48.796,
+  "mismatch_hz": 0.057,
+  "rpm_candidates_from_vib": [
+   2927.7,
+   2991.3
+  ],
+  "fs_uncertainty_note": "fs from row count / span; batch time-stamping gives ~0.1 % fs uncertainty (~0.05 Hz at 50 Hz)"
+ },
+ "24102026#2": {
+  "poles": 4,
+  "I_mod_freq_hz": 0.2998,
+  "I_mod_period_s": 3.34,
+  "slip_if_2sf": 0.003,
+  "rpm_if_2sf": 1495.5,
+  "vib_fs_hz": 98.825,
+  "vib_bin_hz": 0.0121,
+  "predicted_vib_peak_hz": 24.925,
+  "observed_vib_peak_hz": 25.599,
+  "mismatch_hz": 0.674,
+  "rpm_candidates_from_vib": [
+   1535.9
+  ],
+  "fs_uncertainty_note": "fs from row count / span; batch time-stamping gives ~0.1 % fs uncertainty (~0.05 Hz at 50 Hz)"
+ },
+ "24102026#3": {
+  "poles": 2,
+  "I_mod_freq_hz": 0.3772,
+  "I_mod_period_s": 2.65,
+  "slip_if_2sf": 0.00377,
+  "rpm_if_2sf": 2988.7,
+  "vib_fs_hz": 98.826,
+  "vib_bin_hz": 0.0121,
+  "predicted_vib_peak_hz": 49.014,
+  "observed_vib_peak_hz": 48.991,
+  "mismatch_hz": -0.024,
+  "rpm_candidates_from_vib": [
+   2939.4,
+   2990.1
+  ],
+  "fs_uncertainty_note": "fs from row count / span; batch time-stamping gives ~0.1 % fs uncertainty (~0.05 Hz at 50 Hz)"
+ }
+}

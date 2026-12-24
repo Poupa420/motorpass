@@ -1,0 +1,11 @@
+{
+  "date": "20261213",
+  "ambient_c": null,
+  "refused_reason": "motor energised before the day's ambient capture finished",
+  "source": "median of MAX6675 T_fan/T_shaft/T_cable before the first energise of the day",
+  "probe_medians_c": null,
+  "spread_c": null,
+  "n_samples": 0,
+  "window_s": 30.0,
+  "captured_at": "2026-12-13T15:54:58+03:00"
+}

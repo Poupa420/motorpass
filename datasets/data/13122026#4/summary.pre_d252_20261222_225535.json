@@ -1,0 +1,305 @@
+{
+  "motor_id": "13122026#4",
+  "completed_at": "2026-12-13T20:05:57+03:00",
+  "has_pump": false,
+  "pzem_source": "usb",
+  "bearings_condition": "both_new",
+  "calibration": {
+    "dated": "2026-12-13T15:57:44+03:00",
+    "n_loops": 9,
+    "a": 1.0127373617635347,
+    "b": 0.0
+  },
+  "tpqi": null,
+  "tpqi_v1_status": "LEGACY — not validated; superseded by tpqi_v2 (D-199)",
+  "tpqi_v2": {
+    "verdict": "NOT ASSESSABLE",
+    "reasons": [
+      "No-load speed gate (AR100-2025 §4.5.1) not applied — no speed sensor on this bench (R12).",
+      "No motor-specific reference (pre-rewind test of this unit, a new unit of the same model, or OEM loss data). AR100-2025 §3.2 judges a rewind against the ORIGINAL winding; generic per-kW tables vary ≥ 30 % between makers and cannot resolve a rewind defect (R8)."
+    ],
+    "gates": {
+      "insulation": {
+        "state": "PASS",
+        "ir_1min_mohm": 2000.0,
+        "min_mohm": 5.0,
+        "why": "IR1min 2000 MΩ ≥ 5 MΩ (AR100-2025 Table 4-2, ref IEEE 43 Table 3)"
+      }
+    },
+    "measured": {
+      "p_cfw_w": 334.0,
+      "u_p_cfw_w": 14.0,
+      "v_noload_v": 223.4,
+      "r_cold_ohm": 2.2,
+      "r_cold_temp_c": 16.25,
+      "r20_ohm": 2.2329,
+      "u_r20_ohm": 0.0619,
+      "specific_cfw_w_per_kw": 303.6
+    },
+    "comparison": null,
+    "tau": 0.15,
+    "method": "D-199 rewind equivalence (AR100-2025 §3.2; EASA/AEMT 2003)"
+  },
+  "cold_start_pf_capture": {
+    "pf_value": 0.53,
+    "capture_time_s_post_current_onset": 5.0,
+    "pf_register_age_ms": null,
+    "onset_delay_s_ssr_to_current": 0.945,
+    "target_s_post_onset": 5.0,
+    "note": "Capture anchored to the first current the PZEM reports, not the SSR command, per D-31. onset_delay_s is M1 → first reported current; D-179 rig measurement: it is dominated by the PZEM's own update (≈1.2 s refresh; relay → reading ≈2.2 s), not by SSR/motor physics, so the true time after energising is ≈ capture time + onset_delay_s."
+  },
+  "no_load_rpm_from_tachometer": null,
+  "i_nl_replaced_history": [],
+  "mechanical_observations": {
+    "hand_spin": "slight_drag",
+    "bearing_sound": "quiet",
+    "switch_caps_freshly_serviced": "unknown",
+    "radial_play": "no",
+    "axial_play": "no"
+  },
+  "diagnostics": {
+    "engine_version": "1.0",
+    "dated": "2026-12-20T06:14:31+03:00",
+    "ranked": [
+      {
+        "fault_id": "broken_rotor_bar",
+        "display_name": "Broken rotor bar (cage motor)",
+        "subsystem": "electrical",
+        "confidence": 40.0,
+        "matched_symptoms": [
+          "cycling_drift_max_pct=14.19 ↑ (Cycle-to-cycle starting variance (MCSA sidebands))"
+        ],
+        "exclusions_applied": [],
+        "plain_reasoning": "Broken rotor bar (cage motor) — 40%. Matched: cycling_drift_max_pct=14.19 ↑ (Cycle-to-cycle starting variance (MCSA sidebands)). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+        "citations": [
+          "Bonnett & Soukup, IEEE Trans IA vol-28 1992 (motor-current signature analysis) — broken rotor bars appear as slip-frequency sidebands and cycle-to-cycle starting variance."
+        ],
+        "evidence": "SINGLE-SIGNAL — rests on one symptom; screening flag only"
+      }
+    ],
+    "primitives": {
+      "r_ratio": null,
+      "r_ratio_dev_pct": null,
+      "i_nl_over_i_fl": null,
+      "pf_steady_state": 0.53,
+      "v_mains_mean": 223.27,
+      "rpm_noload": null,
+      "dT_t_fan_c": -3.25,
+      "dT_t_shaft_c": -0.5,
+      "dT_t_cable_c": 7.25,
+      "t_fan_localisation_c": -6.62,
+      "t_shaft_localisation_c": -2.5,
+      "t_cable_localisation_c": 9.12,
+      "heating_slope_max_c_per_min": 1.814,
+      "is_noload_only": false,
+      "vib_ratio": null,
+      "sound_ratio": 1.175,
+      "vib_broadband_rms_g": null,
+      "vib_crest_factor": null,
+      "vib_kurtosis": null,
+      "vib_band_rms_low_g": null,
+      "vib_band_rms_mid_g": null,
+      "vib_velocity_rms_mms": null,
+      "burst_dominant_verdict": null,
+      "cycling_drift_max_pct": 14.19,
+      "cycling_inrush_drift_pct": null,
+      "pi_band": "INTACT",
+      "cap_delta_run_pct": 3.29,
+      "hand_spin": "slight_drag",
+      "bearing_sound": "quiet",
+      "switch_caps_freshly_serviced": "unknown",
+      "radial_play": "no",
+      "axial_play": "no",
+      "has_pump": false,
+      "has_centrifugal_switch": false,
+      "provenance": {
+        "pf_steady_state": "ctx.pf_steady_state",
+        "dT_t_fan_c": "heating_operational.json.dT_t_fan_c (fan zone)",
+        "dT_t_shaft_c": "heating_operational.json.dT_t_shaft_c (shaft/bearing zone)",
+        "dT_t_cable_c": "heating_operational.json.dT_t_cable_c (junction zone)",
+        "t_fan_localisation_c": "dT_t1 − mean(dT_t2, dT_t3)",
+        "t_shaft_localisation_c": "dT_t2 − mean(dT_t1, dT_t3)",
+        "t_cable_localisation_c": "dT_t3 − mean(dT_t1, dT_t2)",
+        "is_noload_only": "heating_operational.json",
+        "heating_slope_max_c_per_min": "heating_operational.json (max slope over T_fan/T_shaft/T_cable)",
+        "vib_ratio": "ctx.installation_result.vib_ratio",
+        "sound_ratio": "ctx.installation_result.sound_ratio",
+        "cycling_drift_max_pct": "ctx.cycling_result.max_drift_pct",
+        "cycling_inrush_drift_pct": "ctx.cycling_result.inrush_drift_pct",
+        "pi_band": "ctx.pi_result.band",
+        "cap_delta_run_pct": "nameplate.run_cap_uf(_measured) — the RUN capacitor (inspection topology = 'PSC')",
+        "hand_spin": "ctx.hand_spin (operator input, D-37)",
+        "bearing_sound": "ctx.bearing_sound (operator input, D-37)",
+        "switch_caps_freshly_serviced": "ctx.switch_caps_freshly_serviced (operator input, D-38)",
+        "radial_play": "ctx.radial_play (operator input, D-39)",
+        "axial_play": "ctx.axial_play (operator input, D-39)",
+        "has_pump": "ctx.has_pump (motor-id screen operator input)",
+        "has_centrifugal_switch": "inspection.json topology = 'PSC'",
+        "v_mains_mean": "raw_operational.csv (mean V, V>50 samples)"
+      }
+    },
+    "tpqi_snapshot": null,
+    "plain_text": "Ranked diagnostic hypotheses (ordinal only):\n\nbroken_rotor_bar – 40% – Broken rotor bar (cage motor) — 40%. Matched: cycling_drift_max_pct=14.19 ↑ (Cycle-to-cycle starting variance (MCSA sidebands)). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+    "note": "Confidence numbers are ORDINAL RANKING AID, not calibrated probabilities. Every rule cites its source inline in app/diagnostics.py or is marked UNSOURCED. See DEVIATIONS_LOG D-37."
+  },
+  "diagnostics_plain_text": "Ranked diagnostic hypotheses (ordinal only):\n\nbroken_rotor_bar – 40% – Broken rotor bar (cage motor) — 40%. Matched: cycling_drift_max_pct=14.19 ↑ (Cycle-to-cycle starting variance (MCSA sidebands)). NOTE: confidence is ORDINAL RANKING AID, not a calibrated probability.",
+  "pi_test": {
+    "r_1min_mohm": 2000.0,
+    "r_10min_mohm": null,
+    "pi": null,
+    "band": "INTACT",
+    "test_voltage_v": 1000,
+    "verdict": "Winding INTACT — insulation ≥ 2000 MΩ at 1 min and ≥ 2000 MΩ at 3 min (IEEE 43 min 5 MΩ). No short to frame.",
+    "dated": "2026-12-13T19:06:42+03:00",
+    "ieee43_in_scope": true,
+    "scope_note": "",
+    "interpretability_note": "",
+    "r_3min_mohm": 2000.0,
+    "r_1min_over_range": true,
+    "r_3min_over_range": true,
+    "method": "ir_1min_3min"
+  },
+  "sub_b_efficiency": null,
+  "cycling_test": {
+    "cycles": [
+      {
+        "cycle_num": 1,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.54,
+        "steady_i_a": 3.543,
+        "steady_pf": 0.47,
+        "on_duration_s": 30.17,
+        "housing_c_start": 23.8,
+        "housing_c_end": 24.5
+      },
+      {
+        "cycle_num": 2,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.47,
+        "steady_i_a": 3.605,
+        "steady_pf": 0.47,
+        "on_duration_s": 30.51,
+        "housing_c_start": 24.5,
+        "housing_c_end": 25.8
+      },
+      {
+        "cycle_num": 3,
+        "inrush_i_a": null,
+        "starting_pf_5s": 0.47,
+        "steady_i_a": 3.605,
+        "steady_pf": 0.47,
+        "on_duration_s": 30.5,
+        "housing_c_start": 26.0,
+        "housing_c_end": 26.8
+      }
+    ],
+    "starting_pf_drift_pct": 14.19,
+    "inrush_drift_pct": null,
+    "steady_i_drift_pct": 1.73,
+    "max_drift_pct": 14.19,
+    "verdict": "BORDERLINE",
+    "plain_note": "Slight drift across cycles. Monitor over service — starting capacitor may be aging.",
+    "dated": "2026-12-13T19:15:25+03:00",
+    "starting_pf_within_resolution": false
+  },
+  "installation_test": {
+    "anchored": {
+      "condition": "anchored",
+      "vib_rms_mm_s": 3.9516835242099444,
+      "mic_level_adc": 4027.1703432545864,
+      "duration_s": 33.29698821800048,
+      "n_samples": 2992,
+      "housing_c_end": 31.75
+    },
+    "unanchored": {
+      "condition": "unanchored",
+      "vib_rms_mm_s": null,
+      "mic_level_adc": 4731.512589614803,
+      "duration_s": 33.26004526000179,
+      "n_samples": 1505,
+      "housing_c_end": 30.5
+    },
+    "vib_ratio": null,
+    "sound_ratio": 1.175,
+    "max_ratio": 1.175,
+    "verdict": "STABLE",
+    "plain_note": "Motor is well-behaved even in a bad install — vibration and sound stay similar with the bolts loose. Vibration was not measured in both phases (MPU failed or frozen) — verdict from sound only.",
+    "dated": "2026-12-18T20:24:23+03:00",
+    "basis": ""
+  },
+  "time_source": {
+    "probed_at": "2026-12-13T19:49:10+03:00",
+    "synced": true,
+    "drift_ms": null,
+    "last_sync": null,
+    "source": "NTP=active",
+    "raw": "               Local time: Sun 2026-12-13 11:49:10 EST\n           Universal time: Sun 2026-12-13 16:49:10 UTC\n                 RTC time: Sun 2026-12-13 16:49:09\n                Time zone: America/New_York (EST, -0500)\nSystem clock synchronized: yes\n              NTP service: active\n          RTC in local TZ: no\n"
+  },
+  "methodology": {
+    "sprint_number": 12,
+    "sprint_start": "2026-12-07",
+    "sprint_end": "2026-12-20",
+    "sprint_length_days": 14,
+    "kanban_state": "VERIFIED",
+    "kanban_wip_limit": 2,
+    "lean_waste_taxonomy": "DOWNTIME (8 wastes, Womack/Jones)",
+    "computed_at": "2026-12-13T20:05:57+03:00"
+  },
+  "skipped_pi": false,
+  "skipped_sub_b": false,
+  "skipped_cycling": false,
+  "skipped_installation": false,
+  "completion_tag": "core+optional-complete",
+  "protocol": {
+    "nameplate": {
+      "label": "Nameplate",
+      "state": "done"
+    },
+    "inspection": {
+      "label": "Pre-test inspection",
+      "state": "done"
+    },
+    "expert_grade": {
+      "label": "Expert blind grade",
+      "state": "done"
+    },
+    "resistance": {
+      "label": "Cold winding resistance",
+      "state": "done"
+    },
+    "coldstart_pf": {
+      "label": "Cold-start PF",
+      "state": "done"
+    },
+    "megger": {
+      "label": "Megger 1 + 3 min",
+      "state": "done"
+    },
+    "noload": {
+      "label": "No-load run",
+      "state": "done"
+    },
+    "operational": {
+      "label": "Operational run",
+      "state": "done"
+    },
+    "cycling": {
+      "label": "Cycling 3×",
+      "state": "done"
+    },
+    "installation": {
+      "label": "Sub-D bolted / finger-tight",
+      "state": "done"
+    },
+    "noload_sweep": {
+      "label": "Variac no-load sweep",
+      "state": "done"
+    },
+    "coastdown": {
+      "label": "Coast-down (scripts/coastdown_report.py)",
+      "state": "done"
+    }
+  },
+  "band_status": "FINAL — every protocol step done",
+  "recomputed_at": "2026-12-20T06:14:31+03:00"
+}

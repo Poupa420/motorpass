@@ -1,0 +1,42 @@
+{
+  "cycles": [
+    {
+      "cycle_num": 1,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.54,
+      "steady_i_a": 3.543,
+      "steady_pf": 0.47,
+      "on_duration_s": 30.17,
+      "housing_c_start": 23.8,
+      "housing_c_end": 24.5
+    },
+    {
+      "cycle_num": 2,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.47,
+      "steady_i_a": 3.605,
+      "steady_pf": 0.47,
+      "on_duration_s": 30.51,
+      "housing_c_start": 24.5,
+      "housing_c_end": 25.8
+    },
+    {
+      "cycle_num": 3,
+      "inrush_i_a": null,
+      "starting_pf_5s": 0.47,
+      "steady_i_a": 3.605,
+      "steady_pf": 0.47,
+      "on_duration_s": 30.5,
+      "housing_c_start": 26.0,
+      "housing_c_end": 26.8
+    }
+  ],
+  "starting_pf_drift_pct": 14.19,
+  "inrush_drift_pct": null,
+  "steady_i_drift_pct": 1.73,
+  "max_drift_pct": 14.19,
+  "verdict": "BORDERLINE",
+  "plain_note": "Slight drift across cycles. Monitor over service — starting capacitor may be aging.",
+  "dated": "2026-12-13T19:15:25+03:00",
+  "starting_pf_within_resolution": false
+}

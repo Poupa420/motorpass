@@ -1,0 +1,30 @@
+{
+  "motor_id": "",
+  "dated": "2026-12-13T19:49:02+03:00",
+  "test_kind": "HOT_INSTALLATION",
+  "trigger": "emergency_stop",
+  "duration_completed_s": 2198.554,
+  "duration_planned_s": null,
+  "completion_fraction": null,
+  "v_median": null,
+  "i_median": null,
+  "p_median": null,
+  "pf_median": null,
+  "t_fan_end": null,
+  "t_shaft_end": null,
+  "t_cable_end": null,
+  "tamb_end": null,
+  "vib_broadband_rms_g": null,
+  "vib_band_rms_low_g": null,
+  "raw_csv_path": null,
+  "raw_csv_truncated_at_row": null,
+  "raw_csv_bytes": null,
+  "operator_note": {
+    "reason": "other",
+    "description": "RESTARTING AFTER DISABELING CEILING SWEEP",
+    "severity": "informational",
+    "would_run_again": "yes"
+  },
+  "is_finding": true,
+  "finding_note": "EMERGENCY STOP button  captured_rows={'coldstart': 0, 'noload': 0, 'operational': 0, 'cycling': 450, 'pump': 0}"
+}

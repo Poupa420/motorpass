@@ -1,0 +1,53 @@
+{
+ "raw steel": {
+  "lines": 10,
+  "priced_lines": 8,
+  "priced_subtotal_TRY": 15006.64,
+  "unconfirmed_lines": 0,
+  "unpriced_lines": 2
+ },
+ "bought": {
+  "lines": 9,
+  "priced_lines": 4,
+  "priced_subtotal_TRY": 14926.22,
+  "unconfirmed_lines": 1,
+  "unpriced_lines": 5
+ },
+ "electrical": {
+  "lines": 17,
+  "priced_lines": 5,
+  "priced_subtotal_TRY": 3017.92,
+  "unconfirmed_lines": 1,
+  "unpriced_lines": 12
+ },
+ "owned": {
+  "lines": 2,
+  "priced_lines": 2,
+  "priced_subtotal_TRY": 0,
+  "unconfirmed_lines": 0,
+  "unpriced_lines": 0
+ },
+ "unpriced": [
+  "RHS 50x40x3, 0.5 m net -> 1 x 6 m",
+  "Round tube D28x2, hood (10.9 kg)",
+  "Hinges (3 hood, 2 door)",
+  "Fasteners, clamp bolts M6/M8/M10, lifting eyes, rivet nuts (lot)",
+  "Concrete C25 for inertia base + studs (lot)",
+  "Paint system, welding consumables, EPDM seal (lot)",
+  "MCB (main and control)",
+  "Contactor 32 A, 230 V coil",
+  "Lockable isolator 2P 40 A",
+  "Guard interlock switch 2NC",
+  "Push buttons, key switch, pilot lamps (set)",
+  "Motor socket, lead, terminals, PE braid, wire (lot)",
+  "Gas struts and ball studs (hood)",
+  "24 V DC supply",
+  "24 V relay, E-stop/interlock",
+  "Heat sink for SSR",
+  "USB isolator / hub",
+  "HMI / monitor 7-13 inch",
+  "Stack beacon D64"
+ ],
+ "labour_hours": "not set",
+ "delivered_total": "NOT STATED: unpriced lines, and freight, KKTC import charges and VAT treatment are not established"
+}

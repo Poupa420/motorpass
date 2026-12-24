@@ -1,0 +1,25 @@
+{
+  "anchored": {
+    "condition": "anchored",
+    "vib_rms_mm_s": 21.592259795805937,
+    "mic_level_adc": 6025.595860743575,
+    "duration_s": 33.224789995998435,
+    "n_samples": 2964,
+    "housing_c_end": 46.75
+  },
+  "unanchored": {
+    "condition": "unanchored",
+    "vib_rms_mm_s": 10.160063587151912,
+    "mic_level_adc": 28510.182675039097,
+    "duration_s": 33.071736375997716,
+    "n_samples": 2824,
+    "housing_c_end": 48.5
+  },
+  "vib_ratio": 0.471,
+  "sound_ratio": 4.732,
+  "max_ratio": 4.732,
+  "verdict": "UNSTABLE",
+  "plain_note": "Vibration / sound dramatically worse when loose. Motor will run rough in any imperfect install \u2014 should be corrected before return to service.",
+  "dated": "2026-10-24T18:27:47+03:00",
+  "d184_backfill": "2026-10-30T16:21:26+03:00: vibration recomputed from raw/YYYYMMDD_vib.csv (relay-ACK windows, app live_window_rms_mm_s, D-184 \u2265 80% clean-window rule); original kept in installation_test.pre_d184.json"
+}

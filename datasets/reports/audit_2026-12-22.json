@@ -1,0 +1,458 @@
+{
+  "motors": {
+    "13122026#1": {
+      "source": "direct-mains runs, R at class 155 °C",
+      "anchor_w": 390.2,
+      "strict_w": 142.05,
+      "sound_ratio_bg_corrected": 1.665,
+      "installation": {
+        "independent": "INDICATIVE SENSITIVE",
+        "app": "INDICATIVE SENSITIVE",
+        "vib": null,
+        "sound": 1.66
+      },
+      "coast_all_median_s": 3.0,
+      "coast_unique_median_s": 3.0,
+      "coast_duplicate_events": 0,
+      "wire_rise_operational_c": {
+        "T_fan": 6.25,
+        "T_shaft": 0.75,
+        "T_cable": -1.0
+      }
+    },
+    "13122026#2": {
+      "source": "direct-mains runs, R at class 180 °C",
+      "anchor_w": 622.2,
+      "strict_w": 379.56,
+      "sound_ratio_bg_corrected": 3.164,
+      "installation": {
+        "independent": "INCONCLUSIVE",
+        "app": "INCONCLUSIVE",
+        "vib": 0.899,
+        "sound": 3.162
+      },
+      "coast_all_median_s": 1.0,
+      "coast_unique_median_s": 1.0,
+      "coast_duplicate_events": 0,
+      "wire_rise_operational_c": {
+        "T_fan": 8.75,
+        "T_shaft": 3.25,
+        "T_cable": 0.25
+      }
+    },
+    "13122026#3": {
+      "source": "direct-mains runs, R at class 155 °C",
+      "anchor_w": 214.3,
+      "strict_w": 182.59,
+      "sound_ratio_bg_corrected": 1.223,
+      "installation": {
+        "independent": "INCONCLUSIVE",
+        "app": "INCONCLUSIVE",
+        "vib": 1.306,
+        "sound": 1.23
+      },
+      "coast_all_median_s": 2.5,
+      "coast_unique_median_s": 2.5,
+      "coast_duplicate_events": 0,
+      "wire_rise_operational_c": {
+        "T_fan": 10.0,
+        "T_shaft": 2.25,
+        "T_cable": 0.75
+      }
+    },
+    "13122026#4": {
+      "source": "variac sweep top 229.9 V, hot R 2.6 Ω measured",
+      "anchor_w": 394.02,
+      "strict_w": 357.52,
+      "sound_ratio_bg_corrected": 1.171,
+      "installation": {
+        "independent": "INDICATIVE STABLE",
+        "app": "INDICATIVE STABLE",
+        "vib": null,
+        "sound": 1.175
+      },
+      "coast_all_median_s": 4.5,
+      "coast_unique_median_s": 4.5,
+      "coast_duplicate_events": 0,
+      "wire_rise_operational_c": {
+        "T_fan": 6.5,
+        "T_shaft": -1.75,
+        "T_cable": -1.5
+      }
+    },
+    "24102026#1": {
+      "source": "direct-mains runs, R at class 155 °C",
+      "anchor_w": 411.0,
+      "strict_w": 156.03,
+      "installation": {
+        "independent": "STABLE",
+        "app": "STABLE",
+        "vib": 0.993,
+        "sound": 0.891
+      },
+      "coast_all_median_s": 2.5,
+      "coast_unique_median_s": 2.5,
+      "coast_duplicate_events": 0,
+      "wire_rise_operational_c": {
+        "T_fan": -2.0,
+        "T_shaft": -0.75,
+        "T_cable": 10.25
+      }
+    },
+    "24102026#2": {
+      "source": "direct-mains runs, R at class 180 °C",
+      "anchor_w": 631.0,
+      "strict_w": 369.69,
+      "installation": {
+        "independent": "INCONCLUSIVE",
+        "app": "INCONCLUSIVE",
+        "vib": 0.471,
+        "sound": 4.732
+      },
+      "coast_all_median_s": 1.0,
+      "coast_unique_median_s": 1.0,
+      "coast_duplicate_events": 0,
+      "wire_rise_operational_c": {
+        "T_fan": -0.5,
+        "T_shaft": 3.25,
+        "T_cable": 8.5
+      }
+    },
+    "24102026#3": {
+      "source": "direct-mains runs, R at class 155 °C",
+      "anchor_w": 223.2,
+      "strict_w": 193.78,
+      "installation": {
+        "independent": "INCONCLUSIVE",
+        "app": "INCONCLUSIVE",
+        "vib": 1.656,
+        "sound": 0.684
+      },
+      "coast_all_median_s": 3.25,
+      "coast_unique_median_s": 3.25,
+      "coast_duplicate_events": 0,
+      "wire_rise_operational_c": {
+        "T_fan": 0.25,
+        "T_shaft": 2.25,
+        "T_cable": 9.5
+      }
+    }
+  },
+  "checks": [
+    {
+      "check": "13122026#1 noload_loss.json input power (raw tail median vs app)",
+      "independent": 390.2,
+      "app": 383.6,
+      "tol": 11.70724390198646,
+      "pass": true
+    },
+    {
+      "check": "13122026#1 operational_loss.json input power (raw tail median vs app)",
+      "independent": 399.5,
+      "app": 399.5,
+      "tol": 11.985071518230257,
+      "pass": true
+    },
+    {
+      "check": "13122026#1 anchor P_in",
+      "independent": 390.2,
+      "app": 383.6,
+      "tol": 11.706,
+      "pass": true
+    },
+    {
+      "check": "13122026#1 strict lower bound",
+      "independent": 142.05,
+      "app": 135.44,
+      "tol": 11.706,
+      "pass": true
+    },
+    {
+      "check": "13122026#1 sound ratio from phone AVG dB",
+      "independent": 1.66,
+      "app": 1.66,
+      "tol": 0.002,
+      "pass": true
+    },
+    {
+      "check": "13122026#1 installation verdict",
+      "independent": "INDICATIVE SENSITIVE",
+      "app": "INDICATIVE SENSITIVE",
+      "pass": true
+    },
+    {
+      "check": "13122026#1 coast-down median",
+      "independent": 3.0,
+      "app": 3.0,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "check": "13122026#2 noload_loss.json input power (raw tail median vs app)",
+      "independent": 646.8,
+      "app": 646.8,
+      "tol": 19.404723009630498,
+      "pass": true
+    },
+    {
+      "check": "13122026#2 operational_loss.json input power (raw tail median vs app)",
+      "independent": 622.2,
+      "app": 622.2,
+      "tol": 18.664749577301944,
+      "pass": true
+    },
+    {
+      "check": "13122026#2 anchor P_in",
+      "independent": 622.2,
+      "app": 622.2,
+      "tol": 18.666,
+      "pass": true
+    },
+    {
+      "check": "13122026#2 strict lower bound",
+      "independent": 379.56,
+      "app": 379.54,
+      "tol": 18.666,
+      "pass": true
+    },
+    {
+      "check": "13122026#2 sound ratio from phone AVG dB",
+      "independent": 3.162,
+      "app": 3.162,
+      "tol": 0.002,
+      "pass": true
+    },
+    {
+      "check": "13122026#2 installation verdict",
+      "independent": "INCONCLUSIVE",
+      "app": "INCONCLUSIVE",
+      "pass": true
+    },
+    {
+      "check": "13122026#2 coast-down median",
+      "independent": 1.0,
+      "app": 1.0,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "check": "13122026#3 noload_loss.json input power (raw tail median vs app)",
+      "independent": 234.6,
+      "app": 234.6,
+      "tol": 7.037174347774214,
+      "pass": true
+    },
+    {
+      "check": "13122026#3 operational_loss.json input power (raw tail median vs app)",
+      "independent": 214.3,
+      "app": 214.3,
+      "tol": 6.4291943515955055,
+      "pass": true
+    },
+    {
+      "check": "13122026#3 anchor P_in",
+      "independent": 214.3,
+      "app": 214.3,
+      "tol": 6.429,
+      "pass": true
+    },
+    {
+      "check": "13122026#3 strict lower bound",
+      "independent": 182.59,
+      "app": 182.58,
+      "tol": 6.429,
+      "pass": true
+    },
+    {
+      "check": "13122026#3 sound ratio from phone AVG dB",
+      "independent": 1.23,
+      "app": 1.23,
+      "tol": 0.002,
+      "pass": true
+    },
+    {
+      "check": "13122026#3 installation verdict",
+      "independent": "INCONCLUSIVE",
+      "app": "INCONCLUSIVE",
+      "pass": true
+    },
+    {
+      "check": "13122026#3 coast-down median",
+      "independent": 2.5,
+      "app": 2.5,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "check": "13122026#4 anchor P_in",
+      "independent": 394.02,
+      "app": 394.02,
+      "tol": 11.820599999999999,
+      "pass": true
+    },
+    {
+      "check": "13122026#4 strict lower bound",
+      "independent": 357.52,
+      "app": 357.52,
+      "tol": 11.820599999999999,
+      "pass": true
+    },
+    {
+      "check": "13122026#4 sound ratio from phone AVG dB",
+      "independent": 1.175,
+      "app": 1.175,
+      "tol": 0.002,
+      "pass": true
+    },
+    {
+      "check": "13122026#4 installation verdict",
+      "independent": "INDICATIVE STABLE",
+      "app": "INDICATIVE STABLE",
+      "pass": true
+    },
+    {
+      "check": "13122026#4 coast-down median",
+      "independent": 4.5,
+      "app": 4.5,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "check": "24102026#1 noload_loss.json input power (raw tail median vs app)",
+      "independent": 411.0,
+      "app": 414.1,
+      "tol": 12.330124771112585,
+      "pass": true
+    },
+    {
+      "check": "24102026#1 operational_loss.json input power (raw tail median vs app)",
+      "independent": 423.2,
+      "app": 423.2,
+      "tol": 12.696813614837588,
+      "pass": true
+    },
+    {
+      "check": "24102026#1 anchor P_in",
+      "independent": 411.0,
+      "app": 414.1,
+      "tol": 12.33,
+      "pass": true
+    },
+    {
+      "check": "24102026#1 strict lower bound",
+      "independent": 156.03,
+      "app": 159.62,
+      "tol": 12.33,
+      "pass": true
+    },
+    {
+      "check": "24102026#1 installation verdict",
+      "independent": "STABLE",
+      "app": "STABLE",
+      "pass": true
+    },
+    {
+      "check": "24102026#1 coast-down median",
+      "independent": 2.5,
+      "app": 2.5,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "check": "24102026#2 noload_loss.json input power (raw tail median vs app)",
+      "independent": 631.0,
+      "app": 630.0,
+      "tol": 18.92916459266223,
+      "pass": true
+    },
+    {
+      "check": "24102026#2 operational_loss.json input power (raw tail median vs app)",
+      "independent": 660.7,
+      "app": 660.7,
+      "tol": 19.8219278850307,
+      "pass": true
+    },
+    {
+      "check": "24102026#2 anchor P_in",
+      "independent": 631.0,
+      "app": 630.0,
+      "tol": 18.93,
+      "pass": true
+    },
+    {
+      "check": "24102026#2 strict lower bound",
+      "independent": 369.69,
+      "app": 369.9,
+      "tol": 18.93,
+      "pass": true
+    },
+    {
+      "check": "24102026#2 installation verdict",
+      "independent": "INCONCLUSIVE",
+      "app": "INCONCLUSIVE",
+      "pass": true
+    },
+    {
+      "check": "24102026#2 coast-down median",
+      "independent": 1.0,
+      "app": 1.0,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "check": "24102026#3 noload_loss.json input power (raw tail median vs app)",
+      "independent": 223.2,
+      "app": 224.0,
+      "tol": 6.694535247950688,
+      "pass": true
+    },
+    {
+      "check": "24102026#3 operational_loss.json input power (raw tail median vs app)",
+      "independent": 224.9,
+      "app": 224.9,
+      "tol": 6.746191136964774,
+      "pass": true
+    },
+    {
+      "check": "24102026#3 anchor P_in",
+      "independent": 223.2,
+      "app": 224.0,
+      "tol": 6.696,
+      "pass": true
+    },
+    {
+      "check": "24102026#3 strict lower bound",
+      "independent": 193.78,
+      "app": 194.51,
+      "tol": 6.696,
+      "pass": true
+    },
+    {
+      "check": "24102026#3 installation verdict",
+      "independent": "INCONCLUSIVE",
+      "app": "INCONCLUSIVE",
+      "pass": true
+    },
+    {
+      "check": "24102026#3 coast-down median",
+      "independent": 3.25,
+      "app": 3.25,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "check": "13122026#2 excess over class best",
+      "independent": 228.2,
+      "app": null,
+      "tol": 0.5,
+      "pass": null
+    },
+    {
+      "check": "13122026#4 excess over class best",
+      "independent": 0.0,
+      "app": null,
+      "tol": 0.5,
+      "pass": null
+    }
+  ]
+}

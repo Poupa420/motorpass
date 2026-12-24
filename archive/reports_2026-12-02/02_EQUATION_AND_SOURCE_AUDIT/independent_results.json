@@ -1,0 +1,919 @@
+{
+ "E1_ct_clamp": {
+  "points_clamp_A": [
+   2.52,
+   3.92,
+   7.14,
+   8.89
+  ],
+  "pzem_per_turn_A": [
+   2.4977,
+   3.8736,
+   7.0296,
+   8.6782
+  ],
+  "ratio_clamp_over_pzem": [
+   1.0089,
+   1.012,
+   1.0157,
+   1.0244
+  ],
+  "through_origin_gain": 1.0195,
+  "residual_pct_through_origin": [
+   1.05,
+   0.74,
+   0.38,
+   -0.48
+  ],
+  "two_param_fit": [
+   1.0287,
+   -0.0607
+  ],
+  "residual_pct_two_param": [
+   -0.45,
+   0.1,
+   0.43,
+   -0.26
+  ],
+  "leave_one_out_pct": [
+   1.1,
+   0.83,
+   0.57,
+   -0.98
+  ],
+  "note": "Same 4 points are used to FIT and to judge the fit (in-sample). The 0.44 % figure is the 2-parameter fit residual; data for motors #2/#3 and #1's later runs use the through-origin gain, whose worst in-sample residual is larger. Clamp-meter model/accuracy is not recorded."
+ },
+ "E2_tc_rest": {
+  "window": [
+   "2026-10-24 14:20:52.458000+03:00",
+   "2026-10-24 14:40:55.934000+03:00"
+  ],
+  "n_rows": 5948,
+  "probe_medians_C": {
+   "T_fan": 30.25,
+   "T_shaft": 29.5,
+   "T_cable": 29.25
+  },
+  "median_offsets_from_mean_C": {
+   "T_fan": 0.58,
+   "T_shaft": -0.17,
+   "T_cable": -0.42
+  },
+  "spread_median_C": 1.0,
+  "spread_p95_C": 1.5,
+  "spread_max_C": 2.25,
+  "note": "Agreement among three probes in one ambient; a common bias is invisible. Bundle criterion '<= 2.25 C' equals the observed max (criterion set after seeing the data)."
+ },
+ "motor_runs": {
+  "24102026#1": {
+   "nameplate": {
+    "p_rated_kw": 1.5,
+    "i_rated_a": 10.0,
+    "speed_rpm": 2890.0,
+    "insulation_class": "F",
+    "run_cap_uf_nameplate": 40.0,
+    "run_cap_uf_measured": 37.7
+   },
+   "runs": {
+    "noload": {
+     "n": 84,
+     "V": 229.4,
+     "I": 8.888891006924117,
+     "P": 414.0529175824618,
+     "PF": 0.2,
+     "Thous_max": 37.25,
+     "P_over_VIPF": 1.0147824692439313
+    },
+    "operational": {
+     "n": 150,
+     "V": 229.3,
+     "I": 8.856945917665406,
+     "P": 420.700966273064,
+     "PF": 0.21,
+     "Thous_max": 44.375,
+     "P_over_VIPF": 0.9877464405314109
+    },
+    "cycling": {
+     "n": 136,
+     "V": 229.4,
+     "I": 8.874051266878404,
+     "P": 418.4353571057795,
+     "PF": 0.21,
+     "Thous_max": 44.0,
+     "P_over_VIPF": 0.9796749678435169
+    }
+   }
+  },
+  "24102026#2": {
+   "nameplate": {
+    "p_rated_kw": 1.5,
+    "i_rated_a": 10.0,
+    "speed_rpm": 1400.0,
+    "insulation_class": "",
+    "run_cap_uf_nameplate": 50.0,
+    "run_cap_uf_measured": 45.4
+   },
+   "runs": {
+    "noload": {
+     "n": 56,
+     "V": 223.5,
+     "I": 8.427499700006623,
+     "P": 630.8702006762132,
+     "PF": 0.33,
+     "Thous_max": 29.0,
+     "P_over_VIPF": 1.009581973983162
+    },
+    "operational": {
+     "n": 150,
+     "V": 223.3,
+     "I": 8.531038038951525,
+     "P": 658.7825056171586,
+     "PF": 0.35,
+     "Thous_max": 36.75,
+     "P_over_VIPF": 0.9892350931506518
+    },
+    "cycling": {
+     "n": 136,
+     "V": 223.4,
+     "I": 8.55686598345857,
+     "P": 652.4161438570891,
+     "PF": 0.34,
+     "Thous_max": 42.5,
+     "P_over_VIPF": 1.004995415426196
+    }
+   }
+  },
+  "24102026#3": {
+   "nameplate": {
+    "p_rated_kw": 0.74,
+    "i_rated_a": 4.6,
+    "speed_rpm": 2800.0,
+    "insulation_class": "F",
+    "run_cap_uf_nameplate": 20.0,
+    "run_cap_uf_measured": 13.7
+   },
+   "runs": {
+    "noload": {
+     "n": 28,
+     "V": 226.1,
+     "I": 1.915685831397433,
+     "P": 222.545124479441,
+     "PF": 0.515,
+     "Thous_max": 26.25,
+     "P_over_VIPF": 0.9996244852765919
+    },
+    "operational": {
+     "n": 150,
+     "V": 226.1,
+     "I": 1.938625124216188,
+     "P": 224.2726514694954,
+     "PF": 0.51,
+     "Thous_max": 35.5,
+     "P_over_VIPF": 1.0028832604444526
+    },
+    "cycling": {
+     "n": 139,
+     "V": 226.2,
+     "I": 1.9417403368212045,
+     "P": 218.04222625946295,
+     "PF": 0.5,
+     "Thous_max": 40.0,
+     "P_over_VIPF": 0.9953102287685068
+    }
+   }
+  }
+ },
+ "E3_E4_repeatability": {
+  "P_in_per_kW_by_run": {
+   "24102026#1": [
+    276.0,
+    280.5,
+    279.0
+   ],
+   "24102026#2": [
+    420.6,
+    439.2,
+    434.9
+   ],
+   "24102026#3": [
+    300.7,
+    303.1,
+    294.7
+   ]
+  },
+  "pooled_within_sd_W_per_kW": 6.3,
+  "between_motor_sd_W_per_kW": 83.0,
+  "ratio": 13.2,
+  "note": "R-free anchor (P_in, no copper subtraction). All repeats are same-day, same mounting, minutes apart, one cold-R: short-term repeatability, not reproducibility. Motors differ in poles (#2 is 4-pole), rating and capacitor, so 'between-motor' spread is not a rewind-quality spread."
+ },
+ "E5_capacitors": {
+  "24102026#1": {
+   "nameplate_json": [
+    40.0,
+    37.7
+   ],
+   "inspection_json": [
+    40.0,
+    37.7
+   ],
+   "dev_pct_vs_nameplate_json": -5.7,
+   "topology_recorded": "cap_start_cap_run",
+   "start_cap": "yes",
+   "centrifugal_switch": "n_a"
+  },
+  "24102026#2": {
+   "nameplate_json": [
+    50.0,
+    45.4
+   ],
+   "inspection_json": [
+    40.0,
+    45.4
+   ],
+   "dev_pct_vs_nameplate_json": -9.2,
+   "topology_recorded": "cap_start",
+   "start_cap": "n_a",
+   "centrifugal_switch": "n_a"
+  },
+  "24102026#3": {
+   "nameplate_json": [
+    20.0,
+    13.7
+   ],
+   "inspection_json": [
+    20.0,
+    13.7
+   ],
+   "dev_pct_vs_nameplate_json": -31.5,
+   "topology_recorded": "cap_start",
+   "start_cap": "n_a",
+   "centrifugal_switch": "n_a"
+  }
+ },
+ "E6_installation": {
+  "24102026#1": {
+   "stored_vib_ratio": 0.993,
+   "stored_sound_ratio": 0.891,
+   "stored_dB": [
+    78.4,
+    77.4
+   ],
+   "recomputed_ratio": 1.004,
+   "windows": [
+    {
+     "start": "2026-10-24 17:25:20.591000+03:00",
+     "end": "2026-10-24 17:25:54.812000+03:00",
+     "n": 2988,
+     "frozen": false,
+     "rms_g": 0.18046,
+     "subwindow_rms_g_median": 0.18253,
+     "subwindow_rms_g_iqr": [
+      0.17969,
+      0.18611
+     ]
+    },
+    {
+     "start": "2026-10-24 17:28:23.371000+03:00",
+     "end": "2026-10-24 17:28:57.831000+03:00",
+     "n": 3005,
+     "frozen": false,
+     "rms_g": 0.18115,
+     "subwindow_rms_g_median": 0.1803,
+     "subwindow_rms_g_iqr": [
+      0.17778,
+      0.18524
+     ]
+    }
+   ]
+  },
+  "24102026#2": {
+   "stored_vib_ratio": 0.471,
+   "stored_sound_ratio": 4.732,
+   "stored_dB": [
+    75.6,
+    89.1
+   ],
+   "recomputed_ratio": 0.531,
+   "windows": [
+    {
+     "start": "2026-10-24 18:23:20.789000+03:00",
+     "end": "2026-10-24 18:23:55.409000+03:00",
+     "n": 3022,
+     "frozen": false,
+     "rms_g": 0.69102,
+     "subwindow_rms_g_median": 0.69577,
+     "subwindow_rms_g_iqr": [
+      0.67062,
+      0.71763
+     ]
+    },
+    {
+     "start": "2026-10-24 18:27:02.389000+03:00",
+     "end": "2026-10-24 18:27:36.809000+03:00",
+     "n": 2959,
+     "frozen": false,
+     "rms_g": 0.36693,
+     "subwindow_rms_g_median": 0.34537,
+     "subwindow_rms_g_iqr": [
+      0.31215,
+      0.41694
+     ]
+    }
+   ]
+  },
+  "24102026#3": {
+   "stored_vib_ratio": 1.656,
+   "stored_sound_ratio": 0.684,
+   "stored_dB": [
+    76.6,
+    73.3
+   ],
+   "recomputed_ratio": 1.712,
+   "windows": [
+    {
+     "start": "2026-10-24 19:29:08.565000+03:00",
+     "end": "2026-10-24 19:29:42.804000+03:00",
+     "n": 2987,
+     "frozen": false,
+     "rms_g": 0.05307,
+     "subwindow_rms_g_median": 0.05414,
+     "subwindow_rms_g_iqr": [
+      0.0533,
+      0.05496
+     ]
+    },
+    {
+     "start": "2026-10-24 19:31:22.964000+03:00",
+     "end": "2026-10-24 19:31:57.185000+03:00",
+     "n": 2964,
+     "frozen": false,
+     "rms_g": 0.09083,
+     "subwindow_rms_g_median": 0.09027,
+     "subwindow_rms_g_iqr": [
+      0.08695,
+      0.09207
+     ]
+    }
+   ]
+  }
+ },
+ "E7_floors": {
+  "24102026#1": {
+   "noload_run": {
+    "P_in": 414.1,
+    "I": 8.889,
+    "R_cold": 2.2,
+    "T_cold": 35.0,
+    "T_upper": 155.0,
+    "Cu_upper_W": 251.2,
+    "strict_W": 159.4,
+    "best_W": 238.8,
+    "strict_if_R-0.1": 170.9,
+    "strict_if_R+0.1": 148.0
+   },
+   "lowest_run": {
+    "P_in": 414.1,
+    "I": 8.889,
+    "R_cold": 2.2,
+    "T_cold": 35.0,
+    "T_upper": 155.0,
+    "Cu_upper_W": 251.2,
+    "strict_W": 159.4,
+    "best_W": 238.8,
+    "strict_if_R-0.1": 170.9,
+    "strict_if_R+0.1": 148.0
+   }
+  },
+  "24102026#2": {
+   "noload_run": {
+    "P_in": 630.9,
+    "I": 8.427,
+    "R_cold": 2.3,
+    "T_cold": 28.25,
+    "T_upper": 180.0,
+    "Cu_upper_W": 257.7,
+    "strict_W": 368.0,
+    "best_W": 467.1,
+    "strict_if_R-0.1": 379.2,
+    "strict_if_R+0.1": 356.8
+   },
+   "lowest_run": {
+    "P_in": 630.9,
+    "I": 8.427,
+    "R_cold": 2.3,
+    "T_cold": 28.25,
+    "T_upper": 180.0,
+    "Cu_upper_W": 257.7,
+    "strict_W": 368.0,
+    "best_W": 467.1,
+    "strict_if_R-0.1": 379.2,
+    "strict_if_R+0.1": 356.8
+   }
+  },
+  "24102026#3": {
+   "noload_run": {
+    "P_in": 222.5,
+    "I": 1.916,
+    "R_cold": 5.1,
+    "T_cold": 25.5,
+    "T_upper": 155.0,
+    "Cu_upper_W": 28.0,
+    "strict_W": 192.7,
+    "best_W": 203.8,
+    "strict_if_R-0.1": 193.2,
+    "strict_if_R+0.1": 192.1
+   },
+   "lowest_run": {
+    "P_in": 218.0,
+    "I": 1.942,
+    "R_cold": 5.1,
+    "T_cold": 25.5,
+    "T_upper": 155.0,
+    "Cu_upper_W": 28.8,
+    "strict_W": 187.5,
+    "best_W": 197.7,
+    "strict_if_R-0.1": 188.0,
+    "strict_if_R+0.1": 186.9
+   }
+  }
+ },
+ "E8_phase": {
+  "24102026#1": {
+   "S_VA": 2039.1,
+   "Q_var": 1996.6,
+   "W_per_deg": 34.85,
+   "deg_to_erase_strict": 4.57,
+   "PF_quantisation_W": 10.2
+  },
+  "24102026#2": {
+   "S_VA": 1883.5,
+   "Q_var": 1774.8,
+   "W_per_deg": 30.98,
+   "deg_to_erase_strict": 11.88,
+   "PF_quantisation_W": 9.4
+  },
+  "24102026#3": {
+   "S_VA": 433.1,
+   "Q_var": 371.6,
+   "W_per_deg": 6.49,
+   "deg_to_erase_strict": 29.71,
+   "PF_quantisation_W": 2.2
+  }
+ },
+ "E9_trip_replay": {
+  "segments": [
+   {
+    "start": "14:40:55",
+    "motor_guess": "24102026#1",
+    "V_med": 235.6,
+    "I_max_A": 10.3,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 157,
+    "would_trip_2frames": true
+   },
+   {
+    "start": "14:42:00",
+    "motor_guess": "24102026#1",
+    "V_med": 235.6,
+    "I_max_A": 10.28,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 295,
+    "would_trip_2frames": true
+   },
+   {
+    "start": "14:43:42",
+    "motor_guess": "24102026#1",
+    "V_med": 235.6,
+    "I_max_A": 10.27,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 173,
+    "would_trip_2frames": true
+   },
+   {
+    "start": "14:44:42",
+    "motor_guess": "24102026#1",
+    "V_med": 235.7,
+    "I_max_A": 10.28,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 109,
+    "would_trip_2frames": true
+   },
+   {
+    "start": "14:46:50",
+    "motor_guess": "24102026#1",
+    "V_med": 235.6,
+    "I_max_A": 10.3,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 352,
+    "would_trip_2frames": true
+   },
+   {
+    "start": "14:50:35",
+    "motor_guess": "24102026#1",
+    "V_med": 196.5,
+    "I_max_A": 9.05,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:21:10",
+    "motor_guess": "24102026#1",
+    "V_med": 229.3,
+    "I_max_A": 8.98,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:26:32",
+    "motor_guess": "24102026#1",
+    "V_med": 224.8,
+    "I_max_A": 8.91,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:27:11",
+    "motor_guess": "24102026#1",
+    "V_med": 229.5,
+    "I_max_A": null,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:27:22",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": 8.93,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:27:36",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": null,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:29:20",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": 8.99,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:30:40",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": 8.98,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:32:13",
+    "motor_guess": "24102026#1",
+    "V_med": 229.5,
+    "I_max_A": 8.99,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "15:34:31",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": 9.0,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "16:50:52",
+    "motor_guess": "24102026#1",
+    "V_med": 229.3,
+    "I_max_A": 9.0,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "16:57:52",
+    "motor_guess": "24102026#1",
+    "V_med": 229.3,
+    "I_max_A": 8.93,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "17:01:36",
+    "motor_guess": "24102026#1",
+    "V_med": 229.3,
+    "I_max_A": 9.0,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "17:02:15",
+    "motor_guess": "24102026#1",
+    "V_med": 229.2,
+    "I_max_A": 8.98,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "17:14:25",
+    "motor_guess": "24102026#1",
+    "V_med": 229.3,
+    "I_max_A": 9.01,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "17:22:04",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": 8.99,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "17:23:05",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": 8.98,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "17:24:06",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": 8.98,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "17:25:20",
+    "motor_guess": "24102026#1",
+    "V_med": 229.3,
+    "I_max_A": 8.98,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "17:28:23",
+    "motor_guess": "24102026#1",
+    "V_med": 229.4,
+    "I_max_A": 9.0,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:06:51",
+    "motor_guess": "24102026#2",
+    "V_med": 223.6,
+    "I_max_A": 8.49,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:10:26",
+    "motor_guess": "24102026#2",
+    "V_med": 223.5,
+    "I_max_A": 8.48,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:12:54",
+    "motor_guess": "24102026#2",
+    "V_med": 223.5,
+    "I_max_A": 8.48,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:13:11",
+    "motor_guess": "24102026#2",
+    "V_med": 223.3,
+    "I_max_A": 8.59,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:17:54",
+    "motor_guess": "24102026#2",
+    "V_med": 223.4,
+    "I_max_A": 8.61,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:18:54",
+    "motor_guess": "24102026#2",
+    "V_med": 223.4,
+    "I_max_A": 8.61,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:19:54",
+    "motor_guess": "24102026#2",
+    "V_med": 223.4,
+    "I_max_A": 8.61,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:21:16",
+    "motor_guess": "24102026#2",
+    "V_med": 223.4,
+    "I_max_A": 8.61,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:22:00",
+    "motor_guess": "24102026#2",
+    "V_med": 223.3,
+    "I_max_A": 8.62,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:22:57",
+    "motor_guess": "24102026#2",
+    "V_med": 223.4,
+    "I_max_A": 8.63,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:23:20",
+    "motor_guess": "24102026#2",
+    "V_med": 223.3,
+    "I_max_A": 8.63,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "18:27:02",
+    "motor_guess": "24102026#2",
+    "V_med": 223.4,
+    "I_max_A": 8.69,
+    "I_N": 10.0,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "19:17:11",
+    "motor_guess": "24102026#3",
+    "V_med": 226.2,
+    "I_max_A": 1.92,
+    "I_N": 4.6,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "19:20:50",
+    "motor_guess": "24102026#3",
+    "V_med": 226.1,
+    "I_max_A": 1.92,
+    "I_N": 4.6,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "19:21:05",
+    "motor_guess": "24102026#3",
+    "V_med": 226.1,
+    "I_max_A": 3.28,
+    "I_N": 4.6,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "19:25:33",
+    "motor_guess": "24102026#3",
+    "V_med": 226.1,
+    "I_max_A": 3.02,
+    "I_N": 4.6,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "19:26:34",
+    "motor_guess": "24102026#3",
+    "V_med": 226.2,
+    "I_max_A": 1.95,
+    "I_N": 4.6,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "19:27:34",
+    "motor_guess": "24102026#3",
+    "V_med": 226.2,
+    "I_max_A": 4.01,
+    "I_N": 4.6,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "19:29:08",
+    "motor_guess": "24102026#3",
+    "V_med": 226.2,
+    "I_max_A": 1.95,
+    "I_N": 4.6,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   },
+   {
+    "start": "19:31:22",
+    "motor_guess": "24102026#3",
+    "V_med": 226.2,
+    "I_max_A": 3.36,
+    "I_N": 4.6,
+    "max_consecutive_over_IN": 0,
+    "would_trip_2frames": false
+   }
+  ],
+  "n_would_trip": 5,
+  "note": "Software rule replay only (gain 1.0195 applied). Says nothing about SSR switching, latency, or SSR failure mode (SSRs commonly fail short)."
+ },
+ "NEW_variac_steps_motor1": {
+  "points": [
+   {
+    "V": 178.4,
+    "I": 2.604,
+    "P": 144.5,
+    "PF": 0.31,
+    "n": 295
+   },
+   {
+    "V": 196.4,
+    "I": 3.999,
+    "P": 192.6,
+    "PF": 0.25,
+    "n": 161
+   },
+   {
+    "V": 220.3,
+    "I": 7.226,
+    "P": 327.1,
+    "PF": 0.21,
+    "n": 212
+   },
+   {
+    "V": 229.0,
+    "I": 8.8,
+    "P": 413.9,
+    "PF": 0.21,
+    "n": 122
+   }
+  ],
+  "rot_W_at_R35C": [
+   129.6,
+   157.4,
+   212.2,
+   243.5
+  ],
+  "fit_rot_vs_V2": [
+   0.005471661964217243,
+   -48.733589111408925
+  ],
+  "intercept_W": -48.7,
+  "dlnI_dlnV": 4.91,
+  "note": "Recorded 14:50-14:53 while the CT was calibrated (motor #1, uncoupled). All points > 0.7 V_rated, so IEEE 114 F&W intercept is NOT RESOLVED (negative). Strong saturation: I ~ V^n."
+ }
+}

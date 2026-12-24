@@ -1,0 +1,6 @@
+body{font-family:"DejaVu Sans",sans-serif;font-size:10pt;line-height:1.35;margin:0;color:#0E0E10}
+h1{font-size:15pt;border-bottom:3px solid #F9A800;padding-bottom:3px} h2{font-size:12pt;margin-top:14px;color:#383E42}
+table{border-collapse:collapse;width:100%;margin:6px 0;page-break-inside:auto} tr{page-break-inside:avoid}
+th,td{border:1px solid #9aa;padding:4px 5px;vertical-align:top;text-align:left} th{background:#383E42;color:#fff}
+td{height:1.4em} code{font-size:9pt} header,#title-block-header{display:none}
+@page{size:A4;margin:12mm}

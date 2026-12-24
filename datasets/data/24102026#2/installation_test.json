@@ -1,0 +1,26 @@
+{
+  "anchored": {
+    "condition": "anchored",
+    "vib_rms_mm_s": 21.592259795805937,
+    "mic_level_adc": 6025.595860743575,
+    "duration_s": 33.224789995998435,
+    "n_samples": 2964,
+    "housing_c_end": 46.75
+  },
+  "unanchored": {
+    "condition": "unanchored",
+    "vib_rms_mm_s": 10.160063587151912,
+    "mic_level_adc": 28510.182675039097,
+    "duration_s": 33.071736375997716,
+    "n_samples": 2824,
+    "housing_c_end": 48.5
+  },
+  "vib_ratio": 0.471,
+  "sound_ratio": 4.732,
+  "max_ratio": 4.732,
+  "verdict": "INCONCLUSIVE",
+  "plain_note": "Vibration and sound disagree on how much worse the motor is when loose — no installation verdict (R8). Both ratios are kept.",
+  "dated": "2026-10-24T18:27:47+03:00",
+  "basis": "channels disagree: vibration STABLE (0.47), sound UNSTABLE (4.73)",
+  "d184_backfill": "2026-10-30T16:21:26+03:00: vibration recomputed from raw/YYYYMMDD_vib.csv (relay-ACK windows, app live_window_rms_mm_s, D-184 ≥ 80% clean-window rule); original kept in installation_test.pre_d184.json"
+}

@@ -1,0 +1,16 @@
+{
+  "r_1min_mohm": 2000.0,
+  "r_10min_mohm": null,
+  "pi": null,
+  "band": "INTACT",
+  "test_voltage_v": 1000,
+  "verdict": "Winding INTACT — insulation ≥ 2000 MΩ at 1 min and ≥ 2000 MΩ at 3 min (IEEE 43 min 5 MΩ). No short to frame.",
+  "dated": "2026-12-13T16:12:19+03:00",
+  "ieee43_in_scope": true,
+  "scope_note": "",
+  "interpretability_note": "",
+  "r_3min_mohm": 2000.0,
+  "r_1min_over_range": true,
+  "r_3min_over_range": true,
+  "method": "ir_1min_3min"
+}

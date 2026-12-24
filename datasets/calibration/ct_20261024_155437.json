@@ -1,0 +1,59 @@
+{
+  "n_loops": 9,
+  "a": 1.0195241252780376,
+  "b": 0.0,
+  "dated": "2026-10-24T14:54:28+03:00",
+  "clamp_readings": [
+    {
+      "kktc_time": "2026-10-24T14:51:01.524+03:00",
+      "millis": 1809573,
+      "pzem_a": 22.479,
+      "i_age_ms": 183,
+      "V": 178.4,
+      "P": 1265.7,
+      "PF": 0.32,
+      "clamp_a": 2.52,
+      "load_note": "NA",
+      "n_loops": 9
+    },
+    {
+      "kktc_time": "2026-10-24T14:52:07.523+03:00",
+      "millis": 1875580,
+      "pzem_a": 34.862,
+      "i_age_ms": 191,
+      "V": 196.4,
+      "P": 1687.1,
+      "PF": 0.25,
+      "clamp_a": 3.92,
+      "load_note": "NA",
+      "n_loops": 9
+    },
+    {
+      "kktc_time": "2026-10-24T14:52:40.743+03:00",
+      "millis": 1908798,
+      "pzem_a": 63.266,
+      "i_age_ms": 9,
+      "V": 220.3,
+      "P": 2869.7,
+      "PF": 0.21,
+      "clamp_a": 7.14,
+      "load_note": "NA",
+      "n_loops": 9
+    },
+    {
+      "kktc_time": "2026-10-24T14:53:39.264+03:00",
+      "millis": 1967315,
+      "pzem_a": 78.104,
+      "i_age_ms": 124,
+      "V": 228.9,
+      "P": 3677.5,
+      "PF": 0.21,
+      "clamp_a": 8.89,
+      "load_note": "NA",
+      "n_loops": 9
+    }
+  ],
+  "unit_label": "004T-100A",
+  "pzem_a_is_raw": true,
+  "clamp_position": "single_conductor"
+}

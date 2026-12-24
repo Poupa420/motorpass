@@ -1,0 +1,15 @@
+{
+  "date": "20261024",
+  "ambient_c": 29.5,
+  "refused_reason": null,
+  "source": "median of MAX6675 T_fan/T_shaft/T_cable before the first energise of the day",
+  "probe_medians_c": [
+    30.25,
+    29.5,
+    29.25
+  ],
+  "spread_c": 1.0,
+  "n_samples": 150,
+  "window_s": 30.0,
+  "captured_at": "2026-10-24T14:21:22+03:00"
+}

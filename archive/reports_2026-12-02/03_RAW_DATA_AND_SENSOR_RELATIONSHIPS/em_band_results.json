@@ -1,0 +1,74 @@
+{
+ "24102026#1": {
+  "main_run": {
+   "fs": 98.57,
+   "rms_mg": 188.5,
+   "em_alias_band_share": 0.442,
+   "rms_without_em_mg": 140.8
+  },
+  "installation": {
+   "anchored": {
+    "fs": 99.0,
+    "rms_mg": 182.3,
+    "em_alias_band_share": 0.434,
+    "rms_without_em_mg": 137.2
+   },
+   "unanchored": {
+    "fs": 98.87,
+    "rms_mg": 182.4,
+    "em_alias_band_share": 0.58,
+    "rms_without_em_mg": 118.1
+   },
+   "ratio_total": 1.001,
+   "ratio_without_em_band": 0.861
+  }
+ },
+ "24102026#2": {
+  "main_run": {
+   "fs": 98.82,
+   "rms_mg": 701.6,
+   "em_alias_band_share": 0.788,
+   "rms_without_em_mg": 323.3
+  },
+  "installation": {
+   "anchored": {
+    "fs": 98.82,
+    "rms_mg": 693.8,
+    "em_alias_band_share": 0.796,
+    "rms_without_em_mg": 313.6
+   },
+   "unanchored": {
+    "fs": 98.84,
+    "rms_mg": 349.1,
+    "em_alias_band_share": 0.602,
+    "rms_without_em_mg": 220.2
+   },
+   "ratio_total": 0.503,
+   "ratio_without_em_band": 0.702
+  }
+ },
+ "24102026#3": {
+  "main_run": {
+   "fs": 98.83,
+   "rms_mg": 53.5,
+   "em_alias_band_share": 0.43,
+   "rms_without_em_mg": 40.4
+  },
+  "installation": {
+   "anchored": {
+    "fs": 98.72,
+    "rms_mg": 53.9,
+    "em_alias_band_share": 0.436,
+    "rms_without_em_mg": 40.5
+   },
+   "unanchored": {
+    "fs": 98.14,
+    "rms_mg": 92.7,
+    "em_alias_band_share": 0.35,
+    "rms_without_em_mg": 74.7
+   },
+   "ratio_total": 1.72,
+   "ratio_without_em_band": 1.844
+  }
+ }
+}

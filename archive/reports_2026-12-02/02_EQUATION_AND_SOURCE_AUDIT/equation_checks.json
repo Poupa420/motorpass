@@ -1,0 +1,158 @@
+[
+ {
+  "eq": "EQ-01",
+  "what": "R 2.0 \u03a9 @20 \u00b0C \u2192 75 \u00b0C",
+  "app": 2.432220039292731,
+  "independent": 2.432220039292731,
+  "tol": 1e-06,
+  "match": true
+ },
+ {
+  "eq": "EQ-09",
+  "what": "r_hot(2.2 \u03a9, 155 \u00b0C, cold 35 \u00b0C)",
+  "app": 3.1795918367346943,
+  "independent": 3.1795918367346943,
+  "tol": 0.001,
+  "match": true
+ },
+ {
+  "eq": "EQ-39",
+  "what": "R20 from 5.1 \u03a9 @25.5 \u00b0C",
+  "app": 4.992115384615384,
+  "independent": 4.992115384615384,
+  "tol": 0.001,
+  "match": true
+ },
+ {
+  "eq": "EQ-02",
+  "what": "signature",
+  "app": "(wire_diameter_mm: 'float', mean_turn_length_m: 'float', n_turns_est: 'int', rho_ohm_m: 'float' = 1.724e-08) -> 'float'",
+  "note": "inspected only (inputs need turn data not on record)"
+ },
+ {
+  "eq": "EQ-10/43",
+  "what": "I\u00b2R(T): 4.6 A, R20 1.0 \u03a9, 115 \u00b0C",
+  "app": 29.05862475442043,
+  "independent": 29.05862475442043,
+  "tol": 1e-06,
+  "match": true
+ },
+ {
+  "eq": "EQ-11",
+  "what": "Q from S,P (independent)",
+  "app": 1996.4127229137366,
+  "independent": 1996.4127229137366,
+  "tol": 1e-06,
+  "match": true
+ },
+ {
+  "eq": "EQ-37",
+  "what": "10 dB step \u2192 pressure ratio",
+  "app": 3.162277660168379,
+  "independent": 3.1622776601683795,
+  "tol": 1e-09,
+  "match": true
+ },
+ {
+  "eq": "EQ-36",
+  "what": "50 Hz sine 0.1 g pk \u2192 velocity mm/s RMS",
+  "app": 2.208025765375303,
+  "independent": 2.208025765375303,
+  "tol": 0.05,
+  "match": true
+ },
+ {
+  "eq": "EQ-25",
+  "what": "broadband RMS vs numpy",
+  "app": 0.05226,
+  "independent": 0.052258896756517216,
+  "tol": 1e-05,
+  "match": true
+ },
+ {
+  "eq": "EQ-26",
+  "what": "crest factor vs numpy",
+  "app": 3.963,
+  "independent": 3.9630683416752386,
+  "tol": 0.006,
+  "match": true
+ },
+ {
+  "eq": "EQ-27",
+  "what": "kurtosis vs scipy (Pearson)",
+  "app": 3.076,
+  "independent": 3.076381841481206,
+  "tol": 0.002,
+  "match": true
+ },
+ {
+  "eq": "EQ-14",
+  "what": "drift of [10, 10.5, 9.5]",
+  "app": 10.0,
+  "independent": 10.0,
+  "tol": 1e-09,
+  "match": true
+ },
+ {
+  "eq": "EQ-29",
+  "what": "Kendall tau-b with ties vs scipy",
+  "app": 0.7857142857142858,
+  "independent": 0.7857142857142858,
+  "tol": 1e-09,
+  "match": true
+ },
+ {
+  "eq": "EQ-19",
+  "what": "\u03c4 recovered from synthetic (true 900 s)",
+  "app": 900.4447518815681,
+  "independent": 900.0,
+  "tol": 30.0,
+  "match": true
+ },
+ {
+  "eq": "EQ-41",
+  "what": "strict rotational (before meter allowance) motor #1",
+  "app": 162.92,
+  "independent": 162.92323356734695,
+  "tol": 0.6,
+  "match": true
+ },
+ {
+  "eq": "EQ-42/23",
+  "what": "F&W intercept (true 25 W)",
+  "app": 24.999999999999993,
+  "independent": 24.999999999999968,
+  "tol": 0.05,
+  "match": true
+ },
+ {
+  "eq": "EQ-45",
+  "what": "160 W \u00d7 1000 h",
+  "app": 160.0,
+  "independent": 160.0,
+  "tol": 1e-09,
+  "match": true
+ },
+ {
+  "eq": "EQ-49",
+  "what": "\u0394P for 1\u00b0 at motor #1 (Q\u00b7\u0394\u03c6)",
+  "app": 34.84397524354995,
+  "independent": 34.84397524354995,
+  "tol": 0.05,
+  "match": true
+ },
+ {
+  "eq": "EQ-49",
+  "what": "exact vs first-order for 1\u00b0",
+  "exact_W": 34.78,
+  "first_order_W": 34.84
+ },
+ {
+  "eq": "EQ-21",
+  "what": "\u03b8 components sum (algebraic identity = 0)",
+  "app": 0.0,
+  "independent": 0.0,
+  "tol": 1e-09,
+  "match": true
+ }
+]

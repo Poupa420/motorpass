@@ -1,0 +1,60 @@
+file,generation,kind,rows,span_h,channels,dead_or_removed_channels,rate_hz,motor,energised_rows,rpm_nonzero_rows,nan_frac_T
+20260709.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,179,0.01,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES,RPM;SOUND;FLOW;FLOWPULSES;TAMB,5.1,,,,
+20260709_vib.csv,old (vib),vibration ~100 Hz,3477,0.01,millis;ax1;ay1;az1;ax2;ay2;az2,-,98.9,,,,
+20260710.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,5500,23.75,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES,RPM;SOUND;FLOW;FLOWPULSES;TAMB,0.1,,,,
+20260710_vib.csv,old (vib),vibration ~100 Hz,109172,23.75,millis;ax1;ay1;az1;ax2;ay2;az2,-,1.3,,,,
+20260711.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,111332,7.47,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES,RPM;SOUND;FLOW;FLOWPULSES;TAMB,4.1,,,,
+20260711_vib.csv,old (vib),vibration ~100 Hz,2201975,7.47,millis;ax1;ay1;az1;ax2;ay2;az2,-,81.9,,,,
+20260712.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,283,0.02,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES,RPM;SOUND;FLOW;FLOWPULSES;TAMB,5.0,,,,
+20260712_vib.csv,old (vib),vibration ~100 Hz,5586,0.02,millis;ax1;ay1;az1;ax2;ay2;az2,-,99.0,,,,
+20260713.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,436,0.02,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES,RPM;SOUND;FLOW;FLOWPULSES;TAMB,5.0,,,,
+20260713_vib.csv,old (vib),vibration ~100 Hz,8593,0.02,millis;ax1;ay1;az1;ax2;ay2;az2,-,98.6,,,,
+20260714.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,0,0.0,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES,RPM;SOUND;FLOW;FLOWPULSES;TAMB,,,,,
+20260714_vib.csv,old (vib),vibration ~100 Hz,80627,0.41,millis;ax1;ay1;az1;ax2;ay2;az2,-,54.8,,,,
+20260718.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,40581,6.23,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES,RPM;SOUND;FLOW;FLOWPULSES;TAMB,1.8,,,,
+20260718_vib.csv,old (vib),vibration ~100 Hz,704149,6.23,millis;ax1;ay1;az1;ax2;ay2;az2,-,31.4,,,,
+20260719.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,32854,8.73,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES;V_INA;I_INA,RPM;SOUND;FLOW;FLOWPULSES;V_INA;I_INA;TAMB,1.0,,,,
+20260719_vib.csv,old (vib),vibration ~100 Hz,407847,8.73,millis;ax1;ay1;az1;ax2;ay2;az2,-,13.0,,,,
+20260723.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,11931,0.68,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES;V_INA;I_INA,RPM;SOUND;FLOW;FLOWPULSES;V_INA;I_INA;TAMB,4.9,,,,
+20260723_vib.csv,old (vib),vibration ~100 Hz,96298,0.68,millis;ax1;ay1;az1;ax2;ay2;az2,-,39.4,,,,
+20260724.csv.gz,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,47520,3.15,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES;V_INA;I_INA,RPM;SOUND;FLOW;FLOWPULSES;V_INA;I_INA;TAMB,4.2,,,,
+20260724_vib.csv.gz,old (vib),vibration ~100 Hz,451872,3.15,millis;ax1;ay1;az1;ax2;ay2;az2,-,39.9,,,,
+20260725.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,29849,2.64,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES;V_INA;I_INA,RPM;SOUND;FLOW;FLOWPULSES;V_INA;I_INA;TAMB,3.1,,,,
+20260725_vib.csv,old (vib),vibration ~100 Hz,281431,2.64,millis;ax1;ay1;az1;ax2;ay2;az2,-,29.6,,,,
+20260726.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,19191,2.65,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES;V_INA;I_INA,RPM;SOUND;FLOW;FLOWPULSES;V_INA;I_INA;TAMB,2.0,,,,
+20260726_vib.csv,old (vib),vibration ~100 Hz,183574,2.65,millis;ax1;ay1;az1;ax2;ay2;az2,-,19.3,,,,
+20260803.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,0,0.0,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES;V_INA;I_INA,RPM;SOUND;FLOW;FLOWPULSES;V_INA;I_INA;TAMB,,,,,
+20260803_vib.csv,old (vib),vibration ~100 Hz,0,0.0,millis;ax1;ay1;az1;ax2;ay2;az2,-,,,,,
+20260805.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,0,0.0,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES;V_INA;I_INA,RPM;SOUND;FLOW;FLOWPULSES;V_INA;I_INA;TAMB,,,,,
+20260805_vib.csv,old (vib),vibration ~100 Hz,0,0.0,millis;ax1;ay1;az1;ax2;ay2;az2,-,,,,,
+20260823.csv,"old (Mega PZEM, RPM/SOUND/FLOW fields)",slow stream 5 Hz,43051,2.63,millis;V;I_pzem;P;PF;HZ;RPM;T1;T2;T3;TAMB;SOUND;FLOW;FLOWPULSES;V_INA;I_INA,RPM;SOUND;FLOW;FLOWPULSES;V_INA;I_INA;TAMB,4.6,,,,
+20260823_vib.csv,old (vib),vibration ~100 Hz,372494,2.63,millis;ax1;ay1;az1;ax2;ay2;az2,-,39.4,,,,
+20260830.csv,old (vib),slow stream 5 Hz,22951,2.71,millis;V;I_pzem;P;PF;HZ;T_fan;T_shaft;T_cable;TAMB;FLOW;FLOWPULSES,FLOW;FLOWPULSES;TAMB,2.4,,,,
+20260830_vib.csv,old (vib),vibration ~100 Hz,154552,2.7,millis;ax1;ay1;az1;ax2;ay2;az2,-,15.9,,,,
+20260912.csv,"new (D-155+, PC-read PZEM, ages)",slow stream 5 Hz,15065,1.54,millis;V;I_pzem;P;PF;HZ;T_fan;T_shaft;T_cable;TAMB;V_age_ms;I_age_ms;P_age_ms;PF_age_ms;HZ_age_ms,TAMB,2.7,,,,
+20260912_vib.csv,old (vib),vibration ~100 Hz,92932,1.54,millis;ax1;ay1;az1;ax2;ay2;az2,-,16.7,,,,
+20261024.csv,"new (D-155+, PC-read PZEM, ages)",slow stream 5 Hz,56042,5.24,millis;V;I_pzem;P;PF;HZ;T_fan;T_shaft;T_cable;TAMB;V_age_ms;I_age_ms;P_age_ms;PF_age_ms;HZ_age_ms,TAMB,3.0,,,,
+20261024_pzem.csv,"new (D-155+, PC-read PZEM, ages)",PZEM frames 5 Hz,51142,4.9,pc_mono_s;V;I_pzem;P;E_Wh;HZ;PF;alarm;latency_ms,-,2.9,,,,
+20261024_vib.csv,"new (D-155+, PC-read PZEM, ages)",vibration ~100 Hz,1093830,5.24,millis;ax1;ay1;az1;ax2;ay2;az2,-,58.0,,,,
+24102026#1/raw_coldstart.csv,new (2026-10-24),motor run,104,0.002,t_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,GAMAK 1.5 kW 2890.0 rpm,93.0,,0.08
+24102026#1/raw_cycling.csv,new (2026-10-24),motor run,447,0.008,cycle;t_on_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,GAMAK 1.5 kW 2890.0 rpm,434.0,,0.033
+24102026#1/raw_noload.csv,new (2026-10-24),motor run,398,0.014,t_s;V;I;P;PF;T_fan;T_shaft;T_cable;state,,,GAMAK 1.5 kW 2890.0 rpm,99.0,,0.007
+24102026#1/raw_operational.csv,new (2026-10-24),motor run,1816,0.067,t_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,GAMAK 1.5 kW 2890.0 rpm,1805.0,,0.004
+24102026#2/raw_coldstart.csv,new (2026-10-24),motor run,34,0.002,t_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,UNKNOWN 1.5 kW 1400.0 rpm,31.0,,0.0
+24102026#2/raw_cycling.csv,new (2026-10-24),motor run,445,0.008,cycle;t_on_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,UNKNOWN 1.5 kW 1400.0 rpm,433.0,,0.0
+24102026#2/raw_noload.csv,new (2026-10-24),motor run,81,0.002,t_s;V;I;P;PF;T_fan;T_shaft;T_cable;state,,,UNKNOWN 1.5 kW 1400.0 rpm,73.0,,0.0
+24102026#2/raw_operational.csv,new (2026-10-24),motor run,1187,0.067,t_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,UNKNOWN 1.5 kW 1400.0 rpm,1182.0,,0.0
+24102026#3/raw_coldstart.csv,new (2026-10-24),motor run,37,0.002,t_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,KAILSEN 0.74 kW 2800.0 rpm,31.0,,0.0
+24102026#3/raw_cycling.csv,new (2026-10-24),motor run,447,0.008,cycle;t_on_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,KAILSEN 0.74 kW 2800.0 rpm,431.0,,0.0
+24102026#3/raw_noload.csv,new (2026-10-24),motor run,41,0.002,t_s;V;I;P;PF;T_fan;T_shaft;T_cable;state,,,KAILSEN 0.74 kW 2800.0 rpm,34.0,,0.0
+24102026#3/raw_operational.csv,new (2026-10-24),motor run,1187,0.067,t_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,KAILSEN 0.74 kW 2800.0 rpm,1183.0,,0.0
+23082026#2/raw_coldstart.csv,"old (archived, D-172)",motor run,6783,0.063,t_s;V;I;P;PF;RPM;T1;T2;T3,,,unknown 2.2 kW ? rpm,31.0,28.0,0.0
+23082026#2/raw_cycling.csv,"old (archived, D-172)",motor run,840,0.008,cycle;t_on_s;V;I;P;PF;RPM;T1;T2;T3,,,unknown 2.2 kW ? rpm,786.0,42.0,0.0
+23082026#2/raw_noload.csv,"old (archived, D-172)",motor run,296,0.017,t_s;V;I;P;PF;RPM;T1;T2;T3;state,,,unknown 2.2 kW ? rpm,287.0,0.0,0.0
+23082026#2/raw_operational.csv,"old (archived, D-172)",motor run,1185,0.067,t_s;V;I;P;PF;RPM;T1;T2;T3;SOUND,,,unknown 2.2 kW ? rpm,1181.0,6.0,0.0
+23082026#3/raw_coldstart.csv,"old (archived, D-172)",motor run,79,0.0,t_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,UNKNOWN 1.5 kW ? rpm,0.0,,0.0
+24072026#1/raw_coldstart.csv,"old (archived, D-172)",motor run,24054,0.002,t_s;V;I;P;PF;RPM;T1;T2;T3,,,GAMAK 1.5 kW 2890.0 rpm,24.0,52.0,0.0
+24072026#1/raw_cycling.csv,"old (archived, D-172)",motor run,896,0.008,cycle;t_on_s;V;I;P;PF;RPM;T1;T2;T3,,,GAMAK 1.5 kW 2890.0 rpm,736.0,0.0,0.0
+24072026#1/raw_noload.csv,"old (archived, D-172)",motor run,1459,0.082,t_s;V;I;P;PF;RPM;T1;T2;T3;state,,,GAMAK 1.5 kW 2890.0 rpm,1448.0,0.0,0.0
+24072026#1/raw_operational.csv,"old (archived, D-172)",motor run,175810,0.084,t_s;V;I;P;PF;RPM;T1;T2;T3;SOUND,,,GAMAK 1.5 kW 2890.0 rpm,93489.0,792.0,0.0
+30082026#4/raw_coldstart.csv,"old (archived, D-172)",motor run,5894,0.033,t_s;V;I;P;PF;T_fan;T_shaft;T_cable,,,UNKNOWN 1.1 kW ? rpm,0.0,,0.0

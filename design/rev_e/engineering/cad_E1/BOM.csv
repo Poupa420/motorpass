@@ -1,0 +1,44 @@
+category,description,qty,unit,unit_TRY,line_TRY,status,source
+raw steel,"RHS 100x50x4, 3.7 m net -> 1 x 6 m",6,m,467.1,2802.6,PUBLISHED (excl. KDV),https://kutuprofilfiyatlari.com.tr/pdf/kutu-profil-fiyat-listesi.pdf
+raw steel,"RHS 50x40x3, 0.5 m net -> 1 x 6 m",6,m,,,UNPRICED,
+raw steel,"RHS 60x40x3, 3.8 m net -> 1 x 6 m",6,m,230.65,1383.9,PUBLISHED (excl. KDV),https://kutuprofilfiyatlari.com.tr/pdf/kutu-profil-fiyat-listesi.pdf
+raw steel,"RHS 80x40x3, 3.0 m net -> 1 x 6 m",6,m,281.55,1689.3,PUBLISHED (excl. KDV),https://kutuprofilfiyatlari.com.tr/pdf/kutu-profil-fiyat-listesi.pdf
+raw steel,"SHS 16x16x1.5, 1.2 m net -> 1 x 6 m",6,m,,,UNPRICED,
+raw steel,"SHS 30x30x2, 5.6 m net -> 2 x 6 m",12,m,96.85,1162.2,PUBLISHED (excl. KDV),https://kutuprofilfiyatlari.com.tr/pdf/kutu-profil-fiyat-listesi.pdf
+raw steel,"SHS 40x40x2, 9.6 m net -> 2 x 6 m",12,m,127.0,1524.0,PUBLISHED (excl. KDV),https://kutuprofilfiyatlari.com.tr/pdf/kutu-profil-fiyat-listesi.pdf
+raw steel,"SHS 50x50x3, 4.5 m net -> 1 x 6 m",6,m,230.65,1383.9,PUBLISHED (excl. KDV),https://kutuprofilfiyatlari.com.tr/pdf/kutu-profil-fiyat-listesi.pdf
+raw steel,"Sheet, plate and flat (net mass + 15 % offcut), priced at the DKP sheet rate",121.5,kg,48.66,5912.19,PUBLISHED (excl. KDV),https://www.yakupyilmazboru.com/dkp-sac-fiyatlari
+raw steel,"Round tube D28x2, hood (10.9 kg)",1,lot,,,UNPRICED,
+raw steel,"Perforated sheet 1.5, hood rear slope",1,sheet,1020.0,1020.0,PUBLISHED (excl. KDV),https://kutuprofilfiyatlari.com.tr/delikli-sac-fiyatlari/
+bought,"Rubber buffer D50x40 M10, 80 N/mm, band 75-85 (load test required)",4,pc,115.0,460.0,PUBLISHED (not stated),https://kaucukmarket.com/magaza/titresim-sonumleyiciler/dtp-tek-tarafi-civatali-takoz-kaucuk-takoz/5040mm-m10-dtp-tek-tarafi-civatali-titresim-takozu/
+bought,"Levelling foot M16 (6 frame, 4 tower)",10,pc,656.64,6566.4,PUBLISHED - UNCONFIRMED (incl. KDV (search snippet)),https://www.e-tekerlek.com/makine-denge-ayagi-cap80-m16x120mm-mda-80-16
+bought,"Polycarbonate 4 mm, 205x305 cm sheet",1,pc,7881.45,7881.45,PUBLISHED (excl. KDV 20%),https://www.reklammalzemesi.com/4mm-seffaf-uv-li-solid-polikarbon-levha-205cmx305cm
+bought,"Hinges (3 hood, 2 door)",5,pc,,,UNPRICED,
+bought,Pull handle,1,pc,18.37,18.37,PUBLISHED (not stated),https://kibrishirdavat.com.tr/genel-hirdavat/kulplar/kulp
+bought,"Fasteners, clamp bolts M6/M8/M10, lifting eyes, rivet nuts (lot)",1,pc,,,UNPRICED,
+bought,Concrete C25 for inertia base + studs (lot),1,pc,,,UNPRICED,
+bought,"Paint system, welding consumables, EPDM seal (lot)",1,pc,,,UNPRICED,
+electrical,RCCB 2P 40 A 30 mA type A,1,pc,2063.77,2063.77,PUBLISHED (not stated),"https://www.akakce.com/kacak-akim-rolesi/40a-30ma,2.html"
+electrical,MCB (main and control),2,pc,,,UNPRICED,
+electrical,"Contactor 32 A, 230 V coil",1,pc,,,UNPRICED,
+electrical,Lockable isolator 2P 40 A,1,pc,,,UNPRICED,
+electrical,E-stop mushroom,1,pc,222.0,222.0,PUBLISHED - UNCONFIRMED (not stated),https://www.elektromarketim.com/gwest-a5-01zs-q-40mm-serisi-kalici-acil-stop-mantar-buton
+electrical,Guard interlock switch 2NC,1,pc,,,UNPRICED,
+electrical,"Push buttons, key switch, pilot lamps (set)",1,pc,,,UNPRICED,
+electrical,DIN rail 1 m,2,pc,80.0,160.0,PUBLISHED (not stated in list),https://cetinkayapano.com/wp-content/uploads/2026/09/EYLUL_2026_TURKCE-FIYAT-KATALOGU_V14.pdf
+electrical,"Slotted duct 40x40, m",3,pc,125.5,376.5,PUBLISHED (not stated in list),https://cetinkayapano.com/wp-content/uploads/2026/09/EYLUL_2026_TURKCE-FIYAT-KATALOGU_V14.pdf
+electrical,Cable gland M20,7,pc,27.95,195.65,PUBLISHED (not stated in list),https://cetinkayapano.com/wp-content/uploads/2026/09/EYLUL_2026_TURKCE-FIYAT-KATALOGU_V14.pdf
+electrical,"Motor socket, lead, terminals, PE braid, wire (lot)",1,pc,,,UNPRICED,
+bought,Gas struts and ball studs (hood),2,pc,,,UNPRICED,
+electrical,24 V DC supply,1,pc,,,UNPRICED,
+electrical,"24 V relay, E-stop/interlock",1,pc,,,UNPRICED,
+electrical,Heat sink for SSR,1,pc,,,UNPRICED,
+electrical,USB isolator / hub,1,pc,,,UNPRICED,
+electrical,HMI / monitor 7-13 inch,1,pc,,,UNPRICED,
+electrical,Stack beacon D64,1,pc,,,UNPRICED,
+owned,"Arduino Mega, PZEM-004T v3, 3x MAX6675 + probes, MPU6050, SSR-25DA",1,pc,0,0,OWNED,
+owned,"Multimeter, clamp meter, insulation tester, variac, laptop",1,pc,0,0,OWNED,
+bought,Braked castor 110 mm,4,pc,,,UNPRICED,
+bought,PE tank about 65 L with lid,1,pc,,,UNPRICED,
+bought,"Hoses DN32/DN25, unions, ball valve, gate valve, tee (lot)",1,pc,,,UNPRICED,
+bought,Over-centre docking latch,2,pc,,,UNPRICED,

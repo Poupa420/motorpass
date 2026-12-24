@@ -1,0 +1,26 @@
+{
+  "anchored": {
+    "condition": "anchored",
+    "vib_rms_mm_s": 15.36484555876045,
+    "mic_level_adc": 8912.509381337459,
+    "duration_s": 33.16078258900052,
+    "n_samples": 2980,
+    "housing_c_end": 33.0
+  },
+  "unanchored": {
+    "condition": "unanchored",
+    "vib_rms_mm_s": 13.80583997179701,
+    "mic_level_adc": 28183.82931264455,
+    "duration_s": 33.32310351200067,
+    "n_samples": 2699,
+    "housing_c_end": 32.5
+  },
+  "vib_ratio": 0.899,
+  "sound_ratio": 3.162,
+  "max_ratio": 3.162,
+  "verdict": "INCONCLUSIVE",
+  "plain_note": "Vibration and sound disagree on how much worse the motor is when loose — no installation verdict (R8). Both ratios are kept.",
+  "dated": "2026-12-18T20:24:20+03:00",
+  "basis": "channels disagree: vibration STABLE (0.90), sound UNSTABLE (3.16)",
+  "sound_source": "phone AVG dB 79.0 bolted / 89.0 unbolted (D-250; the app entry was the MAX — kept in installation_test.pre_d250.json)"
+}

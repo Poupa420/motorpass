@@ -1,0 +1,27 @@
+{
+  "manufacturer": "GAMAK",
+  "p_rated_kw": 1.5,
+  "v_rated_v": 230.0,
+  "i_rated_a": 10.0,
+  "speed_rpm": 2890.0,
+  "f_rated_hz": 50.0,
+  "insulation_class": "F",
+  "pf_nameplate": null,
+  "duty": "",
+  "ip_rating": "",
+  "run_cap_uf_nameplate": 40.0,
+  "run_cap_uf_measured": 37.7,
+  "run_cap_delta_pct": -5.7,
+  "wire_gauge_mm": 0.7,
+  "wire_gauge_mm_min": 0.7,
+  "wire_gauge_mm_max": 0.7,
+  "wire_gauge_mm_raw": "0,70",
+  "r_nominal_ohm": 2.2,
+  "has_pump": false,
+  "bearings_condition": "both_old",
+  "na_flags": {
+    "eff_nameplate_pct": true,
+    "pf": true,
+    "duty": true
+  }
+}

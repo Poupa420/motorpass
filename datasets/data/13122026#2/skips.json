@@ -1,0 +1,6 @@
+{
+  "noload_sweep": {
+    "reason": "Operator decision on the shop day (13 Dec 2026, relayed to Claude in the session): 'I WILL DO VARIAC ONLY FOR [motor #4]'. Retest of an already-characterised motor; strict bound comes from the direct-mains runs instead (D-252)",
+    "dated": "2026-12-20T06:14:15+03:00"
+  }
+}

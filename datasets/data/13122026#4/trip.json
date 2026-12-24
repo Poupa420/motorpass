@@ -1,0 +1,12 @@
+[
+  {
+    "at": "2026-12-13T19:34:29.480+03:00",
+    "reason": "voltage 243.1 V above the ceiling 223.4 V (measured mains / nameplate)",
+    "step": "HOT_INSTALLATION"
+  },
+  {
+    "at": "2026-12-13T19:36:14.326+03:00",
+    "reason": "voltage 227.4 V above the ceiling 223.4 V (measured mains / nameplate)",
+    "step": "HOT_INSTALLATION"
+  }
+]

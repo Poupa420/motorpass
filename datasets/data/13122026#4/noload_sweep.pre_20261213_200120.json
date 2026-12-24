@@ -1,0 +1,83 @@
+{
+  "motor_id": "13122026#4",
+  "dated": "2026-12-13T19:46:20+03:00",
+  "method": "IEEE 114-2010 \u00a77.3.3 variable-voltage no-load test, stator-I\u00b2R only (D-210)",
+  "v_ceiling_v": 223.4,
+  "ceiling_source": "measured mains: min of 223.4, 230.0 V",
+  "points": [
+    {
+      "v": 219.6,
+      "i": 2.7338845080806617,
+      "p": 350.0808006869481,
+      "t_housing_c": 30.5
+    },
+    {
+      "v": 213.1,
+      "i": 2.315342661738499,
+      "p": 329.3084321334427,
+      "t_housing_c": 30.0
+    },
+    {
+      "v": 207.5,
+      "i": 2.1018801311534516,
+      "p": 316.90802577051585,
+      "t_housing_c": 29.75
+    },
+    {
+      "v": 197.8,
+      "i": 1.9668484829183135,
+      "p": 307.6414789103795,
+      "t_housing_c": 29.75
+    },
+    {
+      "v": 187.4,
+      "i": 1.9584090049036176,
+      "p": 291.47143903422176,
+      "t_housing_c": 30.25
+    },
+    {
+      "v": 178.3,
+      "i": 2.0270500927564794,
+      "p": 279.290459099677,
+      "t_housing_c": 30.25
+    },
+    {
+      "v": 167.7,
+      "i": 1.9849652290565278,
+      "p": 233.32343551296546,
+      "t_housing_c": 30.25
+    }
+  ],
+  "rejected_unsteady": [],
+  "end_reason": "current rose 2.09 A vs 1.98 A while voltage fell \u2014 minimum-current point reached (IEEE 114 \u00a77.3.3); sweep ended",
+  "r_cold_ohm": 2.2,
+  "r_cold_temp_c": 16.25,
+  "insulation_class": "F",
+  "hot_r_ohm": 2.4,
+  "hot_r_seconds_after_off": 10.0,
+  "current_power_source": "PZEM, CT-calibrated via app.corrections, fresh frames only (D-150)",
+  "separation": {
+    "label": "no-load rotational loss = core + friction & windage + backward-field rotor I\u00b2R (single-phase; only stator I\u00b2R subtracted \u2014 no locked-rotor test, R12)",
+    "v_top_v": 219.6,
+    "i_top_a": 2.7338845080806617,
+    "p_in_top_w": 350.08,
+    "r_best_ohm": 2.325,
+    "rotational_best_w": 332.7,
+    "r_upper_ohm": 2.4,
+    "r_upper_source": "hot R measured right after the run (multimeter)",
+    "rotational_strict_w": 332.14,
+    "u_meter_w": 1.02,
+    "headline_lower_bound_w": 330.11,
+    "fit": null,
+    "p_fw_w": null,
+    "p_fw_ci95": null,
+    "p_fw_status": "REFUSED: no point in the lower voltage range",
+    "p_fw_min_power_w": 224.17,
+    "p_core_bf_w": null,
+    "notes": [
+      "Hot R read after switch-off: the winding cools meanwhile, so R is read slightly low (bound direction caveat, D-210).",
+      "V_top 219.6 V < V_rated 230 V \u2014 losses at V_top are lower than at V_rated, so the bound stays a lower bound."
+    ]
+  },
+  "intercept_w": null
+}

@@ -1,0 +1,95 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>TPQI Field Study</title><style>
+:root{--ink:#1f2933;--muted:#616e7c;--line:#d9dee4;--bg:#fff;--accent:#2f6fb0;--warn:#b26a00;--ok:#2f7a3a}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+max-width:900px;margin:0 auto;padding:24px 16px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+h3{font-size:15px;margin:18px 0 6px}.sub{color:var(--muted);margin:0 0 16px}
+table{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:12.5px}
+th,td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}th{background:#f3f5f7}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.box{border-left:4px solid var(--accent);background:#f4f8fc;padding:8px 12px;margin:10px 0}
+.warn{border-left-color:var(--warn);background:#fdf7ee}.ok{border-left-color:var(--ok);background:#f1f8f2}
+img{max-width:100%;border:1px solid var(--line)}figure{margin:10px 0}figcaption{color:var(--muted);font-size:12px}
+code{background:#f3f5f7;padding:0 3px}@media print{body{max-width:none}h2{break-after:avoid}figure,table{break-inside:avoid}}
+</style></head><body>
+<h1>Measured no-load losses of single-phase pump motors in a rewind workshop</h1>
+<p class=sub>TPQI capstone field study · the partner workshop, KKTC · tests 24 Oct and 13 Dec 2026 · generated 2026-12-24 20:28 from stored data only</p>
+<div class='box'><b>What this study claims.</b> For each motor it reports a <b>measured lower bound on the power wasted at no load</b>, how repeatable that number is when the same motor is retested seven weeks later, where the motor heats first, and how sensitive it is to loose mounting. It does <b>not</b> claim an efficiency, a confirmed fault, or that any difference is caused by the rewind (no before/after measurement of the same unit exists).</div>
+<h2>1. Rig, equipment and supervision</h2>
+<p>Arduino Mega 2560 + PZEM-004T v3 (V, I, P, PF; read over its own USB link) + 3× MAX6675 K-type thermocouples + 1× MPU6050 accelerometer, with a solid-state relay and automatic cut-off. Hand instruments: multimeter, clamp meter UNI-T UT203+, insulation tester at 1000 V (TES-1600 on 13 Dec), the shop's unbranded variac (max 238 V). Sound: uncalibrated phone dB-meter app at 10 cm, same position for every motor. No tachometer, dynamometer or locked-rotor test (equipment freeze, R12). Every run uncoupled and never above measured mains.</p>
+<p>13 Dec supervision: [on-site supervisor] — capacitor discharge and electrical safety checks. Mains 236 V.</p>
+<h2>2. Motors</h2><table><tr><th>Test</th><th>Make</th><th>Rated</th><th>I<sub>N</sub></th><th>Topology (13 Dec entry)</th><th>Run cap nameplate → measured</th><th>IR at 1000 V, 1 min</th></tr>
+<tr><td>24 Oct #1</td><td>GAMAK</td><td>1.5 kW</td><td class=n>10.0 A</td><td>see 13 Dec</td><td class=n>40.0 → 37.7 µF (-5.7 %)</td><td>≥ 2000 MΩ (meter top)</td></tr>
+<tr><td>24 Oct #2</td><td>UNKNOWN</td><td>1.5 kW</td><td class=n>10.0 A</td><td>see 13 Dec</td><td class=n>50.0 → 45.4 µF (-9.2 %)</td><td>≥ 2000 MΩ (meter top)</td></tr>
+<tr><td>24 Oct #3</td><td>KAILSEN</td><td>0.74 kW</td><td class=n>4.6 A</td><td>see 13 Dec</td><td class=n>20.0 → 13.7 µF (-31.5 %)</td><td>363.0 MΩ</td></tr>
+<tr><td>13 Dec #1</td><td>GAMAK</td><td>1.5 kW</td><td class=n>10.0 A</td><td>cap_start_cap_run</td><td class=n>40.0 → 37.76 µF (-5.6 %)</td><td>≥ 2000 MΩ (meter top)</td></tr>
+<tr><td>13 Dec #2</td><td>UNKNOWN</td><td>1.1 kW <b>(unresolved: 1.1 or 1.5)</b></td><td class=n>10.0 A</td><td>split_phase</td><td class=n>45.0 → 45.4 µF (0.9 %)</td><td>≥ 2000 MΩ (meter top)</td></tr>
+<tr><td>13 Dec #3</td><td>KAISLEN</td><td>0.74 kW</td><td class=n>4.6 A</td><td>PSC</td><td class=n>20.0 → 12.89 µF (-35.5 %)</td><td>≥ 2000 MΩ (meter top)</td></tr>
+<tr><td>13 Dec #4</td><td>PENTAX</td><td>1.1 kW</td><td class=n>10.2 A</td><td>PSC</td><td class=n>35.0 → 36.15 µF (3.3 %)</td><td>≥ 2000 MΩ (meter top)</td></tr>
+</table><p>13 Dec #1–#3 are the same physical motors as 24 Oct #1–#3 (retests). 13 Dec #4 is a new PENTAX unit.</p>
+<h2>3. Data corrections made before analysis</h2>
+<h3>3.1 Thermocouple positions moved on 13 Dec (D-250)</h3><p>On 13 Dec the probe on the <code>T_fan</code> wire was fitted at the terminal / cable exit and the <code>T_cable</code> wire at the fan exit. The raw files keep wire order; the analysis maps each wire to its physical place by test date. The data itself confirms the operator's account: on every retested motor the probe that heats is <code>T_cable</code> on 24 Oct and <code>T_fan</code> on 13 Dec, by similar amounts, while the shaft probe matches day to day.</p>
+<table><tr><th>Motor</th><th>24 Oct rise (wire T_fan / T_shaft / T_cable)</th><th>13 Dec rise (same wires)</th></tr>
+<tr><td>#1</td><td>-2.0 / -0.75 / <b>10.25</b> °C</td><td><b>6.25</b> / 0.75 / -1.0 °C</td></tr>
+<tr><td>#2</td><td>-0.5 / 3.25 / <b>8.5</b> °C</td><td><b>8.75</b> / 3.25 / 0.25 °C</td></tr>
+<tr><td>#3</td><td>0.25 / 2.25 / <b>9.5</b> °C</td><td><b>10.0</b> / 2.25 / 0.75 °C</td></tr>
+</table><p>Before the correction, two motors were wrongly flagged “fan or cooling deficient” (13 Dec #3 and #4). Those flags are gone.</p>
+<h3>3.2 Sound levels (D-250, D-251)</h3><p>The app had received the phone's MAX dB; the analysis uses the AVERAGE (what the installation step asks for). Every recording started before switch-on, so the phone's MIN is the background (street + workshop). The motor was ≥ 10.7 dB above it in every recording, so removing the background changes the average by ≤ 0.39 dB and no verdict. Phone and app clocks were matched (phone + 1 h).</p>
+<h2>4. Results</h2><h3>4.1 Wasted power at no load — measured lower bound</h3>
+<figure><img src='figures/f1_loss.png' alt='No-load input and lower bound per motor'><figcaption>Figure 1. 13 Dec fleet. Uncoupled, so every watt of input is loss. The strict lower bound removes stator copper loss computed at the highest temperature the winding could have had, minus twice the meter uncertainty.</figcaption></figure>
+<table><tr><th>Test</th><th>Source</th><th>V</th><th>No-load input</th><th>Strict lower bound</th><th>Rank in kW class (on input)</th></tr>
+<tr><td>24 Oct #1</td><td>direct-mains runs</td><td class=n>229.4</td><td class=n>414.1 W</td><td class=n><b>159.6 W</b></td><td>superseded by retest</td></tr>
+<tr><td>24 Oct #2</td><td>direct-mains runs</td><td class=n>223.5</td><td class=n>630.0 W</td><td class=n><b>369.9 W</b></td><td>superseded by retest</td></tr>
+<tr><td>24 Oct #3</td><td>direct-mains runs</td><td class=n>226.1</td><td class=n>224.0 W</td><td class=n><b>194.5 W</b></td><td>superseded by retest</td></tr>
+<tr><td>13 Dec #1</td><td>direct-mains runs</td><td class=n>227.8</td><td class=n>383.6 W</td><td class=n><b>135.4 W</b></td><td>ranking depends on the unresolved rating of 13122026#2 — withheld (R8) (D-252)</td></tr>
+<tr><td>13 Dec #2</td><td>direct-mains runs</td><td class=n>221.9</td><td class=n>622.2 W</td><td class=n><b>379.5 W</b></td><td>2 of 2</td></tr>
+<tr><td>13 Dec #3</td><td>direct-mains runs</td><td class=n>224.5</td><td class=n>214.3 W</td><td class=n><b>182.6 W</b></td><td>1 of 1</td></tr>
+<tr><td>13 Dec #4</td><td>variac sweep</td><td class=n>229.9</td><td class=n>394.02 W</td><td class=n><b>357.5 W</b></td><td>ranking depends on the unresolved rating of 13122026#2 — withheld (R8) (D-252)</td></tr>
+</table><div class='box warn'>The PZEM phase accuracy was not checked at the motors' low power factor: each 1° of meter phase error moves a bound by about 30 W (13 Dec #2: 32.5 W/°). The bounds are therefore stated <b>conditional on the PZEM's rated accuracy</b>.</div>
+<h3>4.2 Rating-uncertainty study — motor #2</h3>
+<p>The same motor was entered as <b>1.5 kW</b> on 24 Oct (with 1400 rpm and a 50 µF cap nameplate; the same day's inspection form says 40 µF) and as <b>1.1 kW</b> on 13 Dec (45 µF, no speed). Make is “UNKNOWN” both days. Neither entry is backed by a nameplate photo yet, so the rating is treated as <b>unresolved</b> — not assumed missing, not guessed. The ranking is computed under both candidates:</p>
+<table><tr><th>If #2 is…</th><th>Peer in that class</th><th>Rank</th><th>Extra no-load input vs class best</th><th>Lower bound per kW</th></tr>
+<tr><td>1.1 kW</td><td>13 Dec #4 PENTAX 1.1 kW</td><td>2 of 2</td><td class=n>+228.2 W</td><td class=n>345.0 W/kW</td></tr>
+<tr><td>1.5 kW</td><td>13 Dec #1 GAMAK 1.5 kW</td><td>2 of 2</td><td class=n>+238.6 W</td><td class=n>253.0 W/kW</td></tr>
+</table><div class='box ok'><b>Result:</b> rank 2 of 2 under every candidate rating; the class peer and the excess differ between scenarios. Only the per-kW figure depends on the rating, so it is reported as a range. Classes hold one peer each (n = 2), so “last in class” is a comparison with one motor, not a fleet percentile.</div>
+<h3>4.3 Repeatability — same motor, seven weeks apart</h3>
+<figure><img src='figures/f2_repeat.png' alt='Retest repeatability'><figcaption>Figure 2. No-load input changed by −1 % to −7 % between days; the strict bound moves more (up to −15 %) because it subtracts a large copper term evaluated at the class temperature. Mains voltage also differed between days.</figcaption></figure>
+<h3>4.4 Where the motors heat first</h3>
+<figure><img src='figures/f3_thermal.png' alt='Temperature rise by location'><figcaption>Figure 3. Rise during the ~4-minute uncoupled run, by physical location (after the D-250 correction). On every motor and both days the terminal / cable-exit probe rises most (+7 to +10 °C); the fan exit barely moves. The runs are far from thermal equilibrium, so no insulation-class conclusion is drawn.</figcaption></figure>
+<h3>4.5 Sensitivity to loose mounting</h3>
+<figure><img src='figures/f4_install.png' alt='Installation ratios'><figcaption>Figure 4. Loose/bolted ratios. Dotted lines: 1.3 and 2.5 bands, derived from ISO 10816-1 vibration zones (D-49) — they are not published for sound. Squares: vibration not captured (MPU), sound only.</figcaption></figure>
+<table><tr><th>Test</th><th>Vibration ratio</th><th>Sound ratio</th><th>Verdict</th><th>Basis</th></tr>
+<tr><td>24 Oct #1</td><td class=n>0.993</td><td class=n>0.891</td><td><b>STABLE</b></td><td>vibration and sound agree</td></tr>
+<tr><td>24 Oct #2</td><td class=n>0.471</td><td class=n>4.732</td><td><b>INCONCLUSIVE</b></td><td>channels disagree: vibration STABLE (0.47), sound UNSTABLE (4.73)</td></tr>
+<tr><td>24 Oct #3</td><td class=n>1.656</td><td class=n>0.684</td><td><b>INCONCLUSIVE</b></td><td>channels disagree: vibration SENSITIVE (1.66), sound STABLE (0.68)</td></tr>
+<tr><td>13 Dec #1</td><td class=n>—</td><td class=n>1.66</td><td><b>INDICATIVE SENSITIVE</b></td><td>sound only (INDICATIVE — the 1.3/2.5 bands were derived for vibration velocity, D-49/D-252)</td></tr>
+<tr><td>13 Dec #2</td><td class=n>0.899</td><td class=n>3.162</td><td><b>INCONCLUSIVE</b></td><td>channels disagree: vibration STABLE (0.90), sound UNSTABLE (3.16)</td></tr>
+<tr><td>13 Dec #3</td><td class=n>1.306</td><td class=n>1.23</td><td><b>INCONCLUSIVE</b></td><td>channels disagree: vibration SENSITIVE (1.31), sound STABLE (1.23)</td></tr>
+<tr><td>13 Dec #4</td><td class=n>—</td><td class=n>1.175</td><td><b>INDICATIVE STABLE</b></td><td>sound only (INDICATIVE — the 1.3/2.5 bands were derived for vibration velocity, D-49/D-252)</td></tr>
+</table><p>When the two sensors land in different bands the verdict is INCONCLUSIVE (D-252) instead of taking the worse one. Example: 13 Dec #2 got 10 dB louder when loose while its measured vibration fell (0.90). Separately, motor #2 vibrates most in the fleet in <i>both</i> mounting conditions and on both days (13 Dec 15.4 / 13.8 mm/s RMS; 24 Oct 21.6 / 10.2) against 1.7–5.7 mm/s for every other motor — a fleet-ranked observation, not a standard band.</p>
+<h3>4.6 Coast-down (rank only)</h3><table><tr><th>Test</th><th>Median coast-down</th><th>Valid switch-offs</th></tr>
+<tr><td>24 Oct #1</td><td class=n>2.5 s</td><td class=n>4</td></tr>
+<tr><td>24 Oct #2</td><td class=n>1.0 s</td><td class=n>6</td></tr>
+<tr><td>24 Oct #3</td><td class=n>3.25 s</td><td class=n>4</td></tr>
+<tr><td>13 Dec #1</td><td class=n>3.0 s</td><td class=n>5</td></tr>
+<tr><td>13 Dec #2</td><td class=n>1.0 s</td><td class=n>5</td></tr>
+<tr><td>13 Dec #3</td><td class=n>2.5 s</td><td class=n>5</td></tr>
+<tr><td>13 Dec #4</td><td class=n>4.5 s</td><td class=n>5</td></tr>
+</table><p>Rotor inertia is unknown, so this ranks friction only within similar motors. Motor #2 stops fastest on both days; the new PENTAX #4 (new bearings) runs on longest. The 0.5 s envelope resolution limits finer comparison.</p>
+<h3>4.7 Capacitors (direct measurement)</h3><p>Motor #3's run capacitor measured 13.7 µF (24 Oct) and 12.9 µF (13 Dec) against a 20 µF nameplate: −32 % and −36 %, far outside the ±10 % normally tolerated. This is the most direct measured defect in the study. All other capacitors are within −10 % to +4 %.</p>
+<h2>5. Screening flags from the rule engine (not diagnoses)</h2>
+<p>The rule engine ranks possible faults by matching symptoms. Its percentages are an ordinal ranking aid, not probabilities, and no flag has been confirmed by teardown. Each flag now carries its evidence strength.</p><table><tr><th>Test</th><th>Flag</th><th>Score</th><th>Evidence</th></tr>
+<tr><td>13 Dec #1</td><td>Air-gap eccentricity (static or dynamic)</td><td class=n>55.0</td><td>CONTRADICTED — 1 operator check(s) argue against it; screening flag only</td></tr>
+<tr><td>13 Dec #1</td><td>Stuck centrifugal switch (start cap remains connected)</td><td class=n>45.0</td><td>SINGLE-SIGNAL — rests on one symptom; screening flag only</td></tr>
+<tr><td>13 Dec #2</td><td>Worn bearings (DE or NDE)</td><td class=n>60.0</td><td>CONTRADICTED — 2 operator check(s) argue against it; screening flag only</td></tr>
+<tr><td>13 Dec #2</td><td>Air-gap eccentricity (static or dynamic)</td><td class=n>55.0</td><td>CONTRADICTED — 1 operator check(s) argue against it; screening flag only</td></tr>
+<tr><td>13 Dec #3</td><td>Worn bearings (DE or NDE)</td><td class=n>60.0</td><td>CONTRADICTED — 2 operator check(s) argue against it; screening flag only</td></tr>
+<tr><td>13 Dec #3</td><td>Rotor imbalance</td><td class=n>45.0</td><td>SINGLE-SIGNAL — rests on one symptom; screening flag only</td></tr>
+<tr><td>13 Dec #4</td><td>Broken rotor bar (cage motor)</td><td class=n>40.0</td><td>SINGLE-SIGNAL — rests on one symptom; screening flag only</td></tr>
+</table>
+<h2>6. Verification</h2>
+<p>An independent script (<code>scripts/audit_independent.py</code>, standard library only, no app code) recomputed every headline number from the raw CSVs and stored inputs: <b>44 of 46 checks agree</b> (tolerance 3 % on powers; exact on ratios and verdicts). The audit found and fixed one software defect: the coast-down report counted one switch-off twice on four motors (13 Dec #4 median 4.75 → 4.5 s; ranking unchanged). The automated test suite passes; a passing suite shows the code does what it was written to do, not that the engineering method is validated.</p>
+<h2>7. Limitations</h2><ul><li>No before/after-rewind measurement of the same unit: no difference here is attributed to the rewind.</li><li>Classes are tiny (at most 2 motors per kW): rankings are comparisons with one peer, not statistics.</li><li>PZEM phase accuracy at low PF unverified (≈ 30 W per degree on the bound).</li><li>Motor #2's rated power is unresolved (1.1 vs 1.5 kW); its conclusions were shown not to depend on it.</li><li>Sound: uncalibrated phone, single position; ratios only. Vibration missing on two installation runs.</li><li>Thermal runs ~4 min, not steady state; thermocouples on the housing surface.</li><li>13 Dec #1–#3 have no variac sweep (operator decision on the day; recorded as a skip), so their bound comes from direct-mains runs; only #4 has the friction/core split attempt.</li><li>The 24 Oct insulation readings may come from a different tester (Meco-G); 24 Oct #3 read 363 MΩ, 13 Dec ≥ 2000 MΩ (meter top).</li></ul>
+<h2>Appendix A. Shop-day photos and videos</h2>
+<p>Not yet indexed. Put the Google Photos download in <code>TPQI_Data/media/inbox/</code> and run <code>scripts/media_index.py</code>, then re-run this report.</p>
+<h2>Appendix B. Where every number comes from</h2><p>Per-motor files in <code>TPQI_Data/data/&lt;motor&gt;/</code>: <code>loss_budget.json</code>, <code>installation_test.json</code>, <code>coastdown.json</code>, <code>diagnostics.json</code>, <code>sound_phone_db.json</code>, <code>rating_uncertainty.json</code>. Every correction is logged in <code>research/DEVIATIONS_LOG.md</code> (D-250, D-251, D-252) with the previous file kept as <code>*.pre_d250/d251/d252.json</code>. Raw CSVs are untouched.</p></body></html>

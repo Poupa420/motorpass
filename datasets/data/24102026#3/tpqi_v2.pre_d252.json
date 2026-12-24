@@ -1,0 +1,31 @@
+{
+  "verdict": "NOT ASSESSABLE",
+  "reasons": [
+    "No motor-specific reference (pre-rewind test of this unit, a new unit of the same model, or OEM loss data). AR100-2025 §3.2 judges a rewind against the ORIGINAL winding; generic per-kW tables vary ≥ 30 % between makers and cannot resolve a rewind defect (R8)."
+  ],
+  "gates": {
+    "insulation": {
+      "state": "PASS",
+      "ir_1min_mohm": 363.0,
+      "min_mohm": 5.0,
+      "why": "IR1min 363 MΩ ≥ 5 MΩ (AR100-2025 Table 4-2, ref IEEE 43 Table 3)"
+    },
+    "speed": {
+      "state": "NOT_ASSESSED",
+      "why": "no shaft-speed measurement (no tachometer on this rig, D-201)"
+    }
+  },
+  "measured": {
+    "p_cfw_w": 204.9,
+    "u_p_cfw_w": 4.2,
+    "v_noload_v": 226.1,
+    "r_cold_ohm": 5.1,
+    "r_cold_temp_c": 25.5,
+    "r20_ohm": 4.9921,
+    "u_r20_ohm": 0.0739,
+    "specific_cfw_w_per_kw": 276.9
+  },
+  "comparison": null,
+  "tau": 0.15,
+  "method": "D-199 rewind equivalence (AR100-2025 §3.2; EASA/AEMT 2003)"
+}
