@@ -136,7 +136,7 @@ def pose(video, s, t, extra):
         s.view(lerp(-40, 35, ease(t, 0, 10)), lerp(28, 20, ease(t, 0, 10)), lerp(6.4, 5.9, ease(t, 0, 8)), (1.12, 0.36, 0.75))
         s.move(lambda p: p["group"] == "water", T(900 * (1 - ease(t, 2.0, 5.5)), 0, 0))
     elif video == "exploded":
-        s.view(lerp(-38, -18, ease(t, 0, 12)), 20, lerp(6.2, 4.5, ease(t, 6, 11.5)), (0.82, 0.2, lerp(1.1, 0.85, ease(t, 6, 11.5))))
+        s.view(lerp(-38, -18, ease(t, 0, 12)), 20, lerp(6.4, 5.5, ease(t, 6, 11.5)), (0.82, 0.2, lerp(1.1, 0.83, ease(t, 6, 11.5))))
         for i, (_, sel, off) in enumerate(BF.EXPLODE):
             start = 1.2 + ORDER[i] * 0.72
             k = 1 - ease(t, start, start + 1.3)
@@ -144,7 +144,7 @@ def pose(video, s, t, extra):
         if t < 10.4:
             s.hide(lambda p: p["name"].startswith(("motor lead", "plug on")))
     elif video == "install":
-        s.view(lerp(-32, -14, ease(t, 0, 13)), lerp(30, 24, ease(t, 0, 13)), 4.7, (0.82, 0.2, 0.88))
+        s.view(lerp(-32, -14, ease(t, 0, 13)), lerp(30, 24, ease(t, 0, 13)), 5.6, (0.82, 0.2, 0.86))
         s.hood(SF.HOOD_OPEN * (ease(t, 0.5, 2.5) - ease(t, 10.0, 12.0)))
         over, down = ease(t, 2.8, 5.2), ease(t, 5.2, 6.8)
         s.move(lambda p: p["group"] == "motor", T(0, -620 * (1 - over), 230 * (1 - down)))
