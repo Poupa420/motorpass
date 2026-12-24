@@ -84,3 +84,5 @@ Corrected 2026-12-24: two bought enclosures, filter grilles and M16/M25 glands l
 
 ## 9. Not verified
 Weld strength and fatigue; guard containment; electrical safety, earthing and IP rating; thermal behaviour; buffer and concrete properties; any measurement.
+
+Known design gap: the gas-strut studs of the hood sit on the polycarbonate end sheets with no tube or plate behind them. Add a backing plate before any build. Some stills were rendered before the tower tie bracket was thickened from 6 to 8 mm; the CAD and the drawings are the reference.
