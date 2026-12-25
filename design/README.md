@@ -11,11 +11,12 @@ Six versions were drawn between 2 and 24 December 2026. Each one was replaced fo
 | Idea | open bench | same bench, stiffer | closed cabinet | closed cabinet, anchored to the floor | motor on a heavy isolated base | **compact machine with a brake** |
 | Steel or made parts, kg | not recorded | 139 | 381 (whole product) | 457 | 285 (with 122 of concrete base) | **58** |
 | Guard | small shaft guard | small shaft guard | hood over the motor | front-opening hood | hinged hood | coupling hood with interlock |
-| Loads the motor | no | no | no | no | no | **yes, 0.37 to 2.2 kW** |
+| Water tank (option) | about 70 L | about 70 L | 80 L | cart, 84 L | cart, 65 L | none |
+| Loads the motor with | the pump | the pump | the pump | the pump | the pump | **a brake, 0.37 to 2.2 kW** |
 | Measures torque and speed | no | no | no | no | no | **yes** |
-| Can give efficiency | no | no | no | no | no | **yes** |
+| Efficiency it can give | pump and motor together | pump and motor together | pump and motor together | prepared only | prepared only | **motor alone** |
 
-Masses are calculated from the models and do not all count the same items, so read them as sizes, not as a ranking.
+The flow meter and pressure gauges of the water tank were drawn in A to C and never bought; D and E only have the connection points. Masses are for the base bench without tank. They are calculated from the models and do not all count the same items, so read them as sizes, not as a ranking.
 
 ## Why each version was replaced
 
@@ -27,7 +28,18 @@ Masses are calculated from the models and do not all count the same items, so re
 
 **D → E. More steel did not solve the vibration.** With realistic floor anchors the frame still came out at 102 Hz, and the result depended on a floor nobody had measured. Instead of stiffening again, the motor was put on a separate heavy base on rubber mounts.
 
-**E → F. The task changed from holding a motor to testing it.** Versions A to E hold and protect a motor that runs free. None can load it, so none can say how efficient it is. Rev F starts again from that task: a second motor works as a brake, a load cell measures the torque, a sensor times each turn of the shaft. The heavy base, the full enclosure and the separate tower are gone.
+**E → F. The task changed from holding a motor to testing it.** Versions A to E hold and protect a motor that runs free. Their water tank can load it through a pump, but then the result is for pump and motor together. Rev F measures the motor alone: a second motor works as a brake, a load cell measures the torque, a sensor times each turn of the shaft. The heavy base, the full enclosure and the separate tower are gone.
+
+## The water-tank option
+
+![Water tank in version A and version E](versions/water_tank.jpg)
+
+The simplest way to an efficiency figure needs no torque sensor. The motor drives a pump, the pump moves water from the tank and back, and a valve sets the load. A flow meter and two pressure gauges give the power in the water:
+
+- Water power = density x gravity x flow x head. Example: 30 litres per minute at 20 m head is about 98 W (calculated).
+- Efficiency of the set = water power / electrical input power = motor efficiency x pump efficiency.
+
+**Good for:** judging a complete household pump, because this is what the electricity bill pays for. **Not enough for:** judging a winding, because a worn pump and a poor winding look the same. That is why Rev F uses a brake and a load cell.
 
 ## What Rev F kept
 

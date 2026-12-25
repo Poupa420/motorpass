@@ -7574,6 +7574,8 @@ The owner asked for an industrial-design transformation, with Blender as the mai
 
 **What we do instead.** `design/README.md` (and its PDF) shows versions A to F side by side with the reason each one was replaced. The front page leads with Rev F. Rev E is marked as the previous design. Renders of Rev F were added; the pictures of A to D are crops of the original renders, and a title overlay was painted out of the Rev A picture. Links with local folder paths were removed from the Rev F design book.
 
+The water-tank option of versions A to E, left out at first, is described with its equations: it gives the efficiency of pump and motor together, not of the motor alone; its flow and pressure instruments were never bought. Rev F was redrawn in Blender; motor fins, cables, labels and panel texts are visual detail inside the CAD envelopes.
+
 **Why.** One version without its history hides the engineering decisions, and several versions without reasons look like indecision.
 
 **Cost and residual harm.** The CAD of versions A to D is still not published. The masses in the comparison do not all count the same items, and the page says so. Nothing was built or measured.

@@ -1,6 +1,6 @@
 # Archive
 
-Superseded work, kept so the evidence chain and the design history can be followed. Nothing here is current; where it disagrees with `../research/` or `../design/rev_e/`, those are right.
+Superseded work, kept so the evidence chain and the design history can be followed. Nothing here is current; where it disagrees with `../research/` or `../design/rev_f/`, those are right.
 
 | Folder | Contents |
 |---|---|

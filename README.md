@@ -4,7 +4,7 @@ A low-cost test bench for rewound single-phase pump motors, and measured lower b
 
 ![MotorPass Rev F, rendered design (not built)](design/rev_f/renders/hero.jpg)
 
-*Rev F, the latest design: a compact machine that loads a motor and measures its efficiency. Render; it has not been built.*
+*Rev F, the latest design: a compact machine designed to load a motor and measure its efficiency. Render; it has not been built.*
 
 **Start here:** [final report (PDF)](docs/report/MotorPass_final_report_public.pdf) · [all six design versions and why each changed](design/README.md) · [Rev F design book (PDF)](design/rev_f/MotorPass_RevF_design_book.pdf) · [app](app/) · [field data](datasets/)
 
@@ -77,7 +77,7 @@ Tests: three motors on 24 October 2026; the same three plus a fourth on 13 Decem
 | What | Where |
 |---|---|
 | Final field study (PDF and HTML) | [`research/final_study_2026-12-19/`](research/final_study_2026-12-19/) |
-| Full project report, public edition without names (PDF, 112 pages) | [`docs/report/`](docs/report/MotorPass_final_report_public.pdf) |
+| Full project report, public edition without names (PDF, 122 pages) | [`docs/report/`](docs/report/MotorPass_final_report_public.pdf) |
 | Raw and derived data per test, earlier versions of corrected files kept | [`datasets/`](datasets/) |
 | Every change to the plan, with reason and cost | [`research/DEVIATIONS_LOG.md`](research/DEVIATIONS_LOG.md) |
 | Independent audits of the code, equations and claims | [`research/audits/`](research/audits/) |
@@ -102,11 +102,11 @@ Six versions were drawn in December 2026. Rev F is the latest and the one to bui
 
 | Version | What it added | Why it was replaced |
 |---|---|---|
-| A, open bench | one place for motor, instruments and laptop | frame vibrated at motor speed (47 and 50 Hz, simulated) |
+| A, open bench with optional water tank | one place for motor, instruments and laptop; the tank could give the efficiency of pump and motor together | frame vibrated at motor speed (47 and 50 Hz, simulated) |
 | B, stiffer frame | tube brace, stiffer back plate, panel | gain too small (52.3 Hz); motor and cables exposed |
 | C, cabinet bench | closed cabinet, full hood, console | 16 collisions in the model; a mode at 108 Hz |
 | D, enclosed platform | no collisions, fixed to the floor | 102 Hz with realistic anchors: more steel did not help |
-| E, isolated base | motor on a heavy base on rubber mounts | cannot load a motor, so cannot measure efficiency |
+| E, isolated base | motor on a heavy base on rubber mounts | cannot load a motor by itself, so cannot measure its efficiency |
 | **F, efficiency machine** | **brake, torque, speed; 58 kg instead of 285 kg** | **latest** |
 
 Full comparison: [`design/README.md`](design/README.md), also as [PDF](design/MotorPass_design_versions.pdf).
@@ -115,7 +115,11 @@ Full comparison: [`design/README.md`](design/README.md), also as [PDF](design/Mo
 
 ![Rev F drive line](design/rev_f/renders/drive_line.jpg)
 
-*Left, the motor under test. Right, the brake motor in its roller cradle; its arm pushes on the load cell (yellow, at the right edge).*
+*Left, the motor under test. Right, the brake motor in its roller cradle; its arm pushes on the load cell.*
+
+![Rev F torque measurement](design/rev_f/renders/torque_cell.jpg)
+
+*Fan end: the cradle disc, the arm and the load cell that measures the torque.*
 
 - Loads foot-mounted single-phase motors from 0.37 to 2.2 kW with one knob.
 - Measures real input power, torque and speed, and calculates efficiency only when all three were measured.
@@ -133,7 +137,7 @@ Full comparison: [`design/README.md`](design/README.md), also as [PDF](design/Mo
 
 ## 11. Renders and animations
 
-Rev F: [`design/rev_f/renders/`](design/rev_f/renders/). Rev E: [`design/rev_e/renders/`](design/rev_e/renders/) and [animations](design/rev_e/videos/). All images are computer renders.
+Rev F: [`design/rev_f/renders/`](design/rev_f/renders/), [Blender file](design/rev_f/render/MotorPass_revF.blend) and [script](design/rev_f/render/render.py). Rev E: [`design/rev_e/renders/`](design/rev_e/renders/) and [animations](design/rev_e/videos/). All images are computer renders.
 
 ## 12. Technical documentation
 

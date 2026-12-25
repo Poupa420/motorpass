@@ -7,7 +7,7 @@ _D-119 · firmware 2026-10-23 D119 · app 2026-10-23_
 ## 1. Startup (in this order)
 
 ```bash
-cd "/home/user/Claude/Projects/CAPSTONE & CAREER/tpqi_bench"
+cd motorpass   # the folder you cloned
 source .venv/bin/activate
 python -m app.main --port /dev/ttyUSB0 --pzem-port /dev/ttyUSB1
 ```

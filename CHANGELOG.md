@@ -3,7 +3,9 @@
 ## 2026-12-25 — all design versions on one page (D-257)
 
 - `design/README.md`: versions A to F side by side, with the reason each one was replaced. Rev F is marked as the latest.
-- Rev F renders added; front page rebuilt around Rev F.
+- Water-tank option of versions A to E described: it gives the efficiency of pump and motor together.
+- Rev F redrawn in Blender with detailed motors, guards, panel and cables; front page rebuilt around Rev F.
+- Final report: Chapter 8 rewritten around the six versions; format checked against the faculty rules.
 
 ## 2026-12-24 — Rev F, loaded efficiency test (D-256)
 
