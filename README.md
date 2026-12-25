@@ -2,9 +2,11 @@
 
 A low-cost test bench for rewound single-phase pump motors, and measured lower bounds on the power they waste at no load.
 
-![MotorPass Rev E station, rendered design (not built)](docs/images/revE_hero.png)
+![MotorPass Rev F, rendered design (not built)](design/rev_f/renders/hero.jpg)
 
-*Render of a station design. It has not been built.*
+*Rev F, the latest design: a compact machine that loads a motor and measures its efficiency. Render; it has not been built.*
+
+**Start here:** [final report (PDF)](docs/report/MotorPass_final_report_public.pdf) · [all six design versions and why each changed](design/README.md) · [Rev F design book (PDF)](design/rev_f/MotorPass_RevF_design_book.pdf) · [app](app/) · [field data](datasets/)
 
 ## 1. Introduction
 
@@ -92,35 +94,46 @@ MPLBACKEND=Agg .venv/bin/python scripts/study_report.py datasets out # rebuild t
 
 Passing tests show the code does what it was written to do; they do not validate the engineering method.
 
-## 8. Blender industrial design
+## 8. Design versions
 
-The MotorPass station was modelled in FreeCAD (engineering geometry) and Blender (industrial design and renders). The current revision is in [`design/rev_e/`](design/rev_e/). Three concepts were compared before one was developed; CalculiX was used for the frame and the inertia base. It is a design: not built, not tested, not certified.
+Six versions were drawn in December 2026. Rev F is the latest and the one to build. None has been built, tested or certified.
 
-### Rev F: compact machine for loaded efficiency tests
+[![All six versions](design/versions/all_versions.jpg)](design/README.md)
 
-[`design/rev_f/`](design/rev_f/) is a new design direction: a brake motor in a roller cradle, a load cell and a shaft-turn sensor on a 58 kg frame, so that a motor can be loaded and its efficiency measured. [Design book (PDF)](design/rev_f/MotorPass_RevF_design_book.pdf). The app and firmware already contain the loaded test. Not built; no efficiency has been measured yet.
+| Version | What it added | Why it was replaced |
+|---|---|---|
+| A, open bench | one place for motor, instruments and laptop | frame vibrated at motor speed (47 and 50 Hz, simulated) |
+| B, stiffer frame | tube brace, stiffer back plate, panel | gain too small (52.3 Hz); motor and cables exposed |
+| C, cabinet bench | closed cabinet, full hood, console | 16 collisions in the model; a mode at 108 Hz |
+| D, enclosed platform | no collisions, fixed to the floor | 102 Hz with realistic anchors: more steel did not help |
+| E, isolated base | motor on a heavy base on rubber mounts | cannot load a motor, so cannot measure efficiency |
+| **F, efficiency machine** | **brake, torque, speed; 58 kg instead of 285 kg** | **latest** |
 
-## 9. MP-B1 and MP-E1
+Full comparison: [`design/README.md`](design/README.md), also as [PDF](design/MotorPass_design_versions.pdf).
 
-- **MP-B1**: the base electrical, thermal and vibration test station.
-- **MP-E1**: the same station with a removable water module for loaded pump tests.
+## 9. Rev F: the latest design
 
-Loaded pump testing was not carried out in this project.
+![Rev F drive line](design/rev_f/renders/drive_line.jpg)
+
+*Left, the motor under test. Right, the brake motor in its roller cradle; its arm pushes on the load cell (yellow, at the right edge).*
+
+- Loads foot-mounted single-phase motors from 0.37 to 2.2 kW with one knob.
+- Measures real input power, torque and speed, and calculates efficiency only when all three were measured.
+- Expected uncertainty, calculated: about ±1 point of efficiency at 1.1 kW.
+- Estimated cost about 70,000 TRY without KDV, freight and customs; one third is not yet quoted.
+- App and firmware already contain the loaded test, checked with simulated signals only. No efficiency has been measured yet.
 
 ## 10. CAD downloads
 
-Current CAD (STEP, FreeCAD, Blender) and drawings: [`design/rev_e/`](design/rev_e/):
-
 | | FreeCAD | STEP | Drawings |
 |---|---|---|---|
-| MP-B1 | [FCStd](design/rev_e/engineering/cad_B1/MotorPass_revE_B1.FCStd) | [STEP](design/rev_e/engineering/cad_B1/MotorPass_revE_B1_assembly.step) | [PDF](design/rev_e/engineering/drawings/MotorPass_revE_B1_drawings.pdf) |
-| MP-E1 | [FCStd](design/rev_e/engineering/cad_E1/MotorPass_revE_E1.FCStd) | [STEP](design/rev_e/engineering/cad_E1/MotorPass_revE_E1_assembly.step) | [PDF](design/rev_e/engineering/drawings/MotorPass_revE_E1_drawings.pdf) |
+| **Rev F** | [FCStd](design/rev_f/cad/MotorPass_revF.FCStd) | [STEP](design/rev_f/cad/MotorPass_revF_assembly.step) | [PDF](design/rev_f/drawings/MotorPass_revF_drawings.pdf), [cutting files](design/rev_f/cad/dxf/) |
+| Rev E, base station MP-B1 | [FCStd](design/rev_e/engineering/cad_B1/MotorPass_revE_B1.FCStd) | [STEP](design/rev_e/engineering/cad_B1/MotorPass_revE_B1_assembly.step) | [PDF](design/rev_e/engineering/drawings/MotorPass_revE_B1_drawings.pdf) |
+| Rev E, with water module MP-E1 | [FCStd](design/rev_e/engineering/cad_E1/MotorPass_revE_E1.FCStd) | [STEP](design/rev_e/engineering/cad_E1/MotorPass_revE_E1_assembly.step) | [PDF](design/rev_e/engineering/drawings/MotorPass_revE_E1_drawings.pdf) |
 
 ## 11. Renders and animations
 
-![Exploded view of MP-B1](design/rev_e/renders/exploded.jpg)
-
-Stills: [`design/rev_e/renders/`](design/rev_e/renders/). Animations: [`design/rev_e/videos/`](design/rev_e/videos/). All images are computer renders.
+Rev F: [`design/rev_f/renders/`](design/rev_f/renders/). Rev E: [`design/rev_e/renders/`](design/rev_e/renders/) and [animations](design/rev_e/videos/). All images are computer renders.
 
 ## 12. Technical documentation
 
@@ -138,11 +151,11 @@ Rules the code enforces: single-phase only; never above measured mains, never a 
 - Seven tests on four motors, at most two per rating.
 - The rating of one motor is unresolved.
 - Sound levels come from an uncalibrated phone at one position.
-- The station design is unbuilt; its structural results are simulation.
+- All station and machine designs are unbuilt; their structural results are simulation.
 
 ## 14. Future development
 
-- Build a station prototype and measure the real mount stiffness, masses and floor conditions before trusting any simulated figure.
+- Close the open points of Rev F (shaft and foot sizes of real pump motors, quotations, electrician's check), build one and validate it before any efficiency figure is quoted.
 - Accumulate repeat records per motor on MotorPass cards so that change over time can be judged against that motor's own history.
 - Photograph every nameplate so that ratings are not left to memory.
 

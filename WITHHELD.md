@@ -26,7 +26,7 @@ Names, e-mail addresses, supplier telephone numbers and the partner workshop's n
 | AI session notes and build instructions, project rules file, start-here page | working instructions, partly obsolete |
 | Jury preparation sheets, endorsement letter draft, old status page | not engineering evidence |
 | Superseded 2 December deliverables and duplicate CAD, renders and presentation of that date | superseded; the corrected report and audits are kept in `archive/` |
-| Station revisions A to D (CAD, drawings, renders) | superseded by Rev E |
+| Station revisions A to D (CAD, drawings) | superseded; one picture and the reason for each are in `design/README.md` |
 | Export and image-masking scripts | release tooling, only meaningful with private inputs |
 
 References to removed files may remain inside audit reports and the deviation log, which are left as written.

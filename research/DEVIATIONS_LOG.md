@@ -7567,3 +7567,15 @@ The owner asked for an industrial-design transformation, with Blender as the mai
 - Single-channel stop chain; no risk assessment; no standard is claimed.
 
 **Citations / status.** IEEE Std 114-2010 §4.1, §5.2.1, §5.2.1.1.1, §8.2.1 read (24 Dec 2026); its Eq 5 was not visible, the offset term is DERIVED. INVT Goodrive20 manual V1.9 read. HX711 frame timing: Avia Semiconductor data sheet, SECONDARY, not opened in this session. Limits in `app/loaded_test.py` for steadiness, zero drift, slip and calibration residual are UNSOURCED and marked so. Prices: `design/rev_f/cost/SOURCES.csv`.
+
+## D-257 (2026-12-25) — All design versions shown together; Rev F named as the latest
+
+**Original plan.** The public repository showed one station revision (Rev E) and only named A to D as superseded.
+
+**What we do instead.** `design/README.md` (and its PDF) shows versions A to F side by side with the reason each one was replaced. The front page leads with Rev F. Rev E is marked as the previous design. Renders of Rev F were added; the pictures of A to D are crops of the original renders, and a title overlay was painted out of the Rev A picture. Links with local folder paths were removed from the Rev F design book.
+
+**Why.** One version without its history hides the engineering decisions, and several versions without reasons look like indecision.
+
+**Cost and residual harm.** The CAD of versions A to D is still not published. The masses in the comparison do not all count the same items, and the page says so. Nothing was built or measured.
+
+**Citations / status.** Figures are taken from the documents of each revision (D-230, D-231, D-235, D-253, D-255, D-256). No new source.

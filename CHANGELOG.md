@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25 — all design versions on one page (D-257)
+
+- `design/README.md`: versions A to F side by side, with the reason each one was replaced. Rev F is marked as the latest.
+- Rev F renders added; front page rebuilt around Rev F.
+
 ## 2026-12-24 — Rev F, loaded efficiency test (D-256)
 
 - Compact efficiency test machine designed in `design/rev_f/`.

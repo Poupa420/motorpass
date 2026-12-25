@@ -1,4 +1,6 @@
-# MotorPass Rev E (current design)
+# MotorPass Rev E (previous design)
+
+Replaced by [Rev F](../rev_f/README.md), which can load a motor and measure efficiency. [Why, and all versions](../README.md).
 
 Design only: nothing here has been built, tested or certified. Renders are not photographs and the finite-element results are simulations.
 

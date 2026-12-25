@@ -1,6 +1,8 @@
 # MotorPass Rev F: compact motor efficiency test machine
 
-**Status: design. Nothing in this folder has been built, bought or measured.** Rev E stays in `../rev_e/` unchanged.
+**Status: design. Nothing in this folder has been built, bought or measured.** Latest of six versions: [why each one was replaced](../README.md).
+
+![Rev F, render](renders/hero.jpg)
 
 ## The question, answered
 
